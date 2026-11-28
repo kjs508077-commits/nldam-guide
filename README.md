@@ -24,6 +24,10 @@ Node가 없는 환경에서는 같은 일을 하는 `python3 build.py [--preview
 - 현관 비밀번호(`0055*`), 와이파이, 네이버 지도 링크, 영상 ID가 앱에 들어 있는지
 - 하단 내비게이션이 5개인지, "호스트에게 전화" 안내가 들어가지 않았는지
 
+빌드는 `dist/index.html`에 캐시 버스팅 값을 박아 넣습니다 — CSS·JS는 `?v=<해시>`, 이미지는
+`window.__IMGVER__` 맵(이미지별 해시)으로 `asset()`이 붙입니다. 사진을 바꾸면 이름을 그대로 둬도
+게스트 화면에 새 사진이 뜹니다.
+
 ## 구조
 
 ```
@@ -32,7 +36,7 @@ assets/style.css      디자인 (베이지/그린, 모바일 우선 480px 칼럼
 assets/app.js         라우팅 · 4개 국어 전환 · 복사 · 라이트박스 · 영상 재생
 i18n/{ko,en,zh,ja}.json  모든 문구 (구조가 같아야 함)
 img/                  hero · room · map-route(노션 지도 사진) · video-frame(영상 첫 장면)
-                      + 가전 매뉴얼 사진(doorlock-out · washer-panel · dryer-panel · detergent-pod · laundry-basket)
+                      + 가전 매뉴얼 사진(doorlock-out-closed · doorlock-out-open · doorlock-in · boiler-panel · washer-panel · dryer-panel · detergent-pod · laundry-basket)
                       + 공간 사진(space-dining · space-bed1 · space-bed2 · space-kitchen · space-bath · space-laundry)
 scripts/build.mjs     빌드·검증
 scripts/serve.mjs     로컬 서빙

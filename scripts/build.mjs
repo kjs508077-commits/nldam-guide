@@ -13,7 +13,8 @@ import { fileURLToPath } from 'node:url';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const LANGS = ['ko', 'en', 'zh', 'ja'];
 const IMG = ['img/hero.webp', 'img/room.webp', 'img/map-route.webp', 'img/video-frame.webp',
-  'img/doorlock-out.webp', 'img/washer-panel.webp', 'img/dryer-panel.webp',
+  'img/doorlock-out-closed.webp', 'img/doorlock-out-open.webp', 'img/doorlock-in.webp',
+  'img/boiler-panel.webp', 'img/washer-panel.webp', 'img/dryer-panel.webp',
   'img/detergent-pod.webp', 'img/laundry-basket.webp',
   'img/space-dining.webp', 'img/space-bed1.webp', 'img/space-bed2.webp',
   'img/space-kitchen.webp', 'img/space-bath.webp', 'img/space-laundry.webp'];
@@ -87,6 +88,15 @@ writeFileSync(join(dist, '.nojekyll'), '');
 {
   const idx = join(dist, 'index.html');
   let html = readFileSync(idx, 'utf8');
+  // every image gets its own content hash, exposed to asset() in app.js
+  const imgver = {};
+  for (const f of IMG) {
+    if (!existsSync(join(dist, f))) fail('missing asset ' + f);
+    imgver[f] = createHash('sha1').update(readFileSync(join(dist, f))).digest('hex').slice(0, 8);
+  }
+  const sortedImgver = Object.fromEntries(Object.keys(imgver).sort().map((k) => [k, imgver[k]]));
+  html = html.replace('<script src="assets/app.js">',
+    `<script>window.__IMGVER__=${JSON.stringify(sortedImgver)};</script>\n<script src="assets/app.js">`);
   for (const name of ['style.css', 'app.js']) {
     const digest = createHash('sha1').update(readFileSync(join(dist, 'assets', name))).digest('hex').slice(0, 8);
     html = html.split(`assets/${name}"`).join(`assets/${name}?v=${digest}"`);
