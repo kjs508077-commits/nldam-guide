@@ -36,6 +36,8 @@ scripts/build.mjs     빌드·검증
 scripts/serve.mjs     로컬 서빙
 build.py              같은 빌드의 파이썬 버전
 dist/                 배포 산출물 (빌드 결과, 그대로 올리면 됨)
+deploy.sh             GitHub Pages 재배포 (main + gh-pages)
+make_qr.py            배포 URL QR 코드 생성
 ```
 
 ## 문구 수정
@@ -49,11 +51,16 @@ var WIFI = { id: 'U+Net65A4', pw: 'JAEA5#87B0' };
 var DOOR = '0055*';
 ```
 
-## 배포
+## 배포 (현재 라이브)
 
-- **Vercel**: New Project → Framework Preset `Other` → Build Command `npm run build` (또는 비우기) → Output Directory `dist`
-- **GitHub Pages**: `npm run build` 후 `dist/` 내용을 `gh-pages` 브랜치(또는 `/docs`)에 올리기
-- **그 밖의 정적 호스팅**: `dist/` 폴더를 그대로 업로드
+- **라이브 주소**: https://kjs508077-commits.github.io/nldam-guide/
+- **저장소**: https://github.com/kjs508077-commits/nldam-guide (public)
+  - `main` = 소스, `gh-pages` = `dist/` 내용만 루트에 (Pages 소스: `gh-pages` / `(root)`, legacy build)
+- **재배포**: `sh deploy.sh` — 빌드 → `main` 푸시 → `gh-pages` 강제 푸시. 1~2분 뒤 반영.
+  (이 환경에서 GitHub 인증은 포워드 프록시 경유가 필요하며 스크립트에 반영돼 있습니다.)
+- **QR**: `python3 make_qr.py "https://kjs508077-commits.github.io/nldam-guide/" downloads/neuldam-guide-qr.png`
+- `robots.txt`가 `Disallow: /`로 검색 색인을 막습니다. 링크는 게스트에게만 전달하세요.
+- 다른 호스팅(Vercel 등)으로도 그대로 가능: Output Directory `dist`
 
 ## 참고
 

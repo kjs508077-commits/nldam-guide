@@ -2,3 +2,4 @@ node_modules/
 .preview/
 .DS_Store
 # dist/ is committed so it can be served straight from the repo (GitHub Pages).
+.deploy-gh-pages/
