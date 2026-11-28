@@ -18,7 +18,7 @@
   var TAB_ROUTES = ['home', 'way', 'guide', 'trash', 'checkout'];
   var TAB_ICONS = { home: '🏠', way: '🧭', guide: '🔧', trash: '♻️', checkout: '✅' };
 
-  var state = { lang: 'ko', route: 'home', checks: {}, acc: '' };
+  var state = { lang: 'ko', route: 'home', checks: {}, acc: {} };
   var DATA = {};
   var inline = !!window.__INLINE_PREVIEW__;
   var VER = (function () {
@@ -239,7 +239,7 @@
     return '';
   }
   function appCard(it, d) {
-    var open = state.acc === it.key;
+    var open = !!state.acc[it.key];
     return '<div class="acc' + (open ? ' open' : '') + (it.tone === 'warn' ? ' warn-tone' : '') + '" data-key="' + esc(it.key) + '">' +
       '<button type="button" class="acc-head" data-action="acc" data-key="' + esc(it.key) + '" aria-expanded="' + (open ? 'true' : 'false') + '">' +
         '<span class="acc-ico">' + it.icon + '</span>' +
@@ -500,9 +500,10 @@
   }
 
   function toggleAcc(key) {
-    state.acc = (state.acc === key) ? '' : key;
+    var on = !state.acc[key];
+    state.acc[key] = on;
     [].forEach.call(app.querySelectorAll('.acc'), function (card) {
-      var on = card.getAttribute('data-key') === state.acc;
+      if (card.getAttribute('data-key') !== key) return;
       card.classList.toggle('open', on);
       var body = card.querySelector('.acc-body');
       if (body) body.hidden = !on;
