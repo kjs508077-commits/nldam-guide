@@ -12,7 +12,7 @@ export HTTP_PROXY="$PICKLE_FORWARD_PROXY"
 export SSL_CERT_FILE="$PICKLE_FORWARD_CA_FILE"
 export NO_PROXY=127.0.0.1,localhost
 
-REMOTE="https://github.com/kjs508077-commits/neuldam-guide.git"
+REMOTE="https://github.com/kjs508077-commits/nldam-guide.git"
 
 python3 build.py
 touch dist/.nojekyll
