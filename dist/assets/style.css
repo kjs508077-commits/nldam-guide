@@ -354,6 +354,17 @@ main{padding:0 0 8px;outline:none}
 .mock-keys{display:flex;flex-wrap:wrap;gap:4px}
 .mock-keys span{font-size:10px;color:#EBB9A7;border:1px dashed rgba(241,169,146,.45);border-radius:7px;padding:3px 6px;line-height:1.3;text-decoration:line-through;text-decoration-color:rgba(241,169,146,.7)}
 
+/* space photo cards */
+.sp-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;margin-top:12px}
+.sp-fig{position:relative;aspect-ratio:4/3;background:#EFE7DB;cursor:zoom-in}
+.sp-fig img{width:100%;height:100%;object-fit:cover;object-position:center 42%}
+.sp-fig .zoom{position:absolute;right:10px;bottom:10px;background:rgba(28,36,30,.6);color:#fff;font-size:11px;font-weight:700;padding:4px 9px;border-radius:999px;backdrop-filter:blur(4px)}
+.sp-body{padding:13px 15px 15px}
+.sp-body h3{margin:0;font-size:15px;font-weight:800;letter-spacing:-.01em}
+.sp-body h3 .em{font-family:"Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji",var(--sans);font-size:16px;line-height:1;vertical-align:-2px;margin-right:3px}
+.sp-body p{margin:5px 0 0;font-size:13.5px;color:var(--ink-2);line-height:1.55}
+.sp-body .chips{margin-top:9px}
+
 /* footer */
 .foot{margin:30px 16px 12px;padding:18px 0 6px;border-top:1px solid var(--line);text-align:center}
 .foot .brand{font-family:var(--serif);font-size:14px;font-weight:800;letter-spacing:.02em}

@@ -294,6 +294,19 @@
       '<div class="block"><div class="sec-head"><span class="emoji">✨</span><div><h2>' + esc(s.amenitiesTitle) + '</h2></div></div>' +
         '<div class="chips">' + s.amenities.map(function (a) { return '<span class="chip">' + esc(a) + '</span>'; }).join('') + '</div>' +
       '</div>' +
+      '<div class="block">' +
+        '<div class="sec-head"><span class="emoji">🖼️</span><div><h2>' + esc(s.spacesTitle) + '</h2><p>' + esc(s.spacesSub) + '</p></div></div>' +
+        s.spaces.map(function (sp) {
+          return '<div class="sp-card">' +
+            '<div class="sp-fig" data-action="lightbox" data-src="' + asset(sp.photo) + '" role="button" tabindex="0" aria-label="' + esc(sp.title) + '">' +
+              '<img src="' + asset(sp.photo) + '" alt="' + esc(sp.title) + '" loading="lazy">' +
+              '<span class="zoom">🔍 ' + esc(d.ui.zoom) + '</span></div>' +
+            '<div class="sp-body"><h3><span class="em">' + sp.icon + '</span>' + esc(sp.title) + '</h3>' +
+              '<p>' + esc(sp.body) + '</p>' +
+              '<div class="chips">' + sp.chips.map(function (c) { return '<span class="chip">' + esc(c) + '</span>'; }).join('') + '</div>' +
+            '</div></div>';
+        }).join('') +
+      '</div>' +
       foot(d) + '</div>';
   }
 

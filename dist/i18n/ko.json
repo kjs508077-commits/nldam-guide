@@ -201,6 +201,79 @@
       "청소기",
       "화재 경보기",
       "일산화탄소 경보기"
+    ],
+    "spacesTitle": "공간별 소개",
+    "spacesSub": "사진을 누르면 크게 볼 수 있어요",
+    "spaces": [
+      {
+        "key": "dining",
+        "icon": "🍽️",
+        "title": "다이닝 · 거실",
+        "photo": "img/space-dining.webp",
+        "body": "네 사람이 앉는 식탁과 수납장이 있는 공간입니다. 주방과 이어져 있어 식사하고 이야기 나누기 좋아요.",
+        "chips": [
+          "식탁 4인",
+          "주방과 연결"
+        ]
+      },
+      {
+        "key": "bed1",
+        "icon": "🛏️",
+        "title": "침실 1",
+        "photo": "img/space-bed1.webp",
+        "body": "퀸 침대 두 개와 화장대, TV가 있는 침실입니다. 창으로 빛이 잘 들어옵니다.",
+        "chips": [
+          "퀸 침대 2",
+          "화장대",
+          "TV"
+        ]
+      },
+      {
+        "key": "bed2",
+        "icon": "🛏️",
+        "title": "침실 2",
+        "photo": "img/space-bed2.webp",
+        "body": "퀸 침대 하나가 있는 조용한 침실입니다. 화분과 원목 협탁이 놓여 있어요.",
+        "chips": [
+          "퀸 침대 1",
+          "화분"
+        ]
+      },
+      {
+        "key": "kitchen",
+        "icon": "🍳",
+        "title": "주방",
+        "photo": "img/space-kitchen.webp",
+        "body": "인덕션과 싱크대, 냉장고, 전자레인지가 갖춰져 있습니다. 조리도구와 식기도 준비되어 있어요.",
+        "chips": [
+          "인덕션",
+          "냉장고",
+          "전자레인지"
+        ]
+      },
+      {
+        "key": "bath",
+        "icon": "🛁",
+        "title": "욕실",
+        "photo": "img/space-bath.webp",
+        "body": "샤워기와 세면대, 변기가 있는 욕실입니다. 샴푸와 바디워시가 준비되어 있어요.",
+        "chips": [
+          "샤워",
+          "세면대",
+          "변기"
+        ]
+      },
+      {
+        "key": "laundry",
+        "icon": "🧺",
+        "title": "세탁실",
+        "photo": "img/space-laundry.webp",
+        "body": "세탁기와 건조기가 붙박이로 들어간 세탁 공간입니다. 세제는 캡슐 1개만 사용해 주세요.",
+        "chips": [
+          "세탁기",
+          "건조기"
+        ]
+      }
     ]
   },
   "guide": {

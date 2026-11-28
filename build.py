@@ -18,7 +18,9 @@ ROOT = pathlib.Path(__file__).resolve().parent
 LANGS = ["ko", "en", "zh", "ja"]
 IMG = ["img/hero.webp", "img/room.webp", "img/map-route.webp", "img/video-frame.webp",
        "img/doorlock-out.webp", "img/washer-panel.webp", "img/dryer-panel.webp",
-       "img/detergent-pod.webp", "img/laundry-basket.webp"]
+       "img/detergent-pod.webp", "img/laundry-basket.webp",
+       "img/space-dining.webp", "img/space-bed1.webp", "img/space-bed2.webp",
+       "img/space-kitchen.webp", "img/space-bath.webp", "img/space-laundry.webp"]
 REQUIRED = {
     "door code": "0055*",
     "wifi id": "U+Net65A4",

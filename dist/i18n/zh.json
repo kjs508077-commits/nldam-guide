@@ -201,6 +201,79 @@
       "吸尘器",
       "火灾报警器",
       "一氧化碳报警器"
+    ],
+    "spacesTitle": "空间介绍",
+    "spacesSub": "点击照片可放大查看",
+    "spaces": [
+      {
+        "key": "dining",
+        "icon": "🍽️",
+        "title": "餐厅 · 客厅",
+        "photo": "img/space-dining.webp",
+        "body": "有四人餐桌和储物柜的空间，与厨房相连，适合用餐和聊天。",
+        "chips": [
+          "四人餐桌",
+          "与厨房相连"
+        ]
+      },
+      {
+        "key": "bed1",
+        "icon": "🛏️",
+        "title": "卧室 1",
+        "photo": "img/space-bed1.webp",
+        "body": "有两张双人床、梳妆台和电视的卧室。窗户采光很好。",
+        "chips": [
+          "双人床 2",
+          "梳妆台",
+          "电视"
+        ]
+      },
+      {
+        "key": "bed2",
+        "icon": "🛏️",
+        "title": "卧室 2",
+        "photo": "img/space-bed2.webp",
+        "body": "只有一张双人床的安静卧室，配有绿植和木质床头柜。",
+        "chips": [
+          "双人床 1",
+          "绿植"
+        ]
+      },
+      {
+        "key": "kitchen",
+        "icon": "🍳",
+        "title": "厨房",
+        "photo": "img/space-kitchen.webp",
+        "body": "配有电磁炉、水槽、冰箱和微波炉。厨具和餐具也已备好。",
+        "chips": [
+          "电磁炉",
+          "冰箱",
+          "微波炉"
+        ]
+      },
+      {
+        "key": "bath",
+        "icon": "🛁",
+        "title": "浴室",
+        "photo": "img/space-bath.webp",
+        "body": "有淋浴、洗手台和马桶。提供洗发水和沐浴露。",
+        "chips": [
+          "淋浴",
+          "洗手台",
+          "马桶"
+        ]
+      },
+      {
+        "key": "laundry",
+        "icon": "🧺",
+        "title": "洗衣间",
+        "photo": "img/space-laundry.webp",
+        "body": "内嵌洗衣机与烘干机。洗涤剂请只使用 1 颗。",
+        "chips": [
+          "洗衣机",
+          "烘干机"
+        ]
+      }
     ]
   },
   "guide": {

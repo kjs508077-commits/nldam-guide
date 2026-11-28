@@ -201,6 +201,79 @@
       "Vacuum",
       "Smoke alarm",
       "CO alarm"
+    ],
+    "spacesTitle": "Rooms at a glance",
+    "spacesSub": "Tap a photo to see it larger",
+    "spaces": [
+      {
+        "key": "dining",
+        "icon": "🍽️",
+        "title": "Dining & living",
+        "photo": "img/space-dining.webp",
+        "body": "A dining space with a table for four and a storage console, open to the kitchen — good for meals and conversation.",
+        "chips": [
+          "Table for 4",
+          "Opens to kitchen"
+        ]
+      },
+      {
+        "key": "bed1",
+        "icon": "🛏️",
+        "title": "Bedroom 1",
+        "photo": "img/space-bed1.webp",
+        "body": "A bedroom with two queen beds, a vanity and a TV. Plenty of light comes through the window.",
+        "chips": [
+          "2 queen beds",
+          "Vanity",
+          "TV"
+        ]
+      },
+      {
+        "key": "bed2",
+        "icon": "🛏️",
+        "title": "Bedroom 2",
+        "photo": "img/space-bed2.webp",
+        "body": "A quiet bedroom with one queen bed, a plant and a wooden nightstand.",
+        "chips": [
+          "1 queen bed",
+          "Plant"
+        ]
+      },
+      {
+        "key": "kitchen",
+        "icon": "🍳",
+        "title": "Kitchen",
+        "photo": "img/space-kitchen.webp",
+        "body": "Induction cooktop, sink, fridge and microwave. Cookware and dishes are provided.",
+        "chips": [
+          "Induction",
+          "Fridge",
+          "Microwave"
+        ]
+      },
+      {
+        "key": "bath",
+        "icon": "🛁",
+        "title": "Bathroom",
+        "photo": "img/space-bath.webp",
+        "body": "A bathroom with a shower, sink and toilet. Shampoo and body wash are provided.",
+        "chips": [
+          "Shower",
+          "Sink",
+          "Toilet"
+        ]
+      },
+      {
+        "key": "laundry",
+        "icon": "🧺",
+        "title": "Laundry",
+        "photo": "img/space-laundry.webp",
+        "body": "A built-in laundry closet with a washer and dryer. Please use only one detergent pod.",
+        "chips": [
+          "Washer",
+          "Dryer"
+        ]
+      }
     ]
   },
   "guide": {
