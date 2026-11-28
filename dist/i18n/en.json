@@ -1,10 +1,10 @@
 {
   "code": "en",
   "htmlLang": "en",
-  "docTitle": "Neuldam Stay · Guest Guide",
+  "docTitle": "Nldam Stay · Guest Guide",
   "brand": {
-    "name": "Neuldam Stay",
-    "en": "NEULDAM STAY",
+    "name": "Nldam Stay",
+    "en": "NLDAM STAY",
     "tagline": "A quiet home near Seoul Station"
   },
   "nav": {
@@ -25,10 +25,10 @@
   },
   "home": {
     "kicker": "SEOUL · YONGSAN",
-    "title": "Neuldam Stay",
+    "title": "Nldam Stay",
     "sub": "A 10-minute walk from Seoul Station, on the 2nd floor of a quiet alley",
     "badge": "Guest guide",
-    "greeting": "Welcome to Neuldam Stay 🌿",
+    "greeting": "Welcome to Nldam Stay 🌿",
     "greetingSub": "Make yourself at home. Everything you need is in one place.",
     "checkin": {
       "label": "Check-in",
@@ -109,7 +109,7 @@
     },
     "mapPhoto": {
       "title": "Walking map",
-      "hint": "Seoul Station Exit 15 → Neuldam Stay",
+      "hint": "Seoul Station Exit 15 → Nldam Stay",
       "cap": "Tap the photo to see it larger. Check your direction at the spots marked with photos.",
       "zoom": "View larger"
     },

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Build + validate the Neuldam Stay guest guide.
+ * Build + validate the Nldam Stay guest guide.
  * Static site: index.html, assets/, i18n/, img/  ->  dist/
  * Run: npm run build          (validation + dist)
  *      node scripts/build.mjs --preview   (also writes a self-contained HTML)

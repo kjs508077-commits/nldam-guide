@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build + validate the Neuldam Stay guest guide.
+"""Build + validate the Nldam Stay guest guide.
 
 This project is a static site (no bundler): index.html, assets/, i18n/, img/.
 `python3 build.py` validates the four language files against each other and

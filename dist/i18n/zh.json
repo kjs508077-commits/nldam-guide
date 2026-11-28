@@ -1,10 +1,10 @@
 {
   "code": "zh",
   "htmlLang": "zh-Hans",
-  "docTitle": "Neuldam Stay · 住宿指南",
+  "docTitle": "Nldam Stay · 住宿指南",
   "brand": {
-    "name": "Neuldam Stay",
-    "en": "NEULDAM STAY",
+    "name": "Nldam Stay",
+    "en": "NLDAM STAY",
     "tagline": "首尔站附近安静小巷里的家"
   },
   "nav": {
@@ -25,10 +25,10 @@
   },
   "home": {
     "kicker": "首尔 · 龙山区",
-    "title": "Neuldam Stay",
+    "title": "Nldam Stay",
     "sub": "距离首尔站步行10分钟，安静小巷二层的家",
     "badge": "住宿指南",
-    "greeting": "欢迎来到 Neuldam Stay 🌿",
+    "greeting": "欢迎来到 Nldam Stay 🌿",
     "greetingSub": "请像在自己家一样自在。需要的信息都在这里。",
     "checkin": {
       "label": "入住",
@@ -109,7 +109,7 @@
     },
     "mapPhoto": {
       "title": "步行地图",
-      "hint": "首尔站15号出口 → Neuldam Stay",
+      "hint": "首尔站15号出口 → Nldam Stay",
       "cap": "点击图片可放大。在标有照片的位置确认方向。",
       "zoom": "放大查看"
     },

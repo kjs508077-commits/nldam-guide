@@ -1,10 +1,10 @@
 {
   "code": "ja",
   "htmlLang": "ja",
-  "docTitle": "Neuldam Stay · ゲストガイド",
+  "docTitle": "Nldam Stay · ゲストガイド",
   "brand": {
-    "name": "Neuldam Stay",
-    "en": "NEULDAM STAY",
+    "name": "Nldam Stay",
+    "en": "NLDAM STAY",
     "tagline": "ソウル駅近く、静かな路地の家"
   },
   "nav": {
@@ -25,10 +25,10 @@
   },
   "home": {
     "kicker": "SEOUL · YONGSAN",
-    "title": "Neuldam Stay",
+    "title": "Nldam Stay",
     "sub": "ソウル駅から徒歩10分、静かな路地の2階の家",
     "badge": "ゲストガイド",
-    "greeting": "Neuldam Stay へようこそ 🌿",
+    "greeting": "Nldam Stay へようこそ 🌿",
     "greetingSub": "どうぞごゆっくりお過ごしください。必要な情報をここにまとめました。",
     "checkin": {
       "label": "チェックイン",
@@ -109,7 +109,7 @@
     },
     "mapPhoto": {
       "title": "徒歩ルートマップ",
-      "hint": "ソウル駅15番出口 → Neuldam Stay",
+      "hint": "ソウル駅15番出口 → Nldam Stay",
       "cap": "写真をタップすると拡大できます。写真が表示された地点で方向を確認してください。",
       "zoom": "拡大する"
     },

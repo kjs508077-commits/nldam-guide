@@ -1,4 +1,4 @@
-/* 늘담스테이 · Neuldam Stay — guest guide */
+/* 늘담스테이 · Nldam Stay — guest guide */
 (function () {
   'use strict';
 
@@ -501,6 +501,6 @@
       });
   }
 
-  window.NeuldamGuide = { go: go, setLang: setLang, state: state };
+  window.NldamGuide = { go: go, setLang: setLang, state: state };
   init();
 })();
