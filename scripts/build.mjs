@@ -89,6 +89,8 @@ writeFileSync(join(dist, '.nojekyll'), '');
     const digest = createHash('sha1').update(readFileSync(join(dist, 'assets', name))).digest('hex').slice(0, 8);
     html = html.split(`assets/${name}"`).join(`assets/${name}?v=${digest}"`);
   }
+  const iver = createHash('sha1').update(LANGS.map((c) => readFileSync(join(dist, 'i18n', `${c}.json`))).reduce((a, b) => Buffer.concat([a, b]), Buffer.alloc(0))).digest('hex').slice(0, 8);
+  html = html.split('<meta name="nd-ver" content="">').join(`<meta name="nd-ver" content="${iver}">`);
   writeFileSync(idx, html);
 }
 for (const f of IMG) if (!existsSync(join(dist, f))) fail('missing asset ' + f);

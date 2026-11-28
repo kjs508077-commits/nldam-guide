@@ -109,6 +109,8 @@ def main() -> None:
     for name in ["style.css", "app.js"]:
         digest = hashlib.sha1((dist / "assets" / name).read_bytes()).hexdigest()[:8]
         html = html.replace("assets/" + name + '"', "assets/" + name + "?v=" + digest + '"')
+    iver = hashlib.sha1(b"".join((dist / "i18n" / (c + ".json")).read_bytes() for c in LANGS)).hexdigest()[:8]
+    html = html.replace('<meta name="nd-ver" content="">', '<meta name="nd-ver" content="' + iver + '">')
     idx.write_text(html, encoding="utf-8")
     (dist / ".nojekyll").write_text("", encoding="utf-8")
 

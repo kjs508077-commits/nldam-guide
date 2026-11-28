@@ -21,6 +21,10 @@
   var state = { lang: 'ko', route: 'home', checks: {}, acc: '' };
   var DATA = {};
   var inline = !!window.__INLINE_PREVIEW__;
+  var VER = (function () {
+    var m = document.querySelector('meta[name="nd-ver"]');
+    return m ? (m.getAttribute('content') || '') : '';
+  })();
 
   var app = document.getElementById('app');
   var tabbar = document.getElementById('tabbar');
@@ -565,7 +569,7 @@
       DATA[code] = window.__I18N_DATA__[code];
       return Promise.resolve(DATA[code]);
     }
-    return fetch('i18n/' + code + '.json', { cache: 'no-cache' })
+    return fetch('i18n/' + code + '.json' + (VER ? '?v=' + VER : ''), { cache: 'no-cache' })
       .then(function (r) { if (!r.ok) throw new Error('i18n ' + code); return r.json(); })
       .then(function (json) { DATA[code] = json; return json; });
   }
