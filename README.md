@@ -63,7 +63,7 @@ var DOOR = '0055*';
 - **저장소**: https://github.com/kjs508077-commits/nldam-guide (public)
   - `main` = 소스, `gh-pages` = `dist/` 내용만 루트에 (Pages 소스: `gh-pages` / `(root)`, legacy build)
 - **재배포**: `sh deploy.sh` — 빌드 → `main` 푸시 → `gh-pages` 강제 푸시. 1~2분 뒤 반영.
-  (이 환경에서 GitHub 인증은 포워드 프록시 경유가 필요하며 스크립트에 반영돼 있습니다.)
+  (이 작업 환경의 git은 GitHub 연결로 이미 로그인돼 있어 별도 토큰·프록시 설정이 필요 없습니다. 프록시를 강제로 걸면 403이 납니다.)
 - **QR**: `python3 make_qr.py "https://kjs508077-commits.github.io/nldam-guide/" downloads/neuldam-guide-qr.png`
 - `robots.txt`가 `Disallow: /`로 검색 색인을 막습니다. 링크는 게스트에게만 전달하세요.
 - 다른 호스팅(Vercel 등)으로도 그대로 가능: Output Directory `dist`
