@@ -8,6 +8,7 @@ copies everything into dist/ ready for Vercel, GitHub Pages or any static host.
 file used to check rendering in a browser.
 """
 import base64
+import hashlib
 import json
 import pathlib
 import shutil
@@ -101,6 +102,14 @@ def main() -> None:
     for folder in ["assets", "i18n", "img"]:
         shutil.copytree(ROOT / folder, dist / folder)
     (dist / "robots.txt").write_text("User-agent: *\nDisallow:\n", encoding="utf-8")
+
+    # cache-busting: stamp css/js URLs in dist/index.html with their content hash
+    idx = dist / "index.html"
+    html = idx.read_text(encoding="utf-8")
+    for name in ["style.css", "app.js"]:
+        digest = hashlib.sha1((dist / "assets" / name).read_bytes()).hexdigest()[:8]
+        html = html.replace("assets/" + name + '"', "assets/" + name + "?v=" + digest + '"')
+    idx.write_text(html, encoding="utf-8")
     (dist / ".nojekyll").write_text("", encoding="utf-8")
 
     for f in IMG:

@@ -5,6 +5,7 @@
  * Run: npm run build          (validation + dist)
  *      node scripts/build.mjs --preview   (also writes a self-contained HTML)
  */
+import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync, existsSync, mkdirSync, rmSync, cpSync, readdirSync, statSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -79,6 +80,17 @@ cpSync(join(ROOT, 'index.html'), join(dist, 'index.html'));
 for (const f of ['assets', 'i18n', 'img']) cpSync(join(ROOT, f), join(dist, f), { recursive: true });
 writeFileSync(join(dist, 'robots.txt'), 'User-agent: *\nDisallow:\n');
 writeFileSync(join(dist, '.nojekyll'), '');
+
+// cache-busting: stamp css/js URLs in dist/index.html with their content hash
+{
+  const idx = join(dist, 'index.html');
+  let html = readFileSync(idx, 'utf8');
+  for (const name of ['style.css', 'app.js']) {
+    const digest = createHash('sha1').update(readFileSync(join(dist, 'assets', name))).digest('hex').slice(0, 8);
+    html = html.split(`assets/${name}"`).join(`assets/${name}?v=${digest}"`);
+  }
+  writeFileSync(idx, html);
+}
 for (const f of IMG) if (!existsSync(join(dist, f))) fail('missing asset ' + f);
 
 const files = readdirSync(dist, { recursive: true }).filter((f) => statSync(join(dist, f)).isFile());
