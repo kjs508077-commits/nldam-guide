@@ -323,7 +323,7 @@ main{padding:0 0 8px;outline:none}
 .acc .steps{margin-top:4px}
 .acc-body .figbox{display:flex;align-items:center;justify-content:center;background:var(--surface-2);padding:8px}
 .acc-body .figbox img{width:auto;max-width:100%;max-height:300px;border-radius:10px}
-.acc-body .figbox .zoom{right:8px;bottom:8px}
+.acc-body .figbox .zoom{right:6px;bottom:6px;font-size:10px;padding:3px 7px;opacity:.9}
 .acc-body .figure{margin-top:10px}
 .chip-x{background:#FDF0EA;border-color:#F0D2C3;color:#9B4A27}
 
