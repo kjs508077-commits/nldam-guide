@@ -264,7 +264,9 @@
         a.items.map(function (it) { return appCard(it, d); }).join('') +
         '<div class="figcap" style="margin-top:8px">' + esc(a.hint) + '</div>' +
       '</div>' +
-      '<div class="block">' + g.items.map(function (it) {
+      '<div class="block">' +
+        '<div class="sec-head"><span class="emoji">🏠</span><div><h2>' + esc(g.otherTitle) + '</h2><p>' + esc(g.otherSub) + '</p></div></div>' +
+        g.items.map(function (it) {
         return '<div class="card" style="margin-top:10px"><h3><span class="em">' + it.icon + '</span>' + esc(it.title) + '</h3><p>' + esc(it.body) + '</p></div>';
       }).join('') + '</div>' +
       '<div class="block">' +

@@ -220,21 +220,6 @@
     },
     "items": [
       {
-        "icon": "❄️",
-        "title": "Air conditioning",
-        "body": "Turn it on and off with the remote. If you can't find the remote, check the nightstand or the vanity drawer. Please turn it off when you check out."
-      },
-      {
-        "icon": "🔥",
-        "title": "Heating & hot water",
-        "body": "Floor heating. Please leave the boiler alone and message the host first if you feel cold or hot. Details are in the 'Boiler' card above."
-      },
-      {
-        "icon": "🧺",
-        "title": "Washer & dryer",
-        "body": "Use only one detergent pod, inside the drum. Photos and steps are in the 'Washer & dryer' card above."
-      },
-      {
         "icon": "🍳",
         "title": "Kitchen",
         "body": "Cookware and dishes are provided. Always turn on the range hood when cooking. Please do not cook strong-smelling food such as meat or fish."
@@ -527,7 +512,9 @@
           ]
         }
       ]
-    }
+    },
+    "otherTitle": "Also in the house",
+    "otherSub": "Kitchen · TV · amenities"
   },
   "trash": {
     "title": "Trash & recycling",
