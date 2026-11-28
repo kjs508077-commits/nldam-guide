@@ -355,8 +355,6 @@
             {
               "type": "steps",
               "title": "外から開けるとき",
-              "photo": "img/doorlock-out.webp",
-              "cap": "外側のドアロック (SYNC)",
               "steps": [
                 {
                   "t": "スライドカバーを上に上げる",
@@ -370,17 +368,28 @@
                   "t": "カバーを戻す",
                   "d": "ドアが開きます。"
                 }
+              ],
+              "photos": [
+                {
+                  "src": "img/doorlock-out-closed.webp",
+                  "cap": "ふだんの状態・赤いカバーが閉じています"
+                },
+                {
+                  "src": "img/doorlock-out-open.webp",
+                  "cap": "カバーを上に上げると青い数字ボタン"
+                }
               ]
             },
             {
               "type": "diagram",
               "kind": "doorIn",
               "title": "中から開けるとき",
+              "photo": "img/doorlock-in.webp",
               "pushLabel": "Push",
               "pushNote": "開/閉 ボタン",
               "leverLabel": "レバー",
               "leverBad": "絶対に回さないで！",
-              "caption": "赤い丸の中の「開/閉」ボタンを手で押すと開きます。",
+              "caption": "内側の様子 — 中央の「開 / 閉」ボタン（Push）を手で押し、左のレバーは回さないでください。",
               "steps": [
                 {
                   "t": "「開/閉」ボタンを押す (Push)",
@@ -413,6 +422,16 @@
               "icon": "🔥",
               "t": "できればボイラーは触らないでください",
               "d": "寒い・暑いときは、まずホストにメッセージをお送りください。すぐに調整します。"
+            },
+            {
+              "type": "photo",
+              "src": "img/boiler-panel.webp",
+              "cap": "実際のリモコン（リンナイ WF-S200）— 左の + / − ボタンだけを使います"
+            },
+            {
+              "type": "note",
+              "icon": "👆",
+              "text": "写真で「No touch」と表示された右側・下のボタン（電源 · 外出 · 自動/省エネ · 予約）は押さないでください。温度は左の + / − ボタンで 1℃ずつ調整してください。"
             },
             {
               "type": "diagram",

@@ -17,7 +17,8 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent
 LANGS = ["ko", "en", "zh", "ja"]
 IMG = ["img/hero.webp", "img/room.webp", "img/map-route.webp", "img/video-frame.webp",
-       "img/doorlock-out.webp", "img/washer-panel.webp", "img/dryer-panel.webp",
+       "img/doorlock-out-closed.webp", "img/doorlock-out-open.webp", "img/doorlock-in.webp",
+       "img/boiler-panel.webp", "img/washer-panel.webp", "img/dryer-panel.webp",
        "img/detergent-pod.webp", "img/laundry-basket.webp",
        "img/space-dining.webp", "img/space-bed1.webp", "img/space-bed2.webp",
        "img/space-kitchen.webp", "img/space-bath.webp", "img/space-laundry.webp"]
@@ -108,6 +109,14 @@ def main() -> None:
     # cache-busting: stamp css/js URLs in dist/index.html with their content hash
     idx = dist / "index.html"
     html = idx.read_text(encoding="utf-8")
+    # every image gets its own content hash, exposed to asset() in app.js
+    imgver = {}
+    for f in IMG:
+        if not (dist / f).exists():
+            fail("missing asset " + f)
+        imgver[f] = hashlib.sha1((dist / f).read_bytes()).hexdigest()[:8]
+    html = html.replace('<script src="assets/app.js">',
+                        '<script>window.__IMGVER__=' + json.dumps(imgver, sort_keys=True) + ';</script>\n<script src="assets/app.js">')
     for name in ["style.css", "app.js"]:
         digest = hashlib.sha1((dist / "assets" / name).read_bytes()).hexdigest()[:8]
         html = html.replace("assets/" + name + '"', "assets/" + name + "?v=" + digest + '"')
@@ -115,10 +124,6 @@ def main() -> None:
     html = html.replace('<meta name="nd-ver" content="">', '<meta name="nd-ver" content="' + iver + '">')
     idx.write_text(html, encoding="utf-8")
     (dist / ".nojekyll").write_text("", encoding="utf-8")
-
-    for f in IMG:
-        if not (dist / f).exists():
-            fail("missing asset " + f)
 
     total = sum(p.stat().st_size for p in dist.rglob("*") if p.is_file())
     print("dist: %d files, %.1f KB" % (sum(1 for p in dist.rglob('*') if p.is_file()), total / 1024))

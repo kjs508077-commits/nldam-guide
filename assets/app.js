@@ -44,7 +44,9 @@
   }
   function asset(p) {
     var m = window.__ASSETS__;
-    return (inline && m && m[p]) ? m[p] : p;
+    if (inline && m && m[p]) return m[p];
+    var v = window.__IMGVER__;
+    return (v && v[p]) ? p + '?v=' + v[p] : p;
   }
   function ext(url, label, cls) {
     return '<a class="' + (cls || 'btn') + '" href="' + esc(url) + '" target="_blank" rel="noopener">' + label + '</a>';
@@ -185,8 +187,17 @@
       return '<div class="step"><span class="n">' + (i + 1) + '</span><span class="tx"><b>' + esc(s.t) + '</b><span>' + esc(s.d) + '</span></span></div>';
     }).join('') + '</div>';
   }
-  function diagramDoorIn(b) {
+  function photoRow(items, d) {
+    return '<div class="prow">' + items.map(function (p) {
+      return '<figure class="pfig">' +
+        '<div class="pimg" data-action="lightbox" data-src="' + asset(p.src) + '" role="button" tabindex="0" aria-label="' + esc(p.cap) + '">' +
+        '<img src="' + asset(p.src) + '" alt="' + esc(p.cap) + '" loading="lazy"></div>' +
+        (p.cap ? '<figcaption>' + esc(p.cap) + '</figcaption>' : '') + '</figure>';
+    }).join('') + '</div>';
+  }
+  function diagramDoorIn(b, d) {
     return '<div class="blk">' + blkHead(b.title) +
+      (b.photo ? figbox(b.photo, '', b.title, d) : '') +
       '<div class="pair">' +
         '<div class="pair-c bad"><span class="pair-x">🚫</span><b>' + esc(b.leverLabel) + '</b><span>' + esc(b.leverBad) + '</span></div>' +
         '<div class="pair-c good"><span class="pair-x">👆</span><b>' + esc(b.pushLabel) + '</b><span>' + esc(b.pushNote) + '</span></div>' +
@@ -216,7 +227,7 @@
   function appBlock(b, d, item) {
     if (b.type === 'steps') {
       return '<div class="blk">' + blkHead(b.title) +
-        (b.photo ? figbox(b.photo, b.cap, b.title, d) : '') +
+        (b.photos ? photoRow(b.photos, d) : (b.photo ? figbox(b.photo, b.cap, b.title, d) : '')) +
         stepList(b.steps) + '</div>';
     }
     if (b.type === 'warn') {
@@ -234,7 +245,7 @@
         (b.note ? '<div class="figcap" style="margin-top:8px">' + esc(b.note) + '</div>' : '') + '</div>';
     }
     if (b.type === 'diagram') {
-      return b.kind === 'boiler' ? diagramBoiler(b, item) : diagramDoorIn(b);
+      return b.kind === 'boiler' ? diagramBoiler(b, item) : diagramDoorIn(b, d);
     }
     return '';
   }

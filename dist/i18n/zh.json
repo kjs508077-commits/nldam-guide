@@ -355,8 +355,6 @@
             {
               "type": "steps",
               "title": "从外面开门",
-              "photo": "img/doorlock-out.webp",
-              "cap": "外侧门锁 (SYNC)",
               "steps": [
                 {
                   "t": "向上推开滑盖",
@@ -370,17 +368,28 @@
                   "t": "把滑盖推回去",
                   "d": "门就会打开。"
                 }
+              ],
+              "photos": [
+                {
+                  "src": "img/doorlock-out-closed.webp",
+                  "cap": "平时：红色盖子合上"
+                },
+                {
+                  "src": "img/doorlock-out-open.webp",
+                  "cap": "向上推开盖子，出现蓝色数字键"
+                }
               ]
             },
             {
               "type": "diagram",
               "kind": "doorIn",
               "title": "从里面开门",
+              "photo": "img/doorlock-in.webp",
               "pushLabel": "Push",
               "pushNote": "开/锁 按钮",
               "leverLabel": "把手",
               "leverBad": "绝对不要转动！",
-              "caption": "用手按红圈内的“开/锁”按钮即可开门。",
+              "caption": "内侧样子——用手按中间的“开 / 锁”按钮（Push），左侧把手请不要转动。",
               "steps": [
                 {
                   "t": "按“开/锁”按钮 (Push)",
@@ -413,6 +422,16 @@
               "icon": "🔥",
               "t": "请尽量不要动锅炉",
               "d": "如果觉得冷或热，请先给房东发消息。房东会马上为您调整。"
+            },
+            {
+              "type": "photo",
+              "src": "img/boiler-panel.webp",
+              "cap": "实际控制器（林内 WF-S200）——只使用左侧 + / − 按钮"
+            },
+            {
+              "type": "note",
+              "icon": "👆",
+              "text": "照片中标注“No touch”的右侧和下方按钮（电源 · 外出 · 自动/节能 · 预约）请不要按。温度只用左侧 + / − 按钮每次调节 1℃。"
             },
             {
               "type": "diagram",

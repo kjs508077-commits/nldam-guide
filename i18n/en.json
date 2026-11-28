@@ -355,8 +355,6 @@
             {
               "type": "steps",
               "title": "Opening from outside",
-              "photo": "img/doorlock-out.webp",
-              "cap": "Outer door lock (SYNC)",
               "steps": [
                 {
                   "t": "Lift the slide cover up",
@@ -370,17 +368,28 @@
                   "t": "Slide the cover back down",
                   "d": "The door opens."
                 }
+              ],
+              "photos": [
+                {
+                  "src": "img/doorlock-out-closed.webp",
+                  "cap": "Normal: the red cover is closed"
+                },
+                {
+                  "src": "img/doorlock-out-open.webp",
+                  "cap": "Lift the cover to see the blue keypad"
+                }
               ]
             },
             {
               "type": "diagram",
               "kind": "doorIn",
               "title": "Opening from inside",
+              "photo": "img/doorlock-in.webp",
               "pushLabel": "Push",
               "pushNote": "Open / Lock button",
               "leverLabel": "Lever",
               "leverBad": "Never turn it!",
-              "caption": "Press the Open / Lock button inside the red circle with your hand.",
+              "caption": "Inside — press the middle Open / Lock button (Push) with your hand, and never turn the lever on the left.",
               "steps": [
                 {
                   "t": "Press the Open / Lock button",
@@ -413,6 +422,16 @@
               "icon": "🔥",
               "t": "Please do not touch the boiler if possible",
               "d": "If you feel cold or hot, message the host first. The host will adjust it for you right away."
+            },
+            {
+              "type": "photo",
+              "src": "img/boiler-panel.webp",
+              "cap": "The actual controller (Rinnai WF-S200) — use only the left + / − buttons"
+            },
+            {
+              "type": "note",
+              "icon": "👆",
+              "text": "Do not press the buttons marked “No touch” on the right and at the bottom (Power · Away · Auto/Saving · Timer). Change the temperature only with the left + / − buttons, 1℃ at a time."
             },
             {
               "type": "diagram",
