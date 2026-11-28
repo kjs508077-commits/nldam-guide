@@ -7,7 +7,7 @@
 - 사용법 — 현관 비밀번호, 와이파이(원클릭 복사), 가전제품 매뉴얼(도어락·보일러·에어컨·세탁기/건조기, 펼침 카드), 주방·TV, 이용 규칙
 - 쓰레기 — 테라스 분리수거 안내
 - 퇴실 — 11:00 체크리스트(진행 표시)
-- 그 밖에 공간 소개, 주변 편의(편의점·마트·식당·약국·서울로7017), 문의·긴급 연락
+- 그 밖에 공간 소개(사진으로 보는 다이닝·침실·주방·욕실·세탁실), 주변 편의(편의점·마트·식당·약국·서울로7017), 문의·긴급 연락
 
 ## 실행 / 빌드
 
@@ -33,6 +33,7 @@ assets/app.js         라우팅 · 4개 국어 전환 · 복사 · 라이트박�
 i18n/{ko,en,zh,ja}.json  모든 문구 (구조가 같아야 함)
 img/                  hero · room · map-route(노션 지도 사진) · video-frame(영상 첫 장면)
                       + 가전 매뉴얼 사진(doorlock-out · washer-panel · dryer-panel · detergent-pod · laundry-basket)
+                      + 공간 사진(space-dining · space-bed1 · space-bed2 · space-kitchen · space-bath · space-laundry)
 scripts/build.mjs     빌드·검증
 scripts/serve.mjs     로컬 서빙
 build.py              같은 빌드의 파이썬 버전
