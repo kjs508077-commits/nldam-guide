@@ -178,12 +178,12 @@
       },
       {
         "icon": "🧺",
-        "t": "Laundry",
+        "t": "Laundry · veranda",
         "d": "Washer · dryer"
       },
       {
         "icon": "🌿",
-        "t": "Terrace",
+        "t": "Veranda (terrace)",
         "d": "Trash & recycling"
       }
     ],
@@ -268,7 +268,7 @@
         "icon": "🧺",
         "title": "Laundry",
         "photo": "img/space-laundry.webp",
-        "body": "A built-in laundry closet with a washer and dryer. Please use only one detergent pod.",
+        "body": "A built-in laundry space with a washer and dryer, on the veranda (terrace). The veranda door is in the big bedroom (the room with two queen beds), on the wall below the beds at the foot of the beds. Please use only one detergent pod.",
         "chips": [
           "Washer",
           "Dryer"
@@ -517,8 +517,13 @@
           "title": "Washer & dryer",
           "model": "Samsung drum · washer below / dryer above",
           "tone": "plain",
-          "summary": "One detergent pod, inside the drum",
+          "summary": "Veranda door below the big bed · one detergent pod",
           "blocks": [
+            {
+              "type": "note",
+              "icon": "🚪",
+              "text": "The washer and dryer are on the veranda (terrace). The veranda door is in the big bedroom — the room with two queen beds — on the wall below the beds, at the foot-of-the-beds side. Walk past the foot of the beds and you will see the door."
+            },
             {
               "type": "warn",
               "icon": "🧼",
@@ -610,7 +615,7 @@
   },
   "trash": {
     "title": "Trash & recycling",
-    "sub": "Bags and a food bin are on the terrace",
+    "sub": "Bags and a food bin are on the veranda (terrace) · door below the beds in the big bedroom",
     "steps": [
       {
         "t": "Sort it out",
@@ -631,7 +636,7 @@
     ],
     "where": {
       "title": "Where are the bins?",
-      "body": "General waste bags, recycling bags and the food waste bin are all on the terrace. Use them freely."
+      "body": "General waste bags, recycling bags and the food waste bin are all on the veranda (terrace). The veranda door is in the big bedroom — the room with two queen beds — on the wall below the beds, at the foot of the beds. Use them freely."
     },
     "tipTitle": "Easy to mix up",
     "tips": [
@@ -649,7 +654,7 @@
     "checklist": [
       {
         "id": "trash",
-        "t": "Sort the trash and leave it on the terrace"
+        "t": "Sort the trash and leave it on the veranda (terrace)"
       },
       {
         "id": "ac",
