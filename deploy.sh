@@ -7,15 +7,11 @@
 #   gh-pages  : dist/ 내용만 루트에 (Pages 소스 = gh-pages / (root), legacy build)
 # 사이트: https://kjs508077-commits.github.io/nldam-guide/
 #
-# 주의: 이 환경에서 GitHub 인증은 포워드 프록시를 거쳐야 한다(아래 export).
+# 인증: 이 작업 환경의 git은 GitHub 연결로 이미 로그인돼 있다.
+# (포워드 프록시를 강제로 걸면 403이 나므로 환경변수는 건드리지 않는다.)
 set -e
 cd "$(dirname "$0")"
 ROOT=$(pwd)
-
-export HTTPS_PROXY="$PICKLE_FORWARD_PROXY"
-export HTTP_PROXY="$PICKLE_FORWARD_PROXY"
-export SSL_CERT_FILE="$PICKLE_FORWARD_CA_FILE"
-export NO_PROXY=127.0.0.1,localhost
 
 REMOTE="https://github.com/kjs508077-commits/nldam-guide.git"
 NAME="kjs508077-commits"
@@ -30,7 +26,7 @@ if [ ! -d .git ]; then
   git config user.email "$MAIL"
 fi
 git add -A
-git commit -m "sync source" >/dev/null 2>&1 || true
+git commit -m "${COMMIT_MSG:-sync source}" >/dev/null 2>&1 || true
 git remote remove origin >/dev/null 2>&1 || true
 git remote add origin "$REMOTE"
 git push -u origin main
