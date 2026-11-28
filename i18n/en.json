@@ -222,17 +222,17 @@
       {
         "icon": "❄️",
         "title": "Air conditioning",
-        "body": "Use the remote to turn it on and off. Please switch it off when you check out."
+        "body": "Turn it on and off with the remote. If you can't find the remote, check the nightstand or the vanity drawer. Please turn it off when you check out."
       },
       {
         "icon": "🔥",
         "title": "Heating & hot water",
-        "body": "The floor is heated. Set the temperature on the wall thermostat and leave it around 20℃ when you go out. Hot water runs with the boiler."
+        "body": "Floor heating. Please leave the boiler alone and message the host first if you feel cold or hot. Details are in the 'Boiler' card above."
       },
       {
         "icon": "🧺",
         "title": "Washer & dryer",
-        "body": "Use one detergent capsule per wash. The capsules are next to the dryer. The dryer is free — put used towels in the basket in the laundry area."
+        "body": "Use only one detergent pod, inside the drum. Photos and steps are in the 'Washer & dryer' card above."
       },
       {
         "icon": "🍳",
@@ -280,7 +280,254 @@
         "icon": "🛎",
         "text": "If something is lost or damaged, tell the host first. Compensation may be charged under the platform's terms."
       }
-    ]
+    ],
+    "appliances": {
+      "title": "Appliance guide",
+      "sub": "Door lock · Boiler · Air conditioner · Washer & dryer",
+      "hint": "Tap a card to open",
+      "items": [
+        {
+          "key": "door",
+          "icon": "🔑",
+          "title": "Door lock",
+          "model": "SYNC SR-DEN",
+          "tone": "plain",
+          "summary": "Code outside, push button inside",
+          "blocks": [
+            {
+              "type": "steps",
+              "title": "Opening from outside",
+              "photo": "img/doorlock-out.webp",
+              "cap": "Outer door lock (SYNC)",
+              "steps": [
+                {
+                  "t": "Lift the slide cover up",
+                  "d": "The keypad appears."
+                },
+                {
+                  "t": "Enter the code 0055*",
+                  "d": "Press 0055 and then the star (*), not the hash (#)."
+                },
+                {
+                  "t": "Slide the cover back down",
+                  "d": "The door opens."
+                }
+              ]
+            },
+            {
+              "type": "diagram",
+              "kind": "doorIn",
+              "title": "Opening from inside",
+              "pushLabel": "Push",
+              "pushNote": "Open / Lock button",
+              "leverLabel": "Lever",
+              "leverBad": "Never turn it!",
+              "caption": "Press the Open / Lock button inside the red circle with your hand.",
+              "steps": [
+                {
+                  "t": "Press the Open / Lock button",
+                  "d": "Push it firmly with your hand and the door opens."
+                },
+                {
+                  "t": "Never turn the lever!",
+                  "d": "Turning the lever by force will break the lock."
+                }
+              ]
+            },
+            {
+              "type": "warn",
+              "icon": "🚫",
+              "t": "Turning the lever breaks the lock",
+              "d": "The inner lock works by pressing the button. Turning the lever can break the lock and jam the door. If the door won't open, message the host."
+            }
+          ]
+        },
+        {
+          "key": "boiler",
+          "icon": "🔥",
+          "title": "Boiler",
+          "model": "Rinnai WF-S200",
+          "tone": "warn",
+          "summary": "Please leave it alone · temperature only, 1℃ at a time",
+          "blocks": [
+            {
+              "type": "warn",
+              "icon": "🔥",
+              "t": "Please do not touch the boiler if possible",
+              "d": "If you feel cold or hot, message the host first. The host will adjust it for you right away."
+            },
+            {
+              "type": "diagram",
+              "kind": "boiler",
+              "title": "Control panel",
+              "lcdLabel": "Set temp",
+              "tempNote": "Heating temp · 1℃ steps",
+              "noTouchLabel": "Do not press",
+              "buttons": [
+                "Power",
+                "Away",
+                "Auto/Saving",
+                "Timer",
+                "Hot water"
+              ],
+              "caption": "A drawing of the actual control panel."
+            },
+            {
+              "type": "steps",
+              "title": "Only if you really need to adjust it",
+              "steps": [
+                {
+                  "t": "Use only the left Heating + / − buttons",
+                  "d": "They raise or lower the temperature by 1℃. These two buttons are fine to press."
+                },
+                {
+                  "t": "Do not change it by a lot at once",
+                  "d": "Raising or lowering the temperature too much at once can cause a malfunction."
+                }
+              ]
+            },
+            {
+              "type": "chips",
+              "title": "Never press these buttons",
+              "items": [
+                "Power",
+                "Away",
+                "Auto/Saving",
+                "Timer",
+                "Hot water"
+              ],
+              "note": "Other buttons change the settings and can stop the heating. If you pressed one by mistake, let the host know."
+            }
+          ]
+        },
+        {
+          "key": "aircon",
+          "icon": "❄️",
+          "title": "Air conditioner",
+          "model": "Remote control",
+          "tone": "plain",
+          "summary": "Use the remote · in the nightstand or vanity drawer",
+          "blocks": [
+            {
+              "type": "steps",
+              "title": "Control it with the remote",
+              "steps": [
+                {
+                  "t": "Press the power button on the remote",
+                  "d": "Set the temperature and fan speed as you like."
+                },
+                {
+                  "t": "Use it with the windows closed",
+                  "d": "Cooling does not work well with doors or windows open. Please turn it off when you check out."
+                }
+              ]
+            },
+            {
+              "type": "note",
+              "icon": "🔎",
+              "text": "If you can't find the remote, please check the nightstand or the vanity drawer."
+            },
+            {
+              "type": "note",
+              "icon": "💬",
+              "text": "If you still can't find it, message the host."
+            }
+          ]
+        },
+        {
+          "key": "laundry",
+          "icon": "🧺",
+          "title": "Washer & dryer",
+          "model": "Samsung drum · washer below / dryer above",
+          "tone": "plain",
+          "summary": "One detergent pod, inside the drum",
+          "blocks": [
+            {
+              "type": "warn",
+              "icon": "🧼",
+              "t": "Only ONE pod, inside the drum",
+              "d": "Use just one of the provided I&US all-in-one pods and put it inside the drum. Do not put it in the detergent drawer."
+            },
+            {
+              "type": "photo",
+              "src": "img/detergent-pod.webp",
+              "cap": "Provided detergent — I&US all-in-one pod"
+            },
+            {
+              "type": "steps",
+              "title": "Washer (below)",
+              "photo": "img/washer-panel.webp",
+              "cap": "Washer control panel",
+              "steps": [
+                {
+                  "t": "Power",
+                  "d": "Press the power button to turn it on."
+                },
+                {
+                  "t": "Turn the dial to Standard",
+                  "d": "Set the dial to the Standard course."
+                },
+                {
+                  "t": "Start",
+                  "d": "Press the Start button and washing begins."
+                }
+              ]
+            },
+            {
+              "type": "steps",
+              "title": "Dryer (above)",
+              "photo": "img/dryer-panel.webp",
+              "cap": "Dryer control panel",
+              "steps": [
+                {
+                  "t": "Move the laundry up",
+                  "d": "Move the wet laundry to the dryer above."
+                },
+                {
+                  "t": "Power",
+                  "d": "Press the dryer's power button."
+                },
+                {
+                  "t": "Turn the dial to Standard Dry",
+                  "d": "Set the dial to the Standard Dry course."
+                },
+                {
+                  "t": "Start",
+                  "d": "Press the Start button and drying begins."
+                }
+              ]
+            },
+            {
+              "type": "chips",
+              "title": "Please do not wash these",
+              "items": [
+                "Shoes",
+                "Bedding · blankets",
+                "Pet items",
+                "Very wet items"
+              ],
+              "note": "Fill the drum to 80% or less (4 kg or less). Overloading can cause a malfunction."
+            },
+            {
+              "type": "steps",
+              "title": "After washing · check-out",
+              "photo": "img/laundry-basket.webp",
+              "cap": "Folding laundry basket (WASHDAY)",
+              "steps": [
+                {
+                  "t": "Put the laundry in the basket",
+                  "d": "Put the dried laundry and used towels in the basket."
+                },
+                {
+                  "t": "Leave the doors open",
+                  "d": "After use, leave the washer and dryer doors open to air them out."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
   },
   "trash": {
     "title": "Trash & recycling",

@@ -15,7 +15,9 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent
 LANGS = ["ko", "en", "zh", "ja"]
-IMG = ["img/hero.webp", "img/room.webp", "img/map-route.webp", "img/video-frame.webp"]
+IMG = ["img/hero.webp", "img/room.webp", "img/map-route.webp", "img/video-frame.webp",
+       "img/doorlock-out.webp", "img/washer-panel.webp", "img/dryer-panel.webp",
+       "img/detergent-pod.webp", "img/laundry-basket.webp"]
 REQUIRED = {
     "door code": "0055*",
     "wifi id": "U+Net65A4",
@@ -99,6 +101,7 @@ def main() -> None:
     for folder in ["assets", "i18n", "img"]:
         shutil.copytree(ROOT / folder, dist / folder)
     (dist / "robots.txt").write_text("User-agent: *\nDisallow:\n", encoding="utf-8")
+    (dist / ".nojekyll").write_text("", encoding="utf-8")
 
     for f in IMG:
         if not (dist / f).exists():

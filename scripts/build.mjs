@@ -11,7 +11,9 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const LANGS = ['ko', 'en', 'zh', 'ja'];
-const IMG = ['img/hero.webp', 'img/room.webp', 'img/map-route.webp', 'img/video-frame.webp'];
+const IMG = ['img/hero.webp', 'img/room.webp', 'img/map-route.webp', 'img/video-frame.webp',
+  'img/doorlock-out.webp', 'img/washer-panel.webp', 'img/dryer-panel.webp',
+  'img/detergent-pod.webp', 'img/laundry-basket.webp'];
 const REQUIRED = [
   ['door code', '0055*'],
   ['wifi id', 'U+Net65A4'],
@@ -76,6 +78,7 @@ mkdirSync(dist);
 cpSync(join(ROOT, 'index.html'), join(dist, 'index.html'));
 for (const f of ['assets', 'i18n', 'img']) cpSync(join(ROOT, f), join(dist, f), { recursive: true });
 writeFileSync(join(dist, 'robots.txt'), 'User-agent: *\nDisallow:\n');
+writeFileSync(join(dist, '.nojekyll'), '');
 for (const f of IMG) if (!existsSync(join(dist, f))) fail('missing asset ' + f);
 
 const files = readdirSync(dist, { recursive: true }).filter((f) => statSync(join(dist, f)).isFile());

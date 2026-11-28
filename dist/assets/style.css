@@ -304,6 +304,52 @@ main{padding:0 0 8px;outline:none}
 .chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}
 .chip{font-size:12.5px;color:var(--ink-2);background:var(--surface-2);border:1px solid var(--line);border-radius:999px;padding:6px 11px}
 
+/* appliance accordion */
+.acc{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+.acc+.acc{margin-top:9px}
+.acc-head{display:flex;align-items:center;gap:11px;width:100%;text-align:left;padding:14px}
+.acc-head:active{background:var(--surface-2)}
+.acc-ico{font-size:20px;line-height:1;flex:0 0 24px;text-align:center;font-family:"Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji",var(--sans)}
+.acc-tx{flex:1;min-width:0}
+.acc-tx b{display:block;font-size:15px;font-weight:800;letter-spacing:-.01em}
+.acc-tx span{display:block;font-size:12px;color:var(--muted);line-height:1.45;margin-top:2px}
+.acc-chev{flex:0 0 auto;color:#B6A692;font-size:15px;line-height:1;transition:transform .18s ease}
+.acc.open .acc-chev{transform:rotate(180deg)}
+.acc.warn-tone .acc-tx span{color:var(--amber-ink);font-weight:700}
+.acc-body{padding:0 14px 16px;border-top:1px solid #F1E7D8;margin-top:-1px}
+.blk{margin-top:14px}
+.blk-h{margin:0 0 8px;font-size:13px;font-weight:800;color:var(--ink-2);letter-spacing:-.01em}
+.acc .warn,.acc .note{margin-top:14px}
+.acc .steps{margin-top:4px}
+.chip-x{background:#FDF0EA;border-color:#F0D2C3;color:#9B4A27}
+
+/* door lock: do / don't pair */
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:4px}
+.pair-c{border:1px solid;border-radius:14px;padding:13px 10px;text-align:center;line-height:1.4}
+.pair-c.bad{background:#FDF0EA;border-color:#F0D2C3;color:#9B4A27}
+.pair-c.good{background:var(--green-soft);border-color:var(--green-line);color:#28503B}
+.pair-x{display:block;font-size:21px;line-height:1.1;margin-bottom:5px;font-family:"Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji",var(--sans)}
+.pair-c b{display:block;font-size:14px;font-weight:800;letter-spacing:-.01em}
+.pair-c span{display:block;font-size:11.5px;margin-top:2px;opacity:.86;line-height:1.4}
+.pair-c .pair-x{opacity:1}
+
+/* boiler control panel mock */
+.mock{background:linear-gradient(160deg,#3B3B3D 0%,#232426 100%);border:1px solid #2A2A2C;border-radius:16px;padding:13px;color:#EFE9E0;box-shadow:inset 0 1px 0 rgba(255,255,255,.06)}
+.mock-top{display:flex;justify-content:space-between;align-items:baseline;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#B5AEA4}
+.mock-top b{font-size:12.5px;letter-spacing:.22em;color:#E9E2D8}
+.mock-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:9px;margin-top:9px}
+.mock-good{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.10);border-radius:12px;padding:10px}
+.lcd-lab{display:block;font-size:9.5px;letter-spacing:.02em;color:#A79F95}
+.lcd-temp{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:29px;font-weight:700;line-height:1.15;color:#FFB25C;margin-top:1px}
+.lcd-temp em{font-style:normal;font-size:13px;color:#E5964A;margin-left:1px}
+.mock-pm{display:flex;gap:6px;margin-top:8px}
+.mock-pm i{flex:1;display:grid;place-items:center;height:29px;border-radius:9px;background:linear-gradient(180deg,#5E9375,#46765C);color:#fff;font-style:normal;font-weight:800;font-size:15px;line-height:1}
+.mock-note{font-size:9.5px;color:#9CCFB1;margin-top:6px;line-height:1.35}
+.mock-bad{background:rgba(212,94,58,.13);border:1px solid rgba(226,124,88,.38);border-radius:12px;padding:10px}
+.mock-nolabel{font-size:10px;font-weight:800;color:#F1A992;margin-bottom:6px;line-height:1.3}
+.mock-keys{display:flex;flex-wrap:wrap;gap:4px}
+.mock-keys span{font-size:10px;color:#EBB9A7;border:1px dashed rgba(241,169,146,.45);border-radius:7px;padding:3px 6px;line-height:1.3;text-decoration:line-through;text-decoration-color:rgba(241,169,146,.7)}
+
 /* footer */
 .foot{margin:30px 16px 12px;padding:18px 0 6px;border-top:1px solid var(--line);text-align:center}
 .foot .brand{font-family:var(--serif);font-size:14px;font-weight:800;letter-spacing:.02em}

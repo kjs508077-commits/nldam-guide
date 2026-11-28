@@ -18,7 +18,7 @@
   var TAB_ROUTES = ['home', 'way', 'guide', 'trash', 'checkout'];
   var TAB_ICONS = { home: '🏠', way: '🧭', guide: '🔧', trash: '♻️', checkout: '✅' };
 
-  var state = { lang: 'ko', route: 'home', checks: {} };
+  var state = { lang: 'ko', route: 'home', checks: {}, acc: '' };
   var DATA = {};
   var inline = !!window.__INLINE_PREVIEW__;
 
@@ -166,8 +166,90 @@
       foot(d) + '</div>';
   }
 
+  /* ---------- appliance manual ---------- */
+  function figbox(src, cap, alt, d) {
+    return '<div class="figure"><div class="figbox tap" data-action="lightbox" data-src="' + asset(src) + '" role="button" tabindex="0" aria-label="' + esc(alt || cap) + '">' +
+      '<img src="' + asset(src) + '" alt="' + esc(alt || cap) + '" loading="lazy">' +
+      '<span class="zoom">🔍 ' + esc(d.ui.zoom) + '</span></div>' +
+      (cap ? '<div class="figcap">' + esc(cap) + '</div>' : '') + '</div>';
+  }
+  function blkHead(t) {
+    return t ? '<h4 class="blk-h">' + esc(t) + '</h4>' : '';
+  }
+  function stepList(steps) {
+    return '<div class="steps">' + steps.map(function (s, i) {
+      return '<div class="step"><span class="n">' + (i + 1) + '</span><span class="tx"><b>' + esc(s.t) + '</b><span>' + esc(s.d) + '</span></span></div>';
+    }).join('') + '</div>';
+  }
+  function diagramDoorIn(b) {
+    return '<div class="blk">' + blkHead(b.title) +
+      '<div class="pair">' +
+        '<div class="pair-c bad"><span class="pair-x">🚫</span><b>' + esc(b.leverLabel) + '</b><span>' + esc(b.leverBad) + '</span></div>' +
+        '<div class="pair-c good"><span class="pair-x">👆</span><b>' + esc(b.pushLabel) + '</b><span>' + esc(b.pushNote) + '</span></div>' +
+      '</div>' +
+      '<div class="figcap">' + esc(b.caption) + '</div>' +
+      stepList(b.steps) + '</div>';
+  }
+  function diagramBoiler(b, item) {
+    return '<div class="blk">' + blkHead(b.title) +
+      '<div class="mock">' +
+        '<div class="mock-top"><b>Rinnai</b><span>' + esc(item.model) + '</span></div>' +
+        '<div class="mock-grid">' +
+          '<div class="mock-good">' +
+            '<div class="mock-lcd"><span class="lcd-lab">' + esc(b.lcdLabel) + '</span>' +
+            '<span class="lcd-temp">24.0<em>℃</em></span></div>' +
+            '<div class="mock-pm" aria-hidden="true"><i>+</i><i>−</i></div>' +
+            '<div class="mock-note">' + esc(b.tempNote) + '</div>' +
+          '</div>' +
+          '<div class="mock-bad">' +
+            '<div class="mock-nolabel">🚫 ' + esc(b.noTouchLabel) + '</div>' +
+            '<div class="mock-keys">' + b.buttons.map(function (x) { return '<span>' + esc(x) + '</span>'; }).join('') + '</div>' +
+          '</div>' +
+        '</div>' +
+      '</div>' +
+      '<div class="figcap">' + esc(b.caption) + '</div></div>';
+  }
+  function appBlock(b, d, item) {
+    if (b.type === 'steps') {
+      return '<div class="blk">' + blkHead(b.title) +
+        (b.photo ? figbox(b.photo, b.cap, b.title, d) : '') +
+        stepList(b.steps) + '</div>';
+    }
+    if (b.type === 'warn') {
+      return '<div class="warn"><span class="ico">' + b.icon + '</span><div><b>' + esc(b.t) + '</b>' + esc(b.d) + '</div></div>';
+    }
+    if (b.type === 'note') {
+      return '<div class="note"><span class="ico">' + b.icon + '</span><div>' + esc(b.text) + '</div></div>';
+    }
+    if (b.type === 'photo') {
+      return figbox(b.src, b.cap, b.cap, d);
+    }
+    if (b.type === 'chips') {
+      return '<div class="blk">' + blkHead(b.title) +
+        '<div class="chips">' + b.items.map(function (x) { return '<span class="chip chip-x">' + esc(x) + '</span>'; }).join('') + '</div>' +
+        (b.note ? '<div class="figcap" style="margin-top:8px">' + esc(b.note) + '</div>' : '') + '</div>';
+    }
+    if (b.type === 'diagram') {
+      return b.kind === 'boiler' ? diagramBoiler(b, item) : diagramDoorIn(b);
+    }
+    return '';
+  }
+  function appCard(it, d) {
+    var open = state.acc === it.key;
+    return '<div class="acc' + (open ? ' open' : '') + (it.tone === 'warn' ? ' warn-tone' : '') + '" data-key="' + esc(it.key) + '">' +
+      '<button type="button" class="acc-head" data-action="acc" data-key="' + esc(it.key) + '" aria-expanded="' + (open ? 'true' : 'false') + '">' +
+        '<span class="acc-ico">' + it.icon + '</span>' +
+        '<span class="acc-tx"><b>' + esc(it.title) + '</b><span>' + esc(it.summary) + '</span></span>' +
+        '<span class="acc-chev" aria-hidden="true">▾</span>' +
+      '</button>' +
+      '<div class="acc-body"' + (open ? '' : ' hidden') + '>' +
+        it.blocks.map(function (b) { return appBlock(b, d, it); }).join('') +
+      '</div></div>';
+  }
+
   function viewGuide(d) {
     var g = d.guide;
+    var a = g.appliances;
     return '<div class="pad">' +
       '<div class="block-tight"><div class="sec-head"><span class="emoji">🔧</span><div><h2>' + esc(g.title) + '</h2><p>' + esc(g.sub) + '</p></div></div></div>' +
       '<div class="card" style="background:linear-gradient(135deg,#35664E,#2B5440);border:0;color:#fff">' +
@@ -177,6 +259,11 @@
         '<p style="color:#B9CDBF;font-size:12.5px">' + esc(g.door.foot) + '</p>' +
       '</div>' +
       '<div class="block-tight">' + wifiCard(d) + '</div>' +
+      '<div class="block">' +
+        '<div class="sec-head"><span class="emoji">🧰</span><div><h2>' + esc(a.title) + '</h2><p>' + esc(a.sub) + '</p></div></div>' +
+        a.items.map(function (it) { return appCard(it, d); }).join('') +
+        '<div class="figcap" style="margin-top:8px">' + esc(a.hint) + '</div>' +
+      '</div>' +
       '<div class="block">' + g.items.map(function (it) {
         return '<div class="card" style="margin-top:10px"><h3><span class="em">' + it.icon + '</span>' + esc(it.title) + '</h3><p>' + esc(it.body) + '</p></div>';
       }).join('') + '</div>' +
@@ -406,11 +493,24 @@
     document.body.style.overflow = '';
   }
 
+  function toggleAcc(key) {
+    state.acc = (state.acc === key) ? '' : key;
+    [].forEach.call(app.querySelectorAll('.acc'), function (card) {
+      var on = card.getAttribute('data-key') === state.acc;
+      card.classList.toggle('open', on);
+      var body = card.querySelector('.acc-body');
+      if (body) body.hidden = !on;
+      var head = card.querySelector('.acc-head');
+      if (head) head.setAttribute('aria-expanded', on ? 'true' : 'false');
+    });
+  }
+
   app.addEventListener('click', function (e) {
     var el = e.target.closest('[data-action]');
     if (!el) return;
     var a = el.getAttribute('data-action');
     if (a === 'go') { go(el.getAttribute('data-route')); }
+    else if (a === 'acc') { toggleAcc(el.getAttribute('data-key')); }
     else if (a === 'copy') { copyText(el.getAttribute('data-copy'), el); }
     else if (a === 'lightbox') { openLightbox(el.getAttribute('data-src')); }
     else if (a === 'check') {
