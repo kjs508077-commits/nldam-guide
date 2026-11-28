@@ -1,0 +1,483 @@
+{
+  "code": "en",
+  "htmlLang": "en",
+  "docTitle": "Neuldam Stay · Guest Guide",
+  "brand": {
+    "name": "Neuldam Stay",
+    "en": "NEULDAM STAY",
+    "tagline": "A quiet home near Seoul Station"
+  },
+  "nav": {
+    "home": "Home",
+    "way": "Route",
+    "guide": "Guide",
+    "trash": "Trash",
+    "checkout": "Check-out"
+  },
+  "ui": {
+    "back": "Back",
+    "copy": "Copy",
+    "copied": "Copied",
+    "copyFail": "Copy failed. Please press and hold to copy.",
+    "close": "Close",
+    "zoom": "View larger",
+    "map": "Map"
+  },
+  "home": {
+    "kicker": "SEOUL · YONGSAN",
+    "title": "Neuldam Stay",
+    "sub": "A 10-minute walk from Seoul Station, on the 2nd floor of a quiet alley",
+    "badge": "Guest guide",
+    "greeting": "Welcome to Neuldam Stay 🌿",
+    "greetingSub": "Make yourself at home. Everything you need is in one place.",
+    "checkin": {
+      "label": "Check-in",
+      "time": "15:00",
+      "note": "Self check-in from 15:00"
+    },
+    "checkout": {
+      "label": "Check-out",
+      "time": "11:00",
+      "note": "Please be out by 11:00"
+    },
+    "wifi": {
+      "title": "Wi-Fi",
+      "sub": "Tap to copy",
+      "id": "Network (ID)",
+      "pw": "Password"
+    },
+    "wayBanner": {
+      "title": "Getting here",
+      "sub": "About 600 m from Seoul Station Exit 15"
+    },
+    "tiles": [
+      {
+        "icon": "🛏️",
+        "title": "The space",
+        "desc": "Rooms · amenities",
+        "route": "space"
+      },
+      {
+        "icon": "🔧",
+        "title": "House guide",
+        "desc": "How things work",
+        "route": "guide"
+      },
+      {
+        "icon": "🛒",
+        "title": "Nearby",
+        "desc": "Shops · food",
+        "route": "near"
+      },
+      {
+        "icon": "♻️",
+        "title": "Trash",
+        "desc": "Recycling",
+        "route": "trash"
+      },
+      {
+        "icon": "✅",
+        "title": "Check-out",
+        "desc": "Before you leave",
+        "route": "checkout"
+      },
+      {
+        "icon": "💬",
+        "title": "Contact",
+        "desc": "Message us",
+        "route": "contact"
+      }
+    ]
+  },
+  "way": {
+    "title": "Getting here",
+    "sub": "About 600 m from Seoul Station Exit 15, a gentle uphill",
+    "addrLabel": "Address",
+    "addrKo": "서울특별시 용산구 만리재로24가길 7, 2층 101호",
+    "addrEn": "Room 101 (2nd Floor), 7, Mallijae-ro 24ga-gil, Yongsan-gu, Seoul",
+    "pills": [
+      "2nd floor",
+      "No elevator",
+      "No parking in the building"
+    ],
+    "mapNaver": "Naver Map",
+    "mapGoogle": "Google Maps",
+    "mapKakao": "KakaoMap",
+    "googleWarn": {
+      "t": "Google Maps can't give directions here",
+      "d": "In Korea, Google Maps does not provide walking or driving directions. The pin is accurate, but please use Naver Map or KakaoMap to find your way."
+    },
+    "mapPhoto": {
+      "title": "Walking map",
+      "hint": "Seoul Station Exit 15 → Neuldam Stay",
+      "cap": "Tap the photo to see it larger. Check your direction at the spots marked with photos.",
+      "zoom": "View larger"
+    },
+    "video": {
+      "title": "Walking video",
+      "hint": "A real walk from Seoul Station Exit 15 to the house.",
+      "play": "Play video",
+      "external": "Watch on YouTube",
+      "note": "YouTube may not open in mainland China and some regions. If it doesn't, please follow the map photo."
+    },
+    "stepsTitle": "Walking directions",
+    "steps": [
+      {
+        "t": "Seoul Station Exit 15",
+        "d": "Leave by Exit 15 and walk along the main road toward Mallijae-ro."
+      },
+      {
+        "t": "Mallijae-ro 24ga-gil",
+        "d": "Turn into the alley and follow it to the end. The photo spots on the map mark the turns that are easy to miss."
+      },
+      {
+        "t": "Building 7, 2nd floor, Room 101",
+        "d": "Enter the door code 0055* — include the asterisk."
+      }
+    ],
+    "taxi": {
+      "title": "Taking a taxi",
+      "body": "Show or copy the address below to the driver. You can call a taxi with Kakao T or Uber.",
+      "addr": "서울 용산구 만리재로24가길 7",
+      "copy": "Copy Korean address"
+    },
+    "caution": {
+      "title": "A taxi is easier with luggage",
+      "body": "The road climbs gently and the unit is on the 2nd floor with no elevator. With heavy bags or children, a short taxi ride from Seoul Station is easier."
+    },
+    "parking": {
+      "title": "Parking",
+      "body": "There is no parking in the building. Use the Seogye-dong public parking lot (16, Hyochangwon-ro 104ga-gil), a 1-minute walk away.",
+      "link": "Parking lot map"
+    }
+  },
+  "space": {
+    "title": "The space",
+    "sub": "2 rooms · 3 queen beds · 1 bathroom · up to 6 guests",
+    "lead": "A warm second-floor home with soft lighting and wood tones. Two bedrooms with three queen beds sleep up to six.",
+    "rooms": [
+      {
+        "icon": "🛏️",
+        "t": "Bedroom 1",
+        "d": "2 queen beds"
+      },
+      {
+        "icon": "🛏️",
+        "t": "Bedroom 2",
+        "d": "1 queen bed"
+      },
+      {
+        "icon": "🛁️",
+        "t": "Bathroom",
+        "d": "Shower · shampoo · body wash"
+      },
+      {
+        "icon": "🍽️",
+        "t": "Kitchen",
+        "d": "Cookware · dishes"
+      },
+      {
+        "icon": "🧺",
+        "t": "Laundry",
+        "d": "Washer · dryer"
+      },
+      {
+        "icon": "🌿",
+        "t": "Terrace",
+        "d": "Trash & recycling"
+      }
+    ],
+    "amenitiesTitle": "Amenities",
+    "amenities": [
+      "Wi-Fi",
+      "Air conditioning",
+      "Floor heating",
+      "TV (streaming)",
+      "Washer",
+      "Dryer",
+      "Basic cookware",
+      "Hair dryer",
+      "Iron",
+      "Vacuum",
+      "Smoke alarm",
+      "CO alarm"
+    ]
+  },
+  "guide": {
+    "title": "House guide",
+    "sub": "What you need inside",
+    "door": {
+      "title": "Door code",
+      "code": "0055*",
+      "hint": "Press 0 0 5 5, then the asterisk (*). Not the # key.",
+      "foot": "If the door won't open, check that you pressed * first."
+    },
+    "wifi": {
+      "title": "Wi-Fi",
+      "sub": "Tap to copy",
+      "id": "Network (ID)",
+      "pw": "Password"
+    },
+    "items": [
+      {
+        "icon": "❄️",
+        "title": "Air conditioning",
+        "body": "Use the remote to turn it on and off. Please switch it off when you check out."
+      },
+      {
+        "icon": "🔥",
+        "title": "Heating & hot water",
+        "body": "The floor is heated. Set the temperature on the wall thermostat and leave it around 20℃ when you go out. Hot water runs with the boiler."
+      },
+      {
+        "icon": "🧺",
+        "title": "Washer & dryer",
+        "body": "Use one detergent capsule per wash. The capsules are next to the dryer. The dryer is free — put used towels in the basket in the laundry area."
+      },
+      {
+        "icon": "🍳",
+        "title": "Kitchen",
+        "body": "Cookware and dishes are provided. Always turn on the range hood when cooking. Please do not cook strong-smelling food such as meat or fish."
+      },
+      {
+        "icon": "📺",
+        "title": "TV",
+        "body": "The TV is for streaming only (no regular broadcasts). Connect to Wi-Fi and sign in with your own account."
+      },
+      {
+        "icon": "🧴",
+        "title": "Amenities",
+        "body": "Shampoo, body wash, a hair dryer, an iron and a vacuum are provided."
+      }
+    ],
+    "rulesTitle": "House rules",
+    "rules": [
+      {
+        "icon": "👟",
+        "text": "Please take off your shoes indoors."
+      },
+      {
+        "icon": "🤫",
+        "text": "This is a quiet alley and sound carries. Please keep it quiet after 9 PM."
+      },
+      {
+        "icon": "🚭",
+        "text": "No smoking indoors or on the terrace. Smoking can incur a fine of up to KRW 300,000."
+      },
+      {
+        "icon": "👥",
+        "text": "Visitors count toward the number of guests. Please let us know in advance."
+      },
+      {
+        "icon": "📷",
+        "text": "There is a CCTV camera inside the entrance. It covers the front door only (a legal requirement) and does not rotate."
+      },
+      {
+        "icon": "🧹",
+        "text": "No cleaning service is provided during your stay."
+      },
+      {
+        "icon": "🛎",
+        "text": "If something is lost or damaged, tell the host first. Compensation may be charged under the platform's terms."
+      }
+    ]
+  },
+  "trash": {
+    "title": "Trash & recycling",
+    "sub": "Bags and a food bin are on the terrace",
+    "steps": [
+      {
+        "t": "Sort it out",
+        "d": "Separate general waste, recycling and food waste."
+      },
+      {
+        "t": "When a bag is full",
+        "d": "Tie it up and leave it on the terrace."
+      },
+      {
+        "t": "Food waste",
+        "d": "Drain the liquid and put it in the food waste bin."
+      },
+      {
+        "t": "On check-out",
+        "d": "Please leave it the same way."
+      }
+    ],
+    "where": {
+      "title": "Where are the bins?",
+      "body": "General waste bags, recycling bags and the food waste bin are all on the terrace. Use them freely."
+    },
+    "tipTitle": "Easy to mix up",
+    "tips": [
+      "Wrappers, plastic and paper are recycling — if they have food on them, they are general waste.",
+      "Cup-noodle containers, toothpicks and wooden chopsticks are general waste.",
+      "Empty and flatten plastic bottles."
+    ],
+    "note": "If recycling is confusing, message us on your booking platform."
+  },
+  "checkout": {
+    "title": "Check-out",
+    "sub": "Please be out by 11:00",
+    "time": "11:00",
+    "checklistTitle": "Before you leave",
+    "checklist": [
+      {
+        "id": "trash",
+        "t": "Sort the trash and leave it on the terrace"
+      },
+      {
+        "id": "ac",
+        "t": "Turn off the air conditioner"
+      },
+      {
+        "id": "boiler",
+        "t": "In winter, set the boiler to 20℃"
+      },
+      {
+        "id": "window",
+        "t": "Close the windows"
+      },
+      {
+        "id": "towel",
+        "t": "Put used towels in the laundry basket"
+      },
+      {
+        "id": "lock",
+        "t": "Turn off the lights and lock the door (press *)"
+      }
+    ],
+    "done": "All checked. Thank you!",
+    "late": {
+      "title": "Late check-out",
+      "body": "Ask us in advance through your booking platform. It depends on the next guest's schedule."
+    },
+    "thanks": "We hope you rested well. See you again 🌿"
+  },
+  "near": {
+    "title": "Around the house",
+    "sub": "Places within walking distance",
+    "groups": [
+      {
+        "title": "Convenience stores & groceries",
+        "items": [
+          {
+            "name": "7-Eleven Yongsan Seogye",
+            "meta": "24 hours · 2 min walk",
+            "url": "http://place.map.kakao.com/13119598",
+            "q": "세븐일레븐 용산서계점"
+          },
+          {
+            "name": "GS25 Yongsan Mallijae",
+            "meta": "24 hours · 5 min walk",
+            "url": "http://place.map.kakao.com/1907622830",
+            "q": "GS25 용산만리재점"
+          },
+          {
+            "name": "GS The Fresh (Seoul Stn Central Xi)",
+            "meta": "10:00–23:00 · 9 min walk",
+            "url": "http://place.map.kakao.com/163685731",
+            "q": "GS더프레시 서울역센트럴자이점"
+          }
+        ]
+      },
+      {
+        "title": "Shopping",
+        "items": [
+          {
+            "name": "Daiso Seoul Station",
+            "meta": "10:00–22:00 · 10 min walk",
+            "url": "http://place.map.kakao.com/695462373",
+            "q": "다이소 서울역점"
+          },
+          {
+            "name": "Olive Young Seoul Station",
+            "meta": "08:00–22:00 · B1 of Lotte Mart, Seoul Station",
+            "url": "http://place.map.kakao.com/2009702384",
+            "q": "올리브영 서울역점"
+          }
+        ]
+      },
+      {
+        "title": "Food",
+        "items": [
+          {
+            "name": "Jeonju Sikdang",
+            "meta": "Korean · 5 min walk · 10:30–20:00",
+            "url": "http://place.map.kakao.com/1972101835",
+            "q": "전주식당"
+          },
+          {
+            "name": "Seoul Malliok",
+            "meta": "Korean · 10 min walk · closed Sundays",
+            "url": "http://place.map.kakao.com/2077531241",
+            "q": "서울 만리옥"
+          },
+          {
+            "name": "Seoulro PH",
+            "meta": "Café · 12 min walk",
+            "url": "http://place.map.kakao.com/1109766017",
+            "q": "서울로 PH"
+          }
+        ]
+      },
+      {
+        "title": "Walks & pharmacy",
+        "items": [
+          {
+            "name": "Seoullo 7017",
+            "meta": "Elevated walkway · 18 min walk · 24 hours",
+            "url": "http://place.map.kakao.com/27327842",
+            "q": "서울로7017"
+          },
+          {
+            "name": "Seunghyeon Pharmacy",
+            "meta": "Pharmacy · 5 min walk · weekday daytime",
+            "url": "https://map.kakao.com/link/search/승현약국",
+            "q": "승현약국"
+          }
+        ]
+      }
+    ],
+    "foot": "Hours can change. Tap a name to check the latest on the map."
+  },
+  "contact": {
+    "title": "Contact & emergencies",
+    "sub": "Reach us by message",
+    "body": "If you have a question or a problem, leave a message on the platform you booked with. We'll reply as soon as we see it.",
+    "channels": [
+      {
+        "name": "Airbnb",
+        "d": "Messages → Send to host"
+      },
+      {
+        "name": "Booking.com",
+        "d": "Reservation → Message the host"
+      },
+      {
+        "name": "Trip.com",
+        "d": "Reservation → Messages"
+      }
+    ],
+    "note": "We are not able to take phone calls. Leave a message and we'll answer in order.",
+    "emgTitle": "Emergencies",
+    "emg": [
+      {
+        "n": "119",
+        "d": "Fire · ambulance"
+      },
+      {
+        "n": "112",
+        "d": "Police"
+      },
+      {
+        "n": "1330",
+        "d": "Tourist interpretation · 24 hours"
+      }
+    ],
+    "emgFoot": "If life or safety is at risk, call 119 first."
+  },
+  "foot": {
+    "addr": "Room 101 (2nd Floor), 7, Mallijae-ro 24ga-gil, Yongsan-gu, Seoul",
+    "license": "Foreign tourist city homestay licence No. 2025-000019"
+  }
+}

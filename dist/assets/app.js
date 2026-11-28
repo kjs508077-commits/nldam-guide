@@ -1,0 +1,506 @@
+/* 늘담스테이 · Neuldam Stay — guest guide */
+(function () {
+  'use strict';
+
+  /* ---------------- constants ---------------- */
+  var LAT = 37.5515548, LNG = 126.9646659;
+  var LINKS = {
+    naver: 'https://naver.me/F0z97L6U',
+    google: 'https://www.google.com/maps/search/?api=1&query=' + LAT + ',' + LNG,
+    kakao: 'https://map.kakao.com/link/to/' + encodeURIComponent('늘담스테이') + ',' + LAT + ',' + LNG,
+    parking: 'http://place.map.kakao.com/26535460',
+    youtube: 'https://www.youtube.com/watch?v=DlPpnHAGJdY',
+    ytEmbed: 'https://www.youtube.com/embed/DlPpnHAGJdY?rel=0&playsinline=1&autoplay=1'
+  };
+  var WIFI = { id: 'U+Net65A4', pw: 'JAEA5#87B0' };
+  var DOOR = '0055*';
+  var LANGS = ['ko', 'en', 'zh', 'ja'];
+  var TAB_ROUTES = ['home', 'way', 'guide', 'trash', 'checkout'];
+  var TAB_ICONS = { home: '🏠', way: '🧭', guide: '🔧', trash: '♻️', checkout: '✅' };
+
+  var state = { lang: 'ko', route: 'home', checks: {} };
+  var DATA = {};
+  var inline = !!window.__INLINE_PREVIEW__;
+
+  var app = document.getElementById('app');
+  var tabbar = document.getElementById('tabbar');
+  var topTitle = document.getElementById('topTitle');
+  var topbar = document.getElementById('topbar');
+  var backBtn = document.getElementById('backBtn');
+  var langs = document.getElementById('langs');
+  var toastEl = document.getElementById('toast');
+  var lightbox = document.getElementById('lightbox');
+  var lbImg = document.getElementById('lbImg');
+
+  /* ---------------- helpers ---------------- */
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function asset(p) {
+    var m = window.__ASSETS__;
+    return (inline && m && m[p]) ? m[p] : p;
+  }
+  function ext(url, label, cls) {
+    return '<a class="' + (cls || 'btn') + '" href="' + esc(url) + '" target="_blank" rel="noopener">' + label + '</a>';
+  }
+  function copyBtn(text, label) {
+    return '<button type="button" class="copy" data-action="copy" data-copy="' + esc(text) + '">' +
+      '<svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><rect x="9" y="9" width="10" height="10" rx="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M15 6.5V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>' +
+      '<span>' + esc(label) + '</span></button>';
+  }
+  function btnCopy(text, label) {
+    return '<button type="button" class="btn" data-action="copy" data-copy="' + esc(text) + '"><span>' + label + '</span></button>';
+  }
+  function codeRow(k, v, label, mono) {
+    return '<div class="code-row"><span class="k">' + esc(k) + '</span>' +
+      '<span class="v' + (mono ? ' mono' : '') + '">' + esc(v) + '</span>' + copyBtn(v, label) + '</div>';
+  }
+  function wifiCard(d) {
+    var w = d.home.wifi;
+    return '<div class="card">' +
+      '<div class="sec-head" style="margin-bottom:4px"><span class="emoji">📶</span><div><h2>' + esc(w.title) + '</h2><p>' + esc(w.sub) + '</p></div></div>' +
+      codeRow(w.id, WIFI.id, d.ui.copy, true) +
+      codeRow(w.pw, WIFI.pw, d.ui.copy, true) +
+      '</div>';
+  }
+  function foot(d) {
+    return '<div class="foot"><div class="brand">' + esc(d.brand.name) + ' · ' + esc(d.brand.en) + '</div>' +
+      '<div class="ad">' + esc(d.foot.addr) + '</div>' +
+      '<div class="lic">' + esc(d.foot.license) + '</div></div>';
+  }
+
+  /* ---------------- views ---------------- */
+  function viewHome(d) {
+    var h = d.home;
+    return '' +
+      '<div class="hero">' +
+        '<img src="' + asset('img/hero.webp') + '" alt="' + esc(h.title) + '" fetchpriority="high">' +
+        '<div class="hero-badge">' + esc(h.badge) + '</div>' +
+        '<div class="hero-in"><p class="hero-kicker">' + esc(h.kicker) + '</p>' +
+        '<h1>' + esc(h.title) + '</h1><p>' + esc(h.sub) + '</p></div>' +
+      '</div>' +
+      '<div class="pad">' +
+        '<p class="greet">' + esc(h.greeting) + '</p>' +
+        '<p class="greet-sub">' + esc(h.greetingSub) + '</p>' +
+        '<div class="stats">' +
+          '<div class="stat"><div class="stat-l">' + esc(h.checkin.label) + '</div><div class="stat-t">' + esc(h.checkin.time) + '</div><div class="stat-n">' + esc(h.checkin.note) + '</div></div>' +
+          '<div class="stat"><div class="stat-l">' + esc(h.checkout.label) + '</div><div class="stat-t">' + esc(h.checkout.time) + '</div><div class="stat-n">' + esc(h.checkout.note) + '</div></div>' +
+        '</div>' +
+        '<div class="block-tight">' + wifiCard(d) + '</div>' +
+        '<button type="button" class="banner" data-action="go" data-route="way" style="width:100%;text-align:left">' +
+          '<span class="ico">🧭</span><span class="tx"><b>' + esc(h.wayBanner.title) + '</b><span>' + esc(h.wayBanner.sub) + '</span></span><span class="arrow">›</span>' +
+        '</button>' +
+        '<div class="grid3">' + h.tiles.map(function (t) {
+          return '<button type="button" class="tile" data-action="go" data-route="' + esc(t.route) + '">' +
+            '<span class="ico">' + t.icon + '</span><b>' + esc(t.title) + '</b><span>' + esc(t.desc) + '</span></button>';
+        }).join('') + '</div>' +
+        foot(d) +
+      '</div>';
+  }
+
+  function viewWay(d) {
+    var w = d.way;
+    return '<div class="pad">' +
+      '<div class="block-tight"><div class="sec-head"><span class="emoji">🧭</span><div><h2>' + esc(w.title) + '</h2><p>' + esc(w.sub) + '</p></div></div></div>' +
+
+      '<div class="addr">' +
+        '<div class="lbl">' + esc(w.addrLabel) + '</div>' +
+        '<div class="ko">' + esc(w.addrKo) + '</div>' +
+        '<div class="en">' + esc(w.addrEn) + '</div>' +
+        '<div class="meta">' + w.pills.map(function (p) { return '<span class="pill">' + esc(p) + '</span>'; }).join('') + '</div>' +
+        '<div class="btns">' +
+          ext(LINKS.naver, esc(w.mapNaver), 'btn naver') +
+          ext(LINKS.kakao, esc(w.mapKakao), 'btn kakao') +
+        '</div>' +
+        '<div class="btns" style="margin-top:8px">' +
+          ext(LINKS.google, '📍 ' + esc(w.mapGoogle), 'btn') +
+          btnCopy(w.addrKo, '⧉ ' + esc(d.ui.copy)) +
+        '</div>' +
+      '</div>' +
+
+      '<div class="warn"><span class="ico">⚠️</span><div><b>' + esc(w.googleWarn.t) + '</b>' + esc(w.googleWarn.d) + '</div></div>' +
+
+      '<div class="block">' +
+        '<div class="sec-head"><span class="emoji">🗺️</span><div><h2>' + esc(w.mapPhoto.title) + '</h2><p>' + esc(w.mapPhoto.hint) + '</p></div></div>' +
+        '<div class="figure"><div class="figbox tap" data-action="lightbox" data-src="' + asset('img/map-route.webp') + '" role="button" tabindex="0" aria-label="' + esc(w.mapPhoto.zoom) + '">' +
+          '<img src="' + asset('img/map-route.webp') + '" alt="' + esc(w.mapPhoto.title) + '" loading="lazy">' +
+          '<span class="zoom">🔍 ' + esc(w.mapPhoto.zoom) + '</span></div>' +
+          '<div class="figcap">' + esc(w.mapPhoto.cap) + '</div></div>' +
+      '</div>' +
+
+      '<div class="block">' +
+        '<div class="sec-head"><span class="emoji">🎬</span><div><h2>' + esc(w.video.title) + '</h2><p>' + esc(w.video.hint) + '</p></div></div>' +
+        '<div class="videobox" id="videobox">' +
+          '<img src="' + asset('img/video-frame.webp') + '" alt="' + esc(w.video.title) + '" loading="lazy">' +
+          '<button type="button" class="playbtn" data-action="play" aria-label="' + esc(w.video.play) + '">' +
+            '<span class="circle"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="#2F5D46"/></svg></span>' +
+            '<span class="tag">▶ ' + esc(w.video.play) + '</span>' +
+          '</button>' +
+        '</div>' +
+        '<div class="btns"><a class="btn" href="' + LINKS.youtube + '" target="_blank" rel="noopener">▶ ' + esc(w.video.external) + '</a></div>' +
+        '<div class="figcap">' + esc(w.video.note) + '</div>' +
+      '</div>' +
+
+      '<div class="block">' +
+        '<div class="sec-head"><span class="emoji">🚶</span><div><h2>' + esc(w.stepsTitle) + '</h2></div></div>' +
+        '<div class="card"><div class="steps">' + w.steps.map(function (s, i) {
+          return '<div class="step"><span class="n">' + (i + 1) + '</span><span class="tx"><b>' + esc(s.t) + '</b><span>' + esc(s.d) + '</span></span></div>';
+        }).join('') + '</div></div>' +
+      '</div>' +
+
+      '<div class="block">' +
+        '<div class="card" style="background:var(--green-soft);border-color:var(--green-line)">' +
+          '<h3>🚕 ' + esc(w.taxi.title) + '</h3>' +
+          '<p style="color:#28503B">' + esc(w.taxi.body) + '</p>' +
+          '<div class="code-row"><span class="v mono" style="background:#fff">' + esc(w.taxi.addr) + '</span>' + copyBtn(w.taxi.addr, w.taxi.copy) + '</div>' +
+        '</div>' +
+      '</div>' +
+
+      '<div class="warn" style="margin-top:12px"><span class="ico">🎒</span><div><b>' + esc(w.caution.title) + '</b>' + esc(w.caution.body) + '</div></div>' +
+
+      '<div class="card" style="margin-top:12px"><h3>🅿️ ' + esc(w.parking.title) + '</h3><p>' + esc(w.parking.body) + '</p>' +
+        '<div class="btns">' + ext(LINKS.parking, '📍 ' + esc(w.parking.link), 'btn') + '</div></div>' +
+
+      foot(d) + '</div>';
+  }
+
+  function viewGuide(d) {
+    var g = d.guide;
+    return '<div class="pad">' +
+      '<div class="block-tight"><div class="sec-head"><span class="emoji">🔧</span><div><h2>' + esc(g.title) + '</h2><p>' + esc(g.sub) + '</p></div></div></div>' +
+      '<div class="card" style="background:linear-gradient(135deg,#35664E,#2B5440);border:0;color:#fff">' +
+        '<h3 style="color:#fff"><span class="em">🔑</span>' + esc(g.door.title) + '</h3>' +
+        '<div class="bigtime"><span class="t" style="color:#F6EFE5">' + esc(g.door.code) + '</span></div>' +
+        '<p style="color:#DDE9E1">' + esc(g.door.hint) + '</p>' +
+        '<p style="color:#B9CDBF;font-size:12.5px">' + esc(g.door.foot) + '</p>' +
+      '</div>' +
+      '<div class="block-tight">' + wifiCard(d) + '</div>' +
+      '<div class="block">' + g.items.map(function (it) {
+        return '<div class="card" style="margin-top:10px"><h3><span class="em">' + it.icon + '</span>' + esc(it.title) + '</h3><p>' + esc(it.body) + '</p></div>';
+      }).join('') + '</div>' +
+      '<div class="block">' +
+        '<div class="sec-head"><span class="emoji">📋</span><div><h2>' + esc(g.rulesTitle) + '</h2></div></div>' +
+        '<div class="rows">' + g.rules.map(function (r) {
+          return '<div class="row"><span class="ico">' + r.icon + '</span><span class="tx"><span style="color:var(--ink-2);font-size:13.5px">' + esc(r.text) + '</span></span></div>';
+        }).join('') + '</div>' +
+      '</div>' +
+      foot(d) + '</div>';
+  }
+
+  function viewSpace(d) {
+    var s = d.space;
+    return '<div class="pad">' +
+      '<div class="block-tight"><div class="sec-head"><span class="emoji">🛏</span><div><h2>' + esc(s.title) + '</h2><p>' + esc(s.sub) + '</p></div></div></div>' +
+      '<div class="figure"><div class="figbox"><img src="' + asset('img/room.webp') + '" alt="' + esc(s.title) + '" loading="lazy"></div></div>' +
+      '<p class="greet-sub" style="margin-top:14px">' + esc(s.lead) + '</p>' +
+      '<div class="rows" style="margin-top:14px">' + s.rooms.map(function (r) {
+        return '<div class="row"><span class="ico">' + r.icon + '</span><span class="tx"><b>' + esc(r.t) + '</b><span>' + esc(r.d) + '</span></span></div>';
+      }).join('') + '</div>' +
+      '<div class="block"><div class="sec-head"><span class="emoji">✨</span><div><h2>' + esc(s.amenitiesTitle) + '</h2></div></div>' +
+        '<div class="chips">' + s.amenities.map(function (a) { return '<span class="chip">' + esc(a) + '</span>'; }).join('') + '</div>' +
+      '</div>' +
+      foot(d) + '</div>';
+  }
+
+  function viewTrash(d) {
+    var t = d.trash;
+    return '<div class="pad">' +
+      '<div class="block-tight"><div class="sec-head"><span class="emoji">♻️</span><div><h2>' + esc(t.title) + '</h2><p>' + esc(t.sub) + '</p></div></div></div>' +
+      '<div class="card"><div class="steps">' + t.steps.map(function (s, i) {
+        return '<div class="step"><span class="n">' + (i + 1) + '</span><span class="tx"><b>' + esc(s.t) + '</b><span>' + esc(s.d) + '</span></span></div>';
+      }).join('') + '</div></div>' +
+      '<div class="note" style="margin-top:12px"><span class="ico">🌿</span><div><b>' + esc(t.where.title) + '</b><br>' + esc(t.where.body) + '</div></div>' +
+      '<div class="block"><div class="sec-head"><span class="emoji">💡</span><div><h2>' + esc(t.tipTitle) + '</h2></div></div>' +
+        '<div class="rows">' + t.tips.map(function (tip) {
+          return '<div class="row"><span class="tx"><span style="font-size:13.5px;color:var(--ink-2)">' + esc(tip) + '</span></span></div>';
+        }).join('') + '</div>' +
+      '</div>' +
+      '<div class="figcap" style="margin-top:12px">' + esc(t.note) + '</div>' +
+      foot(d) + '</div>';
+  }
+
+  function viewCheckout(d) {
+    var c = d.checkout;
+    return '<div class="pad">' +
+      '<div class="block-tight"><div class="sec-head"><span class="emoji">✅</span><div><h2>' + esc(c.title) + '</h2><p>' + esc(c.sub) + '</p></div></div></div>' +
+      '<div class="card" style="background:linear-gradient(135deg,#B0784F,#996540);border:0;color:#fff">' +
+        '<div class="bigtime"><span class="t" style="color:#fff">' + esc(c.time) + '</span></div>' +
+      '</div>' +
+      '<div class="block">' +
+        '<div class="sec-head"><span class="emoji">📝</span><div><h2>' + esc(c.checklistTitle) + '</h2></div></div>' +
+        c.checklist.map(function (item) {
+          var on = !!state.checks[item.id];
+          return '<button type="button" class="check' + (on ? ' on' : '') + '" data-action="check" data-id="' + esc(item.id) + '">' +
+            '<span class="box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>' +
+            '<span class="txt">' + esc(item.t) + '</span></button>';
+        }).join('') +
+        '<div class="progress"><span class="bar"><i id="pbar"></i></span><span id="ptxt"></span></div>' +
+      '</div>' +
+      '<div class="card" style="margin-top:14px"><h3>⏰ ' + esc(c.late.title) + '</h3><p>' + esc(c.late.body) + '</p></div>' +
+      '<div class="note" style="margin-top:12px"><span class="ico">🌿</span><div>' + esc(c.thanks) + '</div></div>' +
+      foot(d) + '</div>';
+  }
+
+  function viewNear(d) {
+    var n = d.near;
+    return '<div class="pad">' +
+      '<div class="block-tight"><div class="sec-head"><span class="emoji">🛒</span><div><h2>' + esc(n.title) + '</h2><p>' + esc(n.sub) + '</p></div></div></div>' +
+      n.groups.map(function (g) {
+        return '<div class="block-tight" style="margin-top:16px"><h3 style="margin:0 0 6px;font-size:14px;font-weight:800;color:var(--ink-2)">' + esc(g.title) + '</h3>' +
+          '<div class="rows" style="margin-top:0">' + g.items.map(function (it) {
+            var naver = 'https://map.naver.com/p/search/' + encodeURIComponent(it.q || it.name);
+            return '<div class="row"><span class="tx"><b>' + esc(it.name) + '</b><span>' + esc(it.meta) + '</span></span>' +
+              '<span class="row-acts">' +
+                '<a class="go" href="' + esc(it.url) + '" target="_blank" rel="noopener">Kakao</a>' +
+                '<a class="go naver" href="' + naver + '" target="_blank" rel="noopener">Naver</a>' +
+              '</span></div>';
+          }).join('') + '</div></div>';
+      }).join('') +
+      '<div class="figcap" style="margin-top:14px">' + esc(n.foot) + '</div>' +
+      foot(d) + '</div>';
+  }
+
+  function viewContact(d) {
+    var c = d.contact;
+    return '<div class="pad">' +
+      '<div class="block-tight"><div class="sec-head"><span class="emoji">💬</span><div><h2>' + esc(c.title) + '</h2><p>' + esc(c.sub) + '</p></div></div></div>' +
+      '<p class="greet-sub">' + esc(c.body) + '</p>' +
+      '<div class="rows">' + c.channels.map(function (ch) {
+        return '<div class="row"><span class="ico">✉️</span><span class="tx"><b>' + esc(ch.name) + '</b><span>' + esc(ch.d) + '</span></span></div>';
+      }).join('') + '</div>' +
+      '<div class="note" style="margin-top:12px"><span class="ico">🙏</span><div>' + esc(c.note) + '</div></div>' +
+      '<div class="block"><div class="sec-head"><span class="emoji">🚨</span><div><h2>' + esc(c.emgTitle) + '</h2></div></div>' +
+        '<div class="rows" style="margin-top:0">' + c.emg.map(function (e) {
+          return '<a class="row" href="tel:' + esc(e.n) + '"><span class="ico">☎️</span><span class="tx"><b>' + esc(e.n) + '</b><span>' + esc(e.d) + '</span></span></a>';
+        }).join('') + '</div>' +
+        '<div class="figcap" style="margin-top:8px">' + esc(c.emgFoot) + '</div>' +
+      '</div>' +
+      foot(d) + '</div>';
+  }
+
+  var VIEWS = {
+    home: viewHome, way: viewWay, guide: viewGuide, trash: viewTrash,
+    checkout: viewCheckout, space: viewSpace, near: viewNear, contact: viewContact
+  };
+
+  /* ---------------- render ---------------- */
+  function t() { return DATA[state.lang]; }
+
+  function render() {
+    var d = t();
+    var view = VIEWS[state.route] || VIEWS.home;
+    app.innerHTML = view(d);
+    app.scrollIntoView ? window.scrollTo(0, 0) : null;
+
+    // header
+    var isHome = state.route === 'home';
+    topbar.className = 'topbar' + (isHome ? ' home' : '') + (window.scrollY > 4 ? ' scrolled' : '');
+    topTitle.textContent = d.brand.name;
+    backBtn.hidden = isHome;
+    document.title = d.docTitle;
+    document.documentElement.lang = d.htmlLang;
+
+    // tabs
+    [].forEach.call(tabbar.querySelectorAll('.tab'), function (b) {
+      b.classList.toggle('on', b.getAttribute('data-route') === state.route);
+    });
+
+    // langs
+    [].forEach.call(langs.querySelectorAll('button'), function (b) {
+      b.classList.toggle('on', b.getAttribute('data-lang') === state.lang);
+    });
+
+    // checklist progress
+    if (state.route === 'checkout') updateProgress();
+  }
+
+  function updateProgress() {
+    var d = t();
+    var total = d.checkout.checklist.length;
+    var done = d.checkout.checklist.filter(function (i) { return state.checks[i.id]; }).length;
+    var bar = document.getElementById('pbar');
+    var txt = document.getElementById('ptxt');
+    if (bar) bar.style.width = Math.round(done / total * 100) + '%';
+    if (txt) txt.textContent = done === total ? d.checkout.done : done + ' / ' + total;
+  }
+
+  function buildTabs() {
+    tabbar.innerHTML = TAB_ROUTES.map(function (r) {
+      return '<button type="button" class="tab" data-route="' + r + '"><span class="ico">' + TAB_ICONS[r] + '</span><span class="lb"></span></button>';
+    }).join('');
+    labelTabs();
+  }
+  function labelTabs() {
+    var d = t(); if (!d) return;
+    [].forEach.call(tabbar.querySelectorAll('.tab'), function (b) {
+      var r = b.getAttribute('data-route');
+      b.querySelector('.lb').textContent = d.nav[r];
+    });
+  }
+
+  function go(route, push) {
+    if (!VIEWS[route]) route = 'home';
+    state.route = route;
+    if (push !== false) {
+      var target = '#' + route;
+      if (window.__INLINE_PREVIEW__) { /* hash update is fine either way */ }
+      if (location.hash !== target) {
+        try { history.pushState(null, '', target); } catch (e) { location.hash = route; }
+      }
+    }
+    render();
+  }
+
+  /* ---------------- actions ---------------- */
+  function toast(msg) {
+    toastEl.textContent = msg;
+    toastEl.hidden = false;
+    clearTimeout(toastEl._t);
+    toastEl._t = setTimeout(function () { toastEl.hidden = true; }, 1800);
+  }
+
+  function copyText(text, btn) {
+    var done = function () {
+      toast(t().ui.copied);
+      if (btn) {
+        btn.classList.add('done');
+        var sp = btn.querySelector('span');
+        var old = sp ? sp.textContent : '';
+        if (sp) sp.textContent = t().ui.copied;
+        setTimeout(function () { btn.classList.remove('done'); if (sp) sp.textContent = old; }, 1600);
+      }
+    };
+    var fail = function () { toast(t().ui.copyFail); };
+
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, function () { legacy(); });
+    } else { legacy(); }
+
+    function legacy() {
+      try {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.top = '-1000px';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        ta.setSelectionRange(0, text.length);
+        var ok = document.execCommand('copy');
+        document.body.removeChild(ta);
+        ok ? done() : fail();
+      } catch (e) { fail(); }
+    }
+  }
+
+  function openLightbox(src) {
+    lbImg.src = src;
+    lightbox.hidden = false;
+    document.body.style.overflow = 'hidden';
+  }
+  function closeLightbox() {
+    lightbox.hidden = true;
+    document.body.style.overflow = '';
+  }
+
+  app.addEventListener('click', function (e) {
+    var el = e.target.closest('[data-action]');
+    if (!el) return;
+    var a = el.getAttribute('data-action');
+    if (a === 'go') { go(el.getAttribute('data-route')); }
+    else if (a === 'copy') { copyText(el.getAttribute('data-copy'), el); }
+    else if (a === 'lightbox') { openLightbox(el.getAttribute('data-src')); }
+    else if (a === 'check') {
+      var id = el.getAttribute('data-id');
+      state.checks[id] = !state.checks[id];
+      el.classList.toggle('on', !!state.checks[id]);
+      updateProgress();
+    } else if (a === 'play') {
+      var box = document.getElementById('videobox');
+      if (box) {
+        box.innerHTML = '<iframe src="' + LINKS.ytEmbed + '" title="' + esc(t().way.video.title) +
+          '" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>';
+      }
+    }
+  });
+  app.addEventListener('keydown', function (e) {
+    var el = e.target.closest('[data-action="lightbox"]');
+    if (el && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); openLightbox(el.getAttribute('data-src')); }
+  });
+
+  tabbar.addEventListener('click', function (e) {
+    var b = e.target.closest('.tab');
+    if (b) go(b.getAttribute('data-route'));
+  });
+  backBtn.addEventListener('click', function () {
+    if (state.route === 'home') return;
+    go('home');
+  });
+  langs.addEventListener('click', function (e) {
+    var b = e.target.closest('button[data-lang]');
+    if (!b) return;
+    setLang(b.getAttribute('data-lang'));
+  });
+  document.getElementById('lbClose').addEventListener('click', closeLightbox);
+  lightbox.addEventListener('click', function (e) { if (e.target === lightbox) closeLightbox(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !lightbox.hidden) closeLightbox(); });
+  window.addEventListener('scroll', function () {
+    topbar.classList.toggle('scrolled', window.scrollY > 4);
+  }, { passive: true });
+  window.addEventListener('popstate', function () {
+    state.route = (location.hash || '#home').slice(1);
+    if (!VIEWS[state.route]) state.route = 'home';
+    render();
+  });
+
+  /* ---------------- i18n ---------------- */
+  function loadLang(code) {
+    if (DATA[code]) return Promise.resolve(DATA[code]);
+    if (inline && window.__I18N_DATA__) {
+      DATA[code] = window.__I18N_DATA__[code];
+      return Promise.resolve(DATA[code]);
+    }
+    return fetch('i18n/' + code + '.json', { cache: 'no-cache' })
+      .then(function (r) { if (!r.ok) throw new Error('i18n ' + code); return r.json(); })
+      .then(function (json) { DATA[code] = json; return json; });
+  }
+
+  function setLang(code) {
+    if (LANGS.indexOf(code) < 0) code = 'ko';
+    state.lang = code;
+    try { localStorage.setItem('neuldam:lang', code); } catch (e) {}
+    loadLang(code).then(function () {
+      labelTabs();
+      render();
+    }).catch(function () {
+      if (code !== 'ko') setLang('ko');
+    });
+  }
+
+  function init() {
+    var start = (location.hash || '').slice(1);
+    if (!VIEWS[start]) start = 'home';
+    state.route = start;
+
+    var saved = null;
+    if (window.__LANG__) saved = window.__LANG__;
+    else { try { saved = localStorage.getItem('neuldam:lang'); } catch (e) {} }
+    if (LANGS.indexOf(saved) < 0) {
+      var nav = (navigator.language || 'ko').toLowerCase();
+      saved = nav.indexOf('ko') === 0 ? 'ko' : nav.indexOf('zh') === 0 ? 'zh' : nav.indexOf('ja') === 0 ? 'ja' : nav.indexOf('en') === 0 ? 'en' : 'ko';
+    }
+    state.lang = saved;
+
+    buildTabs();
+    loadLang(saved).then(function () { labelTabs(); }).catch(function () {}).then(render)
+      .then(function () {
+        if (state.lang !== 'ko') return loadLang(state.lang).then(render);
+      });
+  }
+
+  window.NeuldamGuide = { go: go, setLang: setLang, state: state };
+  init();
+})();

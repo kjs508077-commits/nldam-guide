@@ -1,0 +1,15 @@
+{
+  "name": "neuldam-guide",
+  "version": "1.0.0",
+  "private": true,
+  "description": "늘담스테이(Neuldam Stay) 서울역 모바일 게스트 가이드 — 4개 국어 정적 웹 앱",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:preview": "node scripts/build.mjs --preview",
+    "preview": "node scripts/serve.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>늘담스테이 · 게스트 가이드</title>
+<meta name="description" content="늘담스테이(Neuldam Stay) 게스트 가이드 — 오시는 길, 와이파이, 체크인·퇴실 안내">
+<meta name="theme-color" content="#F6EFE5">
+<meta property="og:title" content="늘담스테이 · Guest Guide">
+<meta property="og:description" content="오시는 길 · 와이파이 · 사용법 · 쓰레기 · 퇴실 안내를 한 곳에서">
+<meta property="og:image" content="img/hero.webp">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%232F5D46'/%3E%3Ctext x='16' y='22' font-size='17' text-anchor='middle' fill='%23F6EFE5' font-family='serif'%3E늘%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<div class="phone" id="phone">
+  <header class="topbar" id="topbar">
+    <button class="back" id="backBtn" type="button" aria-label="뒤로" hidden>
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15 5 8 12l7 7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <div class="topbar-title" id="topTitle">늘담스테이</div>
+    <div class="langs" id="langs" role="group" aria-label="Language">
+      <button type="button" data-lang="ko" class="on">한</button><button type="button" data-lang="en">EN</button><button type="button" data-lang="zh">中</button><button type="button" data-lang="ja">日</button>
+    </div>
+  </header>
+  <main id="app" tabindex="-1"></main>
+  <nav class="tabbar" id="tabbar" aria-label="메뉴"></nav>
+</div>
+
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lb-close" id="lbClose" type="button" aria-label="닫기">×</button>
+  <img id="lbImg" alt="">
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
