@@ -793,8 +793,8 @@
           {
             "name": "南大门眼镜街",
             "meta": "眼镜·墨镜150余家 · 公交14分钟 · 当天取镜",
-            "url": "https://map.kakao.com/link/search/남대문시장4길 안경거리",
-            "q": "남대문시장4길 안경거리"
+            "url": "https://map.kakao.com/link/search/%EB%82%A8%EB%8C%80%EB%AC%B8%20%EC%95%88%EA%B2%BD%EC%83%81%EA%B0%80",
+            "q": "남대문 안경상가"
           },
           {
             "name": "钟路5街药局街（保宁药局）",
@@ -811,7 +811,7 @@
           {
             "name": "承贤药局",
             "meta": "社区药局 · 步行5分钟 · 工作日白天",
-            "url": "https://map.kakao.com/link/search/승현약국",
+            "url": "http://place.map.kakao.com/10537749",
             "q": "승현약국"
           }
         ]

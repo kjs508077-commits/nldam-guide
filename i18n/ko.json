@@ -793,8 +793,8 @@
           {
             "name": "남대문 안경거리",
             "meta": "안경·선글라스 150여 곳 · 버스 14분 · 당일 제작",
-            "url": "https://map.kakao.com/link/search/남대문시장4길 안경거리",
-            "q": "남대문시장4길 안경거리"
+            "url": "https://map.kakao.com/link/search/%EB%82%A8%EB%8C%80%EB%AC%B8%20%EC%95%88%EA%B2%BD%EC%83%81%EA%B0%80",
+            "q": "남대문 안경상가"
           },
           {
             "name": "종로5가 약국거리 (보령약국)",
@@ -811,7 +811,7 @@
           {
             "name": "승현약국",
             "meta": "동네 약국 · 도보 5분 · 평일 낮",
-            "url": "https://map.kakao.com/link/search/승현약국",
+            "url": "http://place.map.kakao.com/10537749",
             "q": "승현약국"
           }
         ]
