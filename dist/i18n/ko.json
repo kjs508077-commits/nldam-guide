@@ -65,8 +65,8 @@
       },
       {
         "icon": "🛒",
-        "title": "주변 편의",
-        "desc": "편의점 · 마트",
+        "title": "주변 안내",
+        "desc": "관광 · 쇼핑 · 안경/약국",
         "route": "near"
       },
       {
@@ -694,19 +694,25 @@
           {
             "name": "세븐일레븐 용산서계점",
             "meta": "24시간 · 도보 2분",
-            "url": "http://place.map.kakao.com/13119598",
+            "img": "img/near/7-eleven.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.552203,126.9656934&query_place_id=ChIJUUzm9m-ifDURsAaHIMLX9nY",
+            "url": "https://place.map.kakao.com/13119598",
             "q": "세븐일레븐 용산서계점"
           },
           {
             "name": "GS25 용산만리재점",
             "meta": "24시간 · 도보 5분",
-            "url": "http://place.map.kakao.com/1907622830",
+            "img": "",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.551494,126.9626859&query_place_id=ChIJOfO1bmOjfDURPNoOi2Gwy3I",
+            "url": "https://place.map.kakao.com/1907622830",
             "q": "GS25 용산만리재점"
           },
           {
             "name": "GS더프레시 서울역센트럴자이점",
             "meta": "10:00–23:00 · 도보 9분",
-            "url": "http://place.map.kakao.com/163685731",
+            "img": "img/near/gs-the-fresh.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5541906,126.9653663&query_place_id=ChIJ5dsJCf2jfDURoMT7M8UR35w",
+            "url": "https://place.map.kakao.com/163685731",
             "q": "GS더프레시 서울역센트럴자이점"
           }
         ]
@@ -717,31 +723,41 @@
           {
             "name": "서울로7017",
             "meta": "고가 산책로 · 도보 18분 · 24시간",
-            "url": "http://place.map.kakao.com/27327842",
+            "img": "img/near/seoullo-7017.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.556713699999996,126.96957529999999&query_place_id=ChIJw8UIcGCifDURB0MtY-xAUqM",
+            "url": "https://place.map.kakao.com/27327842",
             "q": "서울로7017"
           },
           {
             "name": "남대문시장",
             "meta": "시장 · 버스 13분 · 도보 31분",
-            "url": "http://place.map.kakao.com/7934963",
+            "img": "img/near/namdaemun-market.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.559277,126.9777029&query_place_id=ChIJfYjlFvWifDURYSDsoxYbN80",
+            "url": "https://place.map.kakao.com/7934963",
             "q": "남대문시장"
           },
           {
             "name": "숭례문",
             "meta": "국보 · 버스 14분 · 월요일 휴무",
-            "url": "http://place.map.kakao.com/7813430",
+            "img": "img/near/sungnyemun-gate-namdaemun.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.559984,126.97530710000001&query_place_id=ChIJowJoU8-jfDUR42Jhv2tmlL0",
+            "url": "https://place.map.kakao.com/7813430",
             "q": "숭례문"
           },
           {
             "name": "N서울타워 · 남산케이블카",
             "meta": "전망대 · 케이블카 · 버스 25분",
-            "url": "http://place.map.kakao.com/1629378951",
+            "img": "img/near/n-seoul-tower.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5511694,126.98822659999999&query_place_id=ChIJqWqOqFeifDURpYJ5LnxX-Fw",
+            "url": "https://place.map.kakao.com/1629378951",
             "q": "N서울타워"
           },
           {
             "name": "경복궁",
             "meta": "궁궐 · 버스 27분 · 화요일 휴무",
-            "url": "http://place.map.kakao.com/18619553",
+            "img": "img/near/gyeongbokgung-palace.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.579617,126.977041&query_place_id=ChIJod7tSseifDUR9hXHLFNGMIs",
+            "url": "https://place.map.kakao.com/18619553",
             "q": "경복궁"
           }
         ]
@@ -752,37 +768,49 @@
           {
             "name": "롯데마트 제타플렉스 서울역점",
             "meta": "10:00–24:00 · 도보 14분",
-            "url": "http://place.map.kakao.com/8350043",
+            "img": "img/near/lotte-mart-zettaplex-seoul-station.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.555808999999996,126.9704828&query_place_id=ChIJ624QV2GifDURQ02O7lEcqys",
+            "url": "https://place.map.kakao.com/8350043",
             "q": "롯데마트 서울역점"
           },
           {
             "name": "롯데아울렛 서울역점",
             "meta": "10:30–21:00 · 도보 10분",
-            "url": "http://place.map.kakao.com/18619498",
+            "img": "img/near/lotte-outlets-seoul-station.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.554477399999996,126.97066720000001&query_place_id=ChIJXdp4Zd-IbzURHOcLVTAczg4",
+            "url": "https://place.map.kakao.com/18619498",
             "q": "롯데아울렛 서울역점"
           },
           {
             "name": "다이소 서울역점",
             "meta": "10:00–22:00 · 도보 10분",
-            "url": "http://place.map.kakao.com/695462373",
+            "img": "img/near/daiso-seoul-station.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5542661,126.97194259999999&query_place_id=ChIJN78yRG-jfDURR1AgPnhIqqg",
+            "url": "https://place.map.kakao.com/695462373",
             "q": "다이소 서울역점"
           },
           {
             "name": "올리브영 서울역점",
             "meta": "08:00–22:00 · 롯데마트 지하",
-            "url": "http://place.map.kakao.com/2009702384",
+            "img": "img/near/olive-young.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.554699299999996,126.9719973&query_place_id=ChIJVfuU0xyjfDURbjV-f1YofJY",
+            "url": "https://place.map.kakao.com/2009702384",
             "q": "올리브영 서울역점"
           },
           {
             "name": "명동 쇼핑거리",
             "meta": "쇼핑 거리 · 버스 17분",
-            "url": "http://place.map.kakao.com/7876521",
+            "img": "img/near/myeongdong-shopping-street.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5637699,126.9844765&query_place_id=ChIJXz2vx_GifDURImd3aTJZ1VA",
+            "url": "https://place.map.kakao.com/7876521",
             "q": "명동거리"
           },
           {
             "name": "올리브영 명동타운",
             "meta": "10:00–22:30 · 버스 18분",
-            "url": "http://place.map.kakao.com/23445796",
+            "img": "img/near/olive-young-myeongdong-town.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.563946,126.98516239999998&query_place_id=ChIJ9XDV4O-ifDURKjI94KEc1h4",
+            "url": "https://place.map.kakao.com/23445796",
             "q": "올리브영 명동타운"
           }
         ]
@@ -793,25 +821,33 @@
           {
             "name": "남대문 안경거리",
             "meta": "안경·선글라스 150여 곳 · 버스 14분 · 당일 제작",
+            "img": "img/near/namdaemun-optical-center.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5593968,126.97616439999997&query_place_id=ChIJsYnpMPWifDURBWZwvdhupDA",
             "url": "https://map.kakao.com/link/search/%EB%82%A8%EB%8C%80%EB%AC%B8%20%EC%95%88%EA%B2%BD%EC%83%81%EA%B0%80",
             "q": "남대문 안경상가"
           },
           {
             "name": "종로5가 약국거리 (보령약국)",
             "meta": "대형 약국 밀집 · 버스 24분 · 09:00–19:30",
-            "url": "http://place.map.kakao.com/11058267",
+            "img": "img/near/boryeong-pharmacy.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5711418,127.0003641&query_place_id=ChIJ04LwIiGjfDUR9w7Ya1Tyz48",
+            "url": "https://place.map.kakao.com/11058267",
             "q": "보령약국 종로5가"
           },
           {
             "name": "온유약국 (종로5가)",
             "meta": "대형 약국 · 버스 24분 · 08:00–20:00",
-            "url": "http://place.map.kakao.com/332392090",
+            "img": "img/near/onyu-pharmacy.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5711174,127.00049599999998&query_place_id=ChIJCyb2PCGjfDURggr8VaIxyrQ",
+            "url": "https://place.map.kakao.com/332392090",
             "q": "온유약국 종로5가"
           },
           {
             "name": "승현약국",
             "meta": "동네 약국 · 도보 5분 · 평일 낮",
-            "url": "http://place.map.kakao.com/10537749",
+            "img": "",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5511753,126.9631103&query_place_id=ChIJyf6TTHCifDURAZud7e7aaY0",
+            "url": "https://place.map.kakao.com/10537749",
             "q": "승현약국"
           }
         ]
@@ -822,43 +858,57 @@
           {
             "name": "전주식당",
             "meta": "한식 · 도보 5분 · 10:30–20:00",
-            "url": "http://place.map.kakao.com/1972101835",
+            "img": "img/near/jeonju-sikdang.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5527863,126.9666099&query_place_id=ChIJI3Q-b2WifDUROTGW_txhkhQ",
+            "url": "https://place.map.kakao.com/1972101835",
             "q": "전주식당"
           },
           {
             "name": "서울 만리옥",
             "meta": "한식 · 도보 10분 · 일요일 휴무",
-            "url": "http://place.map.kakao.com/2077531241",
+            "img": "img/near/seoul-malliok.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5539536,126.96828590000001&query_place_id=ChIJsfc2rpyjfDURaVUfEdsQLS0",
+            "url": "https://place.map.kakao.com/2077531241",
             "q": "서울 만리옥"
           },
           {
             "name": "서울로 PH",
             "meta": "카페 · 도보 12분",
-            "url": "http://place.map.kakao.com/1109766017",
+            "img": "img/near/ph.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5563212,126.96819939999999&query_place_id=ChIJZ4xX5KGjfDURyRkpA6tZxUA",
+            "url": "https://place.map.kakao.com/1109766017",
             "q": "서울로 PH"
           },
           {
             "name": "호수집",
             "meta": "숯불 닭꼬치 노포 · 도보 18분 · 일요일 휴무",
-            "url": "http://place.map.kakao.com/27276847",
+            "img": "img/near/hosujip.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.559069199999996,126.968683&query_place_id=ChIJb1YLRmKifDURYxQVsds6r3I",
+            "url": "https://place.map.kakao.com/27276847",
             "q": "호수집 원조닭꼬치"
           },
           {
             "name": "유즈라멘 서울역본점",
             "meta": "라멘 · 도보 13분 · 11:00–21:00",
-            "url": "http://place.map.kakao.com/469577034",
+            "img": "img/near/yuzu-fine-ramen.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.556809799999996,126.96824690000001&query_place_id=ChIJXwWcmmOifDURiFLaPgCbx-k",
+            "url": "https://place.map.kakao.com/469577034",
             "q": "유즈라멘 서울역본점"
           },
           {
             "name": "남대문 갈치조림 골목",
             "meta": "갈치조림 골목 · 버스 15분 · 10:00–22:00",
-            "url": "http://place.map.kakao.com/8234306",
+            "img": "img/near/namdaemun-market-galchi-jorim-simmered-largehead-hairtail-alley.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.559761099999996,126.97698219999998&query_place_id=ChIJJ6GCH_WifDURZXyv9S6WgqE",
+            "url": "https://place.map.kakao.com/8234306",
             "q": "남대문갈치조림골목"
           },
           {
             "name": "명동교자",
             "meta": "칼국수·만두 · 버스 15분 · 10:30–21:00",
-            "url": "http://place.map.kakao.com/1479300828",
+            "img": "img/near/myeongdong-kyoja.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5610151,126.9860829&query_place_id=ChIJW7FBDfCifDURHTpisLbVUH0",
+            "url": "https://place.map.kakao.com/1479300828",
             "q": "명동교자"
           }
         ]

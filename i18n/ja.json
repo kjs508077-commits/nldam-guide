@@ -66,7 +66,7 @@
       {
         "icon": "🛒",
         "title": "周辺",
-        "desc": "コンビニ · スーパー",
+        "desc": "观光・ショッピング・メガネ/薬局",
         "route": "near"
       },
       {
@@ -694,19 +694,25 @@
           {
             "name": "セブンイレブン 龍山西橋店",
             "meta": "24時間 · 徒歩2分",
-            "url": "http://place.map.kakao.com/13119598",
+            "img": "img/near/7-eleven.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.552203,126.9656934&query_place_id=ChIJUUzm9m-ifDURsAaHIMLX9nY",
+            "url": "https://place.map.kakao.com/13119598",
             "q": "세븐일레븐 용산서계점"
           },
           {
             "name": "GS25 龍山万里斎店",
             "meta": "24時間 · 徒歩5分",
-            "url": "http://place.map.kakao.com/1907622830",
+            "img": "",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.551494,126.9626859&query_place_id=ChIJOfO1bmOjfDURPNoOi2Gwy3I",
+            "url": "https://place.map.kakao.com/1907622830",
             "q": "GS25 용산만리재점"
           },
           {
             "name": "GS The Fresh ソウル駅セントラルXi店",
             "meta": "10:00–23:00 · 徒歩9分",
-            "url": "http://place.map.kakao.com/163685731",
+            "img": "img/near/gs-the-fresh.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5541906,126.9653663&query_place_id=ChIJ5dsJCf2jfDURoMT7M8UR35w",
+            "url": "https://place.map.kakao.com/163685731",
             "q": "GS더프레시 서울역센트럴자이점"
           }
         ]
@@ -717,31 +723,41 @@
           {
             "name": "ソウル路7017",
             "meta": "高架の遊歩道 · 徒歩18分 · 24時間",
-            "url": "http://place.map.kakao.com/27327842",
+            "img": "img/near/seoullo-7017.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.556713699999996,126.96957529999999&query_place_id=ChIJw8UIcGCifDURB0MtY-xAUqM",
+            "url": "https://place.map.kakao.com/27327842",
             "q": "서울로7017"
           },
           {
             "name": "南大門市場",
             "meta": "市場 · バス13分 · 徒歩31分",
-            "url": "http://place.map.kakao.com/7934963",
+            "img": "img/near/namdaemun-market.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.559277,126.9777029&query_place_id=ChIJfYjlFvWifDURYSDsoxYbN80",
+            "url": "https://place.map.kakao.com/7934963",
             "q": "남대문시장"
           },
           {
             "name": "崇礼門（南大門）",
             "meta": "国宝 · バス14分 · 月曜休",
-            "url": "http://place.map.kakao.com/7813430",
+            "img": "img/near/sungnyemun-gate-namdaemun.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.559984,126.97530710000001&query_place_id=ChIJowJoU8-jfDUR42Jhv2tmlL0",
+            "url": "https://place.map.kakao.com/7813430",
             "q": "숭례문"
           },
           {
             "name": "Nソウルタワー · 南山ケーブルカー",
             "meta": "展望台 · ケーブルカー · バス25分",
-            "url": "http://place.map.kakao.com/1629378951",
+            "img": "img/near/n-seoul-tower.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5511694,126.98822659999999&query_place_id=ChIJqWqOqFeifDURpYJ5LnxX-Fw",
+            "url": "https://place.map.kakao.com/1629378951",
             "q": "N서울타워"
           },
           {
             "name": "景福宮",
             "meta": "宮殿 · バス27分 · 火曜休",
-            "url": "http://place.map.kakao.com/18619553",
+            "img": "img/near/gyeongbokgung-palace.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.579617,126.977041&query_place_id=ChIJod7tSseifDUR9hXHLFNGMIs",
+            "url": "https://place.map.kakao.com/18619553",
             "q": "경복궁"
           }
         ]
@@ -752,37 +768,49 @@
           {
             "name": "ロッテマート ゼッタプレックス ソウル駅店",
             "meta": "10:00–24:00 · 徒歩14分",
-            "url": "http://place.map.kakao.com/8350043",
+            "img": "img/near/lotte-mart-zettaplex-seoul-station.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.555808999999996,126.9704828&query_place_id=ChIJ624QV2GifDURQ02O7lEcqys",
+            "url": "https://place.map.kakao.com/8350043",
             "q": "롯데마트 서울역점"
           },
           {
             "name": "ロッテアウトレット ソウル駅店",
             "meta": "10:30–21:00 · 徒歩10分",
-            "url": "http://place.map.kakao.com/18619498",
+            "img": "img/near/lotte-outlets-seoul-station.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.554477399999996,126.97066720000001&query_place_id=ChIJXdp4Zd-IbzURHOcLVTAczg4",
+            "url": "https://place.map.kakao.com/18619498",
             "q": "롯데아울렛 서울역점"
           },
           {
             "name": "ダイソー ソウル駅店",
             "meta": "10:00–22:00 · 徒歩10分",
-            "url": "http://place.map.kakao.com/695462373",
+            "img": "img/near/daiso-seoul-station.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5542661,126.97194259999999&query_place_id=ChIJN78yRG-jfDURR1AgPnhIqqg",
+            "url": "https://place.map.kakao.com/695462373",
             "q": "다이소 서울역점"
           },
           {
             "name": "オリーブヤング ソウル駅店",
             "meta": "08:00–22:00 · ロッテマート地下",
-            "url": "http://place.map.kakao.com/2009702384",
+            "img": "img/near/olive-young.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.554699299999996,126.9719973&query_place_id=ChIJVfuU0xyjfDURbjV-f1YofJY",
+            "url": "https://place.map.kakao.com/2009702384",
             "q": "올리브영 서울역점"
           },
           {
             "name": "明洞ショッピング通り",
             "meta": "ショッピング街 · バス17分",
-            "url": "http://place.map.kakao.com/7876521",
+            "img": "img/near/myeongdong-shopping-street.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5637699,126.9844765&query_place_id=ChIJXz2vx_GifDURImd3aTJZ1VA",
+            "url": "https://place.map.kakao.com/7876521",
             "q": "명동거리"
           },
           {
             "name": "オリーブヤング 明洞タウン",
             "meta": "10:00–22:30 · バス18分",
-            "url": "http://place.map.kakao.com/23445796",
+            "img": "img/near/olive-young-myeongdong-town.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.563946,126.98516239999998&query_place_id=ChIJ9XDV4O-ifDURKjI94KEc1h4",
+            "url": "https://place.map.kakao.com/23445796",
             "q": "올리브영 명동타운"
           }
         ]
@@ -793,25 +821,33 @@
           {
             "name": "南大門メガネ通り",
             "meta": "メガネ·サングラス150店舗 · バス14分 · 当日仕上げ",
+            "img": "img/near/namdaemun-optical-center.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5593968,126.97616439999997&query_place_id=ChIJsYnpMPWifDURBWZwvdhupDA",
             "url": "https://map.kakao.com/link/search/%EB%82%A8%EB%8C%80%EB%AC%B8%20%EC%95%88%EA%B2%BD%EC%83%81%EA%B0%80",
             "q": "남대문 안경상가"
           },
           {
             "name": "鐘路5街 薬局通り（ポリョン薬局）",
             "meta": "大型薬局が並ぶ · バス24分 · 09:00–19:30",
-            "url": "http://place.map.kakao.com/11058267",
+            "img": "img/near/boryeong-pharmacy.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5711418,127.0003641&query_place_id=ChIJ04LwIiGjfDUR9w7Ya1Tyz48",
+            "url": "https://place.map.kakao.com/11058267",
             "q": "보령약국 종로5가"
           },
           {
             "name": "オニュ薬局（鐘路5街）",
             "meta": "大型薬局 · バス24分 · 08:00–20:00",
-            "url": "http://place.map.kakao.com/332392090",
+            "img": "img/near/onyu-pharmacy.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5711174,127.00049599999998&query_place_id=ChIJCyb2PCGjfDURggr8VaIxyrQ",
+            "url": "https://place.map.kakao.com/332392090",
             "q": "온유약국 종로5가"
           },
           {
             "name": "スンヒョン薬局",
             "meta": "町の薬局 · 徒歩5分 · 平日日中",
-            "url": "http://place.map.kakao.com/10537749",
+            "img": "",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5511753,126.9631103&query_place_id=ChIJyf6TTHCifDURAZud7e7aaY0",
+            "url": "https://place.map.kakao.com/10537749",
             "q": "승현약국"
           }
         ]
@@ -822,43 +858,57 @@
           {
             "name": "全州食堂",
             "meta": "韓国料理 · 徒歩5分 · 10:30–20:00",
-            "url": "http://place.map.kakao.com/1972101835",
+            "img": "img/near/jeonju-sikdang.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5527863,126.9666099&query_place_id=ChIJI3Q-b2WifDUROTGW_txhkhQ",
+            "url": "https://place.map.kakao.com/1972101835",
             "q": "전주식당"
           },
           {
             "name": "ソウル万里屋",
             "meta": "韓国料理 · 徒歩10分 · 日曜休",
-            "url": "http://place.map.kakao.com/2077531241",
+            "img": "img/near/seoul-malliok.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5539536,126.96828590000001&query_place_id=ChIJsfc2rpyjfDURaVUfEdsQLS0",
+            "url": "https://place.map.kakao.com/2077531241",
             "q": "서울 만리옥"
           },
           {
             "name": "ソウル路 PH",
             "meta": "カフェ · 徒歩12分",
-            "url": "http://place.map.kakao.com/1109766017",
+            "img": "img/near/ph.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5563212,126.96819939999999&query_place_id=ChIJZ4xX5KGjfDURyRkpA6tZxUA",
+            "url": "https://place.map.kakao.com/1109766017",
             "q": "서울로 PH"
           },
           {
             "name": "ホスジプ（湖水家）",
             "meta": "炭火焼き鶏串の老舗 · 徒歩18分 · 日曜休",
-            "url": "http://place.map.kakao.com/27276847",
+            "img": "img/near/hosujip.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.559069199999996,126.968683&query_place_id=ChIJb1YLRmKifDURYxQVsds6r3I",
+            "url": "https://place.map.kakao.com/27276847",
             "q": "호수집 원조닭꼬치"
           },
           {
             "name": "ユズラーメン ソウル駅本店",
             "meta": "ラーメン · 徒歩13分 · 11:00–21:00",
-            "url": "http://place.map.kakao.com/469577034",
+            "img": "img/near/yuzu-fine-ramen.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.556809799999996,126.96824690000001&query_place_id=ChIJXwWcmmOifDURiFLaPgCbx-k",
+            "url": "https://place.map.kakao.com/469577034",
             "q": "유즈라멘 서울역본점"
           },
           {
             "name": "南大門 タチウオ煮込み横丁",
             "meta": "タチウオの煮込み横丁 · バス15分 · 10:00–22:00",
-            "url": "http://place.map.kakao.com/8234306",
+            "img": "img/near/namdaemun-market-galchi-jorim-simmered-largehead-hairtail-alley.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.559761099999996,126.97698219999998&query_place_id=ChIJJ6GCH_WifDURZXyv9S6WgqE",
+            "url": "https://place.map.kakao.com/8234306",
             "q": "남대문갈치조림골목"
           },
           {
             "name": "明洞餃子",
             "meta": "カルグクス·餃子 · バス15分 · 10:30–21:00",
-            "url": "http://place.map.kakao.com/1479300828",
+            "img": "img/near/myeongdong-kyoja.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5610151,126.9860829&query_place_id=ChIJW7FBDfCifDURHTpisLbVUH0",
+            "url": "https://place.map.kakao.com/1479300828",
             "q": "명동교자"
           }
         ]

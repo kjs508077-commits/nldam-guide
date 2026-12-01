@@ -22,6 +22,8 @@ IMG = ["img/hero.webp", "img/room.webp", "img/map-route.webp", "img/video-frame.
        "img/detergent-pod.webp", "img/laundry-basket.webp",
        "img/space-dining.webp", "img/space-bed1.webp", "img/space-bed2.webp",
        "img/space-kitchen.webp", "img/space-bath.webp", "img/space-laundry.webp"]
+# nearby-place photos: every file under img/near/ is bundled and cache-stamped
+IMG += sorted(str(p.relative_to(ROOT)) for p in (ROOT / "img" / "near").glob("*.webp"))
 REQUIRED = {
     "door code": "0055*",
     "wifi id": "U+Net65A4",
@@ -89,6 +91,17 @@ def main() -> None:
     for label, needle in REQUIRED.items():
         if needle not in app_js and needle not in json.dumps(data, ensure_ascii=False):
             fail("%s (%r) missing from the app" % (label, needle))
+    # every nearby place photo must be a bundled local file (no broken images for guests)
+    for g in data["ko"]["near"]["groups"]:
+        for it in g["items"]:
+            img = it.get("img")
+            if img and img not in IMG:
+                fail("near photo not bundled: %s (%s)" % (img, it["name"]))
+            if not it.get("gmaps"):
+                fail("near item without a Google Maps link: %s" % it["name"])
+    print("near: %d places, %d with a local photo" % (
+        sum(len(g["items"]) for g in data["ko"]["near"]["groups"]),
+        sum(1 for g in data["ko"]["near"]["groups"] for it in g["items"] if it.get("img"))))
     for lang in LANGS:
         if "전화" in json.dumps(data[lang], ensure_ascii=False) and lang == "ko":
             # a phone-number call to the host must never be suggested

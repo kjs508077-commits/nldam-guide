@@ -365,14 +365,23 @@
     return '<div class="pad">' +
       '<div class="block-tight"><div class="sec-head"><span class="emoji">🛒</span><div><h2>' + esc(n.title) + '</h2><p>' + esc(n.sub) + '</p></div></div></div>' +
       n.groups.map(function (g) {
-        return '<div class="block-tight" style="margin-top:16px"><h3 style="margin:0 0 6px;font-size:14px;font-weight:800;color:var(--ink-2)">' + esc(g.title) + '</h3>' +
-          '<div class="rows" style="margin-top:0">' + g.items.map(function (it) {
-            var naver = 'https://map.naver.com/p/search/' + encodeURIComponent(it.q || it.name);
-            return '<div class="row"><span class="tx"><b>' + esc(it.name) + '</b><span>' + esc(it.meta) + '</span></span>' +
-              '<span class="row-acts">' +
-                '<a class="go" href="' + esc(it.url) + '" target="_blank" rel="noopener">Kakao</a>' +
-                '<a class="go naver" href="' + naver + '" target="_blank" rel="noopener">Naver</a>' +
-              '</span></div>';
+        return '<div class="block-tight" style="margin-top:18px"><h3 class="near-h">' + esc(g.title) + '</h3>' +
+          '<div class="near-list">' + g.items.map(function (it) {
+            var q = it.q || it.name;
+            var naver = 'https://map.naver.com/p/search/' + encodeURIComponent(q);
+            var kakao = it.url || ('https://map.kakao.com/link/search/' + encodeURIComponent(q));
+            var gmap = it.gmaps || ('https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q));
+            var ph = it.img
+              ? '<button type="button" class="near-ph" data-action="lightbox" data-src="' + asset(it.img) + '" aria-label="' + esc(it.name) + ' · ' + esc(d.ui.zoom) + '">' +
+                  '<img src="' + asset(it.img) + '" alt="' + esc(it.name) + '" width="560" height="420" loading="lazy"></button>'
+              : '<span class="near-ph none" aria-hidden="true">📍</span>';
+            return '<div class="near-item">' + ph +
+              '<div class="near-bx"><b>' + esc(it.name) + '</b><span>' + esc(it.meta) + '</span>' +
+                '<div class="near-links">' +
+                  '<a class="go naver" href="' + esc(naver) + '" target="_blank" rel="noopener">Naver</a>' +
+                  '<a class="go kakao" href="' + esc(kakao) + '" target="_blank" rel="noopener">Kakao</a>' +
+                  '<a class="go gmap" href="' + esc(gmap) + '" target="_blank" rel="noopener">Google</a>' +
+                '</div></div></div>';
           }).join('') + '</div></div>';
       }).join('') +
       '<div class="figcap" style="margin-top:14px">' + esc(n.foot) + '</div>' +
