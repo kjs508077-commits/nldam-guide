@@ -686,7 +686,7 @@
   },
   "near": {
     "title": "Around the house",
-    "sub": "Places within walking distance",
+    "sub": "From a 5-minute walk to one stop away",
     "groups": [
       {
         "title": "Convenience stores & groceries",
@@ -712,8 +712,55 @@
         ]
       },
       {
+        "title": "Sights",
+        "items": [
+          {
+            "name": "Seoullo 7017",
+            "meta": "Elevated walkway · 18 min walk · 24 hours",
+            "url": "http://place.map.kakao.com/27327842",
+            "q": "서울로7017"
+          },
+          {
+            "name": "Namdaemun Market",
+            "meta": "Market · 13 min by bus · 31 min walk",
+            "url": "http://place.map.kakao.com/7934963",
+            "q": "남대문시장"
+          },
+          {
+            "name": "Sungnyemun Gate (Namdaemun)",
+            "meta": "National treasure · 14 min by bus · closed Mondays",
+            "url": "http://place.map.kakao.com/7813430",
+            "q": "숭례문"
+          },
+          {
+            "name": "N Seoul Tower & Namsan Cable Car",
+            "meta": "Observation deck · cable car · 25 min by bus",
+            "url": "http://place.map.kakao.com/1629378951",
+            "q": "N서울타워"
+          },
+          {
+            "name": "Gyeongbokgung Palace",
+            "meta": "Palace · 27 min by bus · closed Tuesdays",
+            "url": "http://place.map.kakao.com/18619553",
+            "q": "경복궁"
+          }
+        ]
+      },
+      {
         "title": "Shopping",
         "items": [
+          {
+            "name": "LOTTE Mart ZETTAPLEX Seoul Station",
+            "meta": "10:00–24:00 · 14 min walk",
+            "url": "http://place.map.kakao.com/8350043",
+            "q": "롯데마트 서울역점"
+          },
+          {
+            "name": "LOTTE Outlets Seoul Station",
+            "meta": "10:30–21:00 · 10 min walk",
+            "url": "http://place.map.kakao.com/18619498",
+            "q": "롯데아울렛 서울역점"
+          },
           {
             "name": "Daiso Seoul Station",
             "meta": "10:00–22:00 · 10 min walk",
@@ -722,14 +769,55 @@
           },
           {
             "name": "Olive Young Seoul Station",
-            "meta": "08:00–22:00 · B1 of Lotte Mart, Seoul Station",
+            "meta": "08:00–22:00 · B1 of Lotte Mart",
             "url": "http://place.map.kakao.com/2009702384",
             "q": "올리브영 서울역점"
+          },
+          {
+            "name": "Myeongdong shopping street",
+            "meta": "Shopping street · 17 min by bus",
+            "url": "http://place.map.kakao.com/7876521",
+            "q": "명동거리"
+          },
+          {
+            "name": "Olive Young Myeongdong Town",
+            "meta": "10:00–22:30 · 18 min by bus",
+            "url": "http://place.map.kakao.com/23445796",
+            "q": "올리브영 명동타운"
           }
         ]
       },
       {
-        "title": "Food",
+        "title": "Glasses & pharmacy",
+        "items": [
+          {
+            "name": "Namdaemun optical street",
+            "meta": "150+ eyewear shops · 14 min by bus · same-day glasses",
+            "url": "https://map.kakao.com/link/search/남대문시장4길 안경거리",
+            "q": "남대문시장4길 안경거리"
+          },
+          {
+            "name": "Jongno 5-ga pharmacy street (Boryeong)",
+            "meta": "Big pharmacies side by side · 24 min by bus · 09:00–19:30",
+            "url": "http://place.map.kakao.com/11058267",
+            "q": "보령약국 종로5가"
+          },
+          {
+            "name": "Onyu Pharmacy (Jongno 5-ga)",
+            "meta": "Big pharmacy · 24 min by bus · 08:00–20:00",
+            "url": "http://place.map.kakao.com/332392090",
+            "q": "온유약국 종로5가"
+          },
+          {
+            "name": "Seunghyeon Pharmacy",
+            "meta": "Neighbourhood pharmacy · 5 min walk · weekday daytime",
+            "url": "https://map.kakao.com/link/search/승현약국",
+            "q": "승현약국"
+          }
+        ]
+      },
+      {
+        "title": "Food & cafés",
         "items": [
           {
             "name": "Jeonju Sikdang",
@@ -748,28 +836,35 @@
             "meta": "Café · 12 min walk",
             "url": "http://place.map.kakao.com/1109766017",
             "q": "서울로 PH"
-          }
-        ]
-      },
-      {
-        "title": "Walks & pharmacy",
-        "items": [
-          {
-            "name": "Seoullo 7017",
-            "meta": "Elevated walkway · 18 min walk · 24 hours",
-            "url": "http://place.map.kakao.com/27327842",
-            "q": "서울로7017"
           },
           {
-            "name": "Seunghyeon Pharmacy",
-            "meta": "Pharmacy · 5 min walk · weekday daytime",
-            "url": "https://map.kakao.com/link/search/승현약국",
-            "q": "승현약국"
+            "name": "Hosujip",
+            "meta": "Old-school charcoal chicken skewers · 18 min walk · closed Sundays",
+            "url": "http://place.map.kakao.com/27276847",
+            "q": "호수집 원조닭꼬치"
+          },
+          {
+            "name": "Yuzu Ramen Seoul Station",
+            "meta": "Ramen · 13 min walk · 11:00–21:00",
+            "url": "http://place.map.kakao.com/469577034",
+            "q": "유즈라멘 서울역본점"
+          },
+          {
+            "name": "Namdaemun braised-hairtail alley",
+            "meta": "Galchi-jorim alley · 15 min by bus · 10:00–22:00",
+            "url": "http://place.map.kakao.com/8234306",
+            "q": "남대문갈치조림골목"
+          },
+          {
+            "name": "Myeongdong Kyoja",
+            "meta": "Kalguksu & dumplings · 15 min by bus · 10:30–21:00",
+            "url": "http://place.map.kakao.com/1479300828",
+            "q": "명동교자"
           }
         ]
       }
     ],
-    "foot": "Hours can change. Tap a name to check the latest on the map."
+    "foot": "Hours can change. Travel times are map estimates — tap a name to check the latest on the map."
   },
   "contact": {
     "title": "Contact & emergencies",
