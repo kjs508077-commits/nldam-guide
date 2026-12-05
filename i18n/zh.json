@@ -1,0 +1,963 @@
+{
+  "code": "zh",
+  "htmlLang": "zh-Hans",
+  "docTitle": "Nldam Stay · 住宿指南",
+  "brand": {
+    "name": "Nldam Stay",
+    "en": "NLDAM STAY",
+    "tagline": "首尔站附近安静小巷里的家"
+  },
+  "nav": {
+    "home": "首页",
+    "way": "路线",
+    "guide": "使用指南",
+    "trash": "垃圾",
+    "checkout": "退房"
+  },
+  "ui": {
+    "back": "返回",
+    "copy": "复制",
+    "copied": "已复制",
+    "copyFail": "复制失败，请长按复制。",
+    "close": "关闭",
+    "zoom": "放大查看",
+    "map": "地图"
+  },
+  "home": {
+    "kicker": "首尔 · 龙山区",
+    "title": "Nldam Stay",
+    "sub": "距离首尔站步行10分钟，安静小巷二层的家",
+    "badge": "住宿指南",
+    "greeting": "欢迎来到 Nldam Stay 🌿",
+    "greetingSub": "请像在自己家一样自在。需要的信息都在这里。",
+    "checkin": {
+      "label": "入住",
+      "time": "15:00",
+      "note": "之后可自助入住"
+    },
+    "checkout": {
+      "label": "退房",
+      "time": "11:00",
+      "note": "之前请离开"
+    },
+    "wifi": {
+      "title": "Wi-Fi",
+      "sub": "点击复制",
+      "id": "名称 (ID)",
+      "pw": "密码"
+    },
+    "wayBanner": {
+      "title": "路线",
+      "sub": "从首尔站15号出口步行约600米"
+    },
+    "tiles": [
+      {
+        "icon": "🛏️",
+        "title": "空间介绍",
+        "desc": "房间 · 设施",
+        "route": "space"
+      },
+      {
+        "icon": "🔧",
+        "title": "使用指南",
+        "desc": "室内说明",
+        "route": "guide"
+      },
+      {
+        "icon": "🛒",
+        "title": "周边",
+        "desc": "观光 · 购物 · 眼镜/药局",
+        "route": "near"
+      },
+      {
+        "icon": "♻️",
+        "title": "垃圾",
+        "desc": "分类回收",
+        "route": "trash"
+      },
+      {
+        "icon": "✅",
+        "title": "退房",
+        "desc": "离开前确认",
+        "route": "checkout"
+      },
+      {
+        "icon": "💬",
+        "title": "联系",
+        "desc": "发送消息",
+        "route": "contact"
+      }
+    ]
+  },
+  "way": {
+    "title": "路线",
+    "sub": "从首尔站15号出口约600米，缓慢上坡",
+    "addrLabel": "地址",
+    "addrKo": "서울특별시 용산구 만리재로24가길 7, 2층 101호",
+    "addrEn": "Room 101 (2nd Floor), 7, Mallijae-ro 24ga-gil, Yongsan-gu, Seoul",
+    "pills": [
+      "二层",
+      "无电梯",
+      "楼内不可停车"
+    ],
+    "mapNaver": "Naver 地图",
+    "mapGoogle": "谷歌地图",
+    "mapKakao": "KakaoMap",
+    "googleWarn": {
+      "t": "谷歌地图无法导航",
+      "d": "在韩国，谷歌地图不支持步行和驾车路线。地图定位是准确的，但找路请使用 Naver 地图或 KakaoMap。"
+    },
+    "mapPhoto": {
+      "title": "步行地图",
+      "hint": "首尔站15号出口 → Nldam Stay",
+      "cap": "点击图片可放大。在标有照片的位置确认方向。",
+      "zoom": "放大查看"
+    },
+    "video": {
+      "title": "步行视频",
+      "hint": "从首尔站15号出口走到住宿的实际路线视频。",
+      "play": "播放视频",
+      "external": "在 YouTube 观看",
+      "note": "中国大陆等部分地区可能无法打开 YouTube。如无法播放，请参考地图照片。"
+    },
+    "stepsTitle": "步行路线",
+    "steps": [
+      {
+        "t": "首尔站15号出口",
+        "d": "从15号出口出来，沿大路向万里才路方向走。"
+      },
+      {
+        "t": "万里才路24街",
+        "d": "拐进小巷一直走到里面。地图照片中标出的位置是容易走错的岔路。"
+      },
+      {
+        "t": "7号楼 二层 101号",
+        "d": "输入门锁密码 0055*（包括星号）。"
+      }
+    ],
+    "taxi": {
+      "title": "乘坐出租车",
+      "body": "请把下面的地址给司机看或复制给他。可用 Kakao T 或 Uber 叫车。",
+      "addr": "서울 용산구 만리재로24가길 7",
+      "copy": "复制韩文地址"
+    },
+    "caution": {
+      "title": "行李多建议乘出租车",
+      "body": "虽然坡度缓，但一路是上坡，而且住宿在二层、没有电梯。行李多或带小孩时，从首尔站打车过来更轻松。"
+    },
+    "parking": {
+      "title": "停车",
+      "body": "楼内不能停车。请使用步行1分钟的西界洞公共停车场（孝昌院路104街 16）。",
+      "link": "停车场地图"
+    }
+  },
+  "space": {
+    "title": "空间介绍",
+    "sub": "2个房间 · 3张双人床 · 1个卫生间 · 最多6人",
+    "lead": "以温暖灯光和木质色调布置的二层住宅。两间卧室共有三张大床（Queen），最多可住6人。",
+    "rooms": [
+      {
+        "icon": "🛏️",
+        "t": "卧室 1",
+        "d": "2张大床"
+      },
+      {
+        "icon": "🛏️",
+        "t": "卧室 2",
+        "d": "1张大床"
+      },
+      {
+        "icon": "🛁️",
+        "t": "卫生间",
+        "d": "淋浴 · 洗发水 · 沐浴露"
+      },
+      {
+        "icon": "🍽️",
+        "t": "厨房",
+        "d": "厨具 · 餐具"
+      },
+      {
+        "icon": "🧺",
+        "t": "洗衣间 · 阳台",
+        "d": "洗衣机 · 烘干机"
+      },
+      {
+        "icon": "🌿",
+        "t": "阳台（露台）",
+        "d": "垃圾分类"
+      }
+    ],
+    "amenitiesTitle": "设施",
+    "amenities": [
+      "Wi-Fi",
+      "空调",
+      "地暖",
+      "电视（流媒体）",
+      "洗衣机",
+      "烘干机",
+      "基本厨具",
+      "吹风机",
+      "熨斗",
+      "吸尘器",
+      "火灾报警器",
+      "一氧化碳报警器"
+    ],
+    "spacesTitle": "各空间介绍",
+    "spacesSub": "点击照片可放大查看",
+    "spaces": [
+      {
+        "key": "dining",
+        "icon": "🍽️",
+        "title": "餐厅 · 客厅",
+        "photo": "img/space-dining.webp",
+        "body": "有四人餐桌和储物柜的空间，与厨房相连，适合用餐和聊天。",
+        "chips": [
+          "四人餐桌",
+          "与厨房相连"
+        ]
+      },
+      {
+        "key": "bed1",
+        "icon": "🛏️",
+        "title": "卧室 1",
+        "photo": "img/space-bed1.webp",
+        "body": "有两张双人床、梳妆台和电视的卧室。窗户采光很好。",
+        "chips": [
+          "双人床 2",
+          "梳妆台",
+          "电视"
+        ]
+      },
+      {
+        "key": "bed2",
+        "icon": "🛏️",
+        "title": "卧室 2",
+        "photo": "img/space-bed2.webp",
+        "body": "只有一张双人床的安静卧室，配有绿植和木质床头柜。",
+        "chips": [
+          "双人床 1",
+          "绿植"
+        ]
+      },
+      {
+        "key": "kitchen",
+        "icon": "🍳",
+        "title": "厨房",
+        "photo": "img/space-kitchen.webp",
+        "body": "配有电磁炉、水槽、冰箱和微波炉。厨具和餐具也已备好。",
+        "chips": [
+          "电磁炉",
+          "冰箱",
+          "微波炉"
+        ]
+      },
+      {
+        "key": "bath",
+        "icon": "🛁",
+        "title": "浴室",
+        "photo": "img/space-bath.webp",
+        "body": "有淋浴、洗手台和马桶。提供洗发水和沐浴露。",
+        "chips": [
+          "淋浴",
+          "洗手台",
+          "马桶"
+        ]
+      },
+      {
+        "key": "laundry",
+        "icon": "🧺",
+        "title": "洗衣间",
+        "photo": "img/space-laundry.webp",
+        "body": "内嵌洗衣机与烘干机的洗衣空间，位于阳台（露台）上。阳台门在有两张大床的大房间（主卧室），位于床边下方（床尾一侧）的墙上。洗涤剂请只使用 1 颗。",
+        "chips": [
+          "洗衣机",
+          "烘干机"
+        ]
+      }
+    ]
+  },
+  "guide": {
+    "title": "使用指南",
+    "sub": "室内需要知道的事",
+    "door": {
+      "title": "门锁密码",
+      "code": "0055*",
+      "hint": "输入 0055 后一定要按星号（*）。不是 # 键。",
+      "foot": "如果门打不开，请先确认是否按了 *。"
+    },
+    "wifi": {
+      "title": "Wi-Fi",
+      "sub": "点击复制",
+      "id": "名称 (ID)",
+      "pw": "密码"
+    },
+    "items": [
+      {
+        "icon": "🍳",
+        "title": "厨房",
+        "body": "备有厨具和餐具。做饭时请务必打开抽油烟机。请勿烹饪肉类、鱼类等气味浓烈的食物。"
+      },
+      {
+        "icon": "📺",
+        "title": "电视",
+        "body": "电视只能看流媒体（无法收看无线台）。请连接 Wi-Fi 后用自己的账号登录。"
+      },
+      {
+        "icon": "🧴",
+        "title": "生活用品",
+        "body": "备有洗发水、沐浴露、吹风机、熨斗和吸尘器。"
+      }
+    ],
+    "rulesTitle": "住宿规则",
+    "rules": [
+      {
+        "icon": "👟",
+        "text": "室内请脱鞋。"
+      },
+      {
+        "icon": "🤫",
+        "text": "这里是安静的小巷，声音容易传出。晚上9点以后请保持安静。"
+      },
+      {
+        "icon": "🚭",
+        "text": "室内和露台禁烟。吸烟可能被处以最高30万韩元罚款。"
+      },
+      {
+        "icon": "🚫",
+        "text": "严禁染发（如弄脏毛巾、床品或浴室，可能会收取清洗或更换费用。）"
+      },
+      {
+        "icon": "👥",
+        "text": "访客也计入入住人数。如有访客请提前告知。"
+      },
+      {
+        "icon": "📷",
+        "text": "入口内侧有监控摄像头（CCTV），只拍摄入户门（法律规定），不具备自动旋转功能。"
+      },
+      {
+        "icon": "🧹",
+        "text": "住宿期间不提供清洁服务。"
+      },
+      {
+        "icon": "🛎",
+        "text": "如有遗失或损坏，请先告知房东。根据平台条款可能会被要求赔偿。"
+      }
+    ],
+    "appliances": {
+      "title": "家电使用指南",
+      "sub": "门锁 · 锅炉 · 空调 · 洗衣机与烘干机",
+      "hint": "点击卡片展开查看",
+      "items": [
+        {
+          "key": "door",
+          "icon": "🔑",
+          "title": "门锁",
+          "model": "SYNC SR-DEN",
+          "tone": "plain",
+          "summary": "外侧用密码，内侧按 Push 按钮",
+          "blocks": [
+            {
+              "type": "steps",
+              "title": "从外面开门",
+              "steps": [
+                {
+                  "t": "向上推开滑盖",
+                  "d": "键盘会出现。"
+                },
+                {
+                  "t": "输入密码 0055*",
+                  "d": "按 0055 后还要按星号(*)，不是井号(#)。"
+                },
+                {
+                  "t": "把滑盖推回去",
+                  "d": "门就会打开。"
+                }
+              ],
+              "photos": [
+                {
+                  "src": "img/doorlock-out-closed.webp",
+                  "cap": "平时：红色盖子合上"
+                },
+                {
+                  "src": "img/doorlock-out-open.webp",
+                  "cap": "向上推开盖子，出现蓝色数字键"
+                }
+              ]
+            },
+            {
+              "type": "diagram",
+              "kind": "doorIn",
+              "title": "从里面开门",
+              "photo": "img/doorlock-in.webp",
+              "pushLabel": "Push",
+              "pushNote": "开/锁 按钮",
+              "leverLabel": "把手",
+              "leverBad": "绝对不要转动！",
+              "caption": "内侧样子——用手按中间的“开 / 锁”按钮（Push），左侧把手请不要转动。",
+              "steps": [
+                {
+                  "t": "按“开/锁”按钮 (Push)",
+                  "d": "用手按一下，门就会打开。"
+                },
+                {
+                  "t": "绝对不要转动把手！",
+                  "d": "用力转动把手会损坏门锁。"
+                }
+              ]
+            },
+            {
+              "type": "warn",
+              "icon": "🚫",
+              "t": "转动把手会导致故障",
+              "d": "内侧门锁是按键式的。转动把手会损坏门锁，门可能打不开。如果门打不开，请给房东发消息。"
+            }
+          ]
+        },
+        {
+          "key": "boiler",
+          "icon": "🔥",
+          "title": "锅炉",
+          "model": "Rinnai WF-S200",
+          "tone": "warn",
+          "summary": "请尽量不要动 · 只调温度，每次 1℃",
+          "blocks": [
+            {
+              "type": "warn",
+              "icon": "🔥",
+              "t": "请尽量不要动锅炉",
+              "d": "如果觉得冷或热，请先给房东发消息。房东会马上为您调整。"
+            },
+            {
+              "type": "photo",
+              "src": "img/boiler-panel.webp",
+              "cap": "实际控制器（林内 WF-S200）——只使用左侧 + / − 按钮"
+            },
+            {
+              "type": "note",
+              "icon": "👆",
+              "text": "照片中标注“No touch”的右侧和下方按钮（电源 · 外出 · 自动/节能 · 预约）请不要按。温度只用左侧 + / − 按钮每次调节 1℃。"
+            },
+            {
+              "type": "diagram",
+              "kind": "boiler",
+              "title": "控制面板",
+              "lcdLabel": "设定温度",
+              "tempNote": "供暖温度 · 每次 1℃",
+              "noTouchLabel": "请勿按",
+              "buttons": [
+                "电源",
+                "外出",
+                "自动/节能",
+                "预约",
+                "热水"
+              ],
+              "caption": "根据实际控制面板绘制的示意图。"
+            },
+            {
+              "type": "steps",
+              "title": "确实需要自己调节时",
+              "steps": [
+                {
+                  "t": "只按左侧供暖 + / − 按钮",
+                  "d": "每次可以升高或降低 1℃。这两个按钮可以按。"
+                },
+                {
+                  "t": "不要一次调太多",
+                  "d": "一次大幅调高或调低温度可能会造成故障。"
+                }
+              ]
+            },
+            {
+              "type": "chips",
+              "title": "这些按钮绝对不要按",
+              "items": [
+                "电源",
+                "外出",
+                "自动/节能",
+                "预约",
+                "热水"
+              ],
+              "note": "按其他按钮会改变设置，供暖可能停止。如果不小心按了，请告诉房东。"
+            }
+          ]
+        },
+        {
+          "key": "aircon",
+          "icon": "❄️",
+          "title": "空调",
+          "model": "遥控器",
+          "tone": "plain",
+          "summary": "用遥控器调节 · 遥控器在床头柜或梳妆台抽屉",
+          "blocks": [
+            {
+              "type": "steps",
+              "title": "用遥控器调节",
+              "steps": [
+                {
+                  "t": "按遥控器电源键",
+                  "d": "可以按需要调节温度和风速。"
+                },
+                {
+                  "t": "关好窗户再使用",
+                  "d": "门窗开着时制冷效果不好。退房时请关闭。"
+                }
+              ]
+            },
+            {
+              "type": "note",
+              "icon": "🔎",
+              "text": "如果找不到遥控器，请查看床头柜或梳妆台的抽屉。"
+            },
+            {
+              "type": "note",
+              "icon": "💬",
+              "text": "还是找不到的话，请给房东发消息。"
+            }
+          ]
+        },
+        {
+          "key": "laundry",
+          "icon": "🧺",
+          "title": "洗衣机 · 烘干机",
+          "model": "三星滚筒 · 下方洗衣机 / 上方烘干机",
+          "tone": "plain",
+          "summary": "阳台门在大房间床的下方 · 凝珠 1 颗",
+          "blocks": [
+            {
+              "type": "note",
+              "icon": "🚪",
+              "text": "洗衣机与烘干机在阳台（露台）上。阳台门在有两张大床的大房间（主卧室），位于床的下方（床尾一侧）的墙上。走过床尾就能看到门。"
+            },
+            {
+              "type": "warn",
+              "icon": "🧼",
+              "t": "洗涤剂只放 1 颗，务必放进洗衣桶内",
+              "d": "只使用提供的 I&US 三合一洗衣凝珠 1 颗，放进滚筒内。请勿放入洗涤剂盒。"
+            },
+            {
+              "type": "photo",
+              "src": "img/detergent-pod.webp",
+              "cap": "提供的洗涤剂 — I&US 三合一洗衣凝珠"
+            },
+            {
+              "type": "steps",
+              "title": "洗衣机（下方）",
+              "photo": "img/washer-panel.webp",
+              "cap": "洗衣机操作面板",
+              "steps": [
+                {
+                  "t": "电源",
+                  "d": "按电源键开机。"
+                },
+                {
+                  "t": "旋钮转到“标准洗涤(Standard)”",
+                  "d": "把旋钮转到标准洗涤程序。"
+                },
+                {
+                  "t": "开始",
+                  "d": "按开始键即可开始洗涤。"
+                }
+              ]
+            },
+            {
+              "type": "steps",
+              "title": "烘干机（上方）",
+              "photo": "img/dryer-panel.webp",
+              "cap": "烘干机操作面板",
+              "steps": [
+                {
+                  "t": "洗完后移到上方",
+                  "d": "把湿衣物移到上方的烘干机。"
+                },
+                {
+                  "t": "电源",
+                  "d": "按烘干机的电源键。"
+                },
+                {
+                  "t": "旋钮转到“标准烘干(Standard Dry)”",
+                  "d": "把旋钮转到标准烘干程序。"
+                },
+                {
+                  "t": "开始",
+                  "d": "按开始键即可开始烘干。"
+                }
+              ]
+            },
+            {
+              "type": "chips",
+              "title": "请勿洗涤这些物品",
+              "items": [
+                "鞋子",
+                "被子 · 毯子",
+                "宠物用品",
+                "水分过多的衣物"
+              ],
+              "note": "衣物请勿超过桶容量的 80%（4kg 以下），放太多容易造成故障。"
+            },
+            {
+              "type": "steps",
+              "title": "洗衣后 · 退房时",
+              "photo": "img/laundry-basket.webp",
+              "cap": "折叠洗衣篮 (WASHDAY)",
+              "steps": [
+                {
+                  "t": "把衣物放进篮子",
+                  "d": "把烘干的衣物和使用过的毛巾放进篮子。"
+                },
+                {
+                  "t": "把门打开通风",
+                  "d": "使用后请把洗衣机、烘干机的门打开通风。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "otherTitle": "其他设施",
+    "otherSub": "厨房 · 电视 · 生活用品"
+  },
+  "trash": {
+    "title": "垃圾 · 分类回收",
+    "sub": "阳台（露台）上有垃圾袋和厨余桶 · 阳台门在大房间床的下方",
+    "steps": [
+      {
+        "t": "分类",
+        "d": "请把一般垃圾、可回收物、厨余垃圾分开装。"
+      },
+      {
+        "t": "袋子满了",
+        "d": "装满的袋子请系好放在露台上。"
+      },
+      {
+        "t": "厨余垃圾",
+        "d": "请沥干水分后放入厨余专用桶。"
+      },
+      {
+        "t": "退房时",
+        "d": "也请按同样的方式整理。"
+      }
+    ],
+    "where": {
+      "title": "放在哪里？",
+      "body": "阳台（露台）上有一般垃圾袋、可回收袋和厨余专用桶，请随意使用。阳台门在有两张大床的大房间（主卧室），位于床的下方（床尾一侧）的墙上。"
+    },
+    "tipTitle": "容易混淆的",
+    "tips": [
+      "包装纸、塑料袋、纸张属于可回收；沾有食物的属于一般垃圾。",
+      "杯面容器、牙签、木筷属于一般垃圾。",
+      "塑料瓶请倒空并压扁。"
+    ],
+    "note": "如果分类有困难，请通过预订平台给我们发消息。"
+  },
+  "checkout": {
+    "title": "退房",
+    "sub": "请在11:00之前离开",
+    "time": "11:00",
+    "checklistTitle": "离开前请确认",
+    "checklist": [
+      {
+        "id": "trash",
+        "t": "垃圾分类后放在阳台（露台）上"
+      },
+      {
+        "id": "ac",
+        "t": "关闭空调"
+      },
+      {
+        "id": "boiler",
+        "t": "冬天请把锅炉设为20℃"
+      },
+      {
+        "id": "window",
+        "t": "关好窗户"
+      },
+      {
+        "id": "towel",
+        "t": "用过的毛巾放入洗衣间篮子"
+      },
+      {
+        "id": "lock",
+        "t": "关灯并锁门（确认 * ）"
+      }
+    ],
+    "done": "都确认好了。谢谢！",
+    "late": {
+      "title": "延迟退房",
+      "body": "请提前通过预订平台告诉我们。能否安排取决于下一位客人的行程。"
+    },
+    "thanks": "希望您休息得舒适。欢迎下次再来 🌿"
+  },
+  "near": {
+    "title": "周边指南",
+    "sub": "从步行5分钟到一站地",
+    "groups": [
+      {
+        "title": "便利店 · 超市",
+        "items": [
+          {
+            "name": "7-Eleven 龙山细桥店",
+            "meta": "24小时 · 步行2分钟",
+            "img": "img/near/7-eleven.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.552203,126.9656934&query_place_id=ChIJUUzm9m-ifDURsAaHIMLX9nY",
+            "url": "https://place.map.kakao.com/13119598",
+            "q": "세븐일레븐 용산서계점"
+          },
+          {
+            "name": "GS25 龙山万里斋店",
+            "meta": "24小时 · 步行5分钟",
+            "img": "",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.551494,126.9626859&query_place_id=ChIJOfO1bmOjfDURPNoOi2Gwy3I",
+            "url": "https://place.map.kakao.com/1907622830",
+            "q": "GS25 용산만리재점"
+          },
+          {
+            "name": "GS The Fresh 首尔站中央Xi店",
+            "meta": "10:00–23:00 · 步行9分钟",
+            "img": "img/near/gs-the-fresh.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5541906,126.9653663&query_place_id=ChIJ5dsJCf2jfDURoMT7M8UR35w",
+            "url": "https://place.map.kakao.com/163685731",
+            "q": "GS더프레시 서울역센트럴자이점"
+          }
+        ]
+      },
+      {
+        "title": "景点",
+        "items": [
+          {
+            "name": "首尔路7017",
+            "meta": "高架步道 · 步行18分钟 · 24小时",
+            "img": "img/near/seoullo-7017.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.556713699999996,126.96957529999999&query_place_id=ChIJw8UIcGCifDURB0MtY-xAUqM",
+            "url": "https://place.map.kakao.com/27327842",
+            "q": "서울로7017"
+          },
+          {
+            "name": "南大门市场",
+            "meta": "市场 · 公交13分钟 · 步行31分钟",
+            "img": "img/near/namdaemun-market.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.559277,126.9777029&query_place_id=ChIJfYjlFvWifDURYSDsoxYbN80",
+            "url": "https://place.map.kakao.com/7934963",
+            "q": "남대문시장"
+          },
+          {
+            "name": "崇礼门（南大门）",
+            "meta": "国宝 · 公交14分钟 · 周一休",
+            "img": "img/near/sungnyemun-gate-namdaemun.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.559984,126.97530710000001&query_place_id=ChIJowJoU8-jfDUR42Jhv2tmlL0",
+            "url": "https://place.map.kakao.com/7813430",
+            "q": "숭례문"
+          },
+          {
+            "name": "N首尔塔 · 南山缆车",
+            "meta": "观景台 · 缆车 · 公交25分钟",
+            "img": "img/near/n-seoul-tower.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5511694,126.98822659999999&query_place_id=ChIJqWqOqFeifDURpYJ5LnxX-Fw",
+            "url": "https://place.map.kakao.com/1629378951",
+            "q": "N서울타워"
+          },
+          {
+            "name": "景福宫",
+            "meta": "宫殿 · 公交27分钟 · 周二休",
+            "img": "img/near/gyeongbokgung-palace.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.579617,126.977041&query_place_id=ChIJod7tSseifDUR9hXHLFNGMIs",
+            "url": "https://place.map.kakao.com/18619553",
+            "q": "경복궁"
+          }
+        ]
+      },
+      {
+        "title": "购物",
+        "items": [
+          {
+            "name": "乐天玛特 ZETTAPLEX 首尔站店",
+            "meta": "10:00–24:00 · 步行14分钟",
+            "img": "img/near/lotte-mart-zettaplex-seoul-station.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.555808999999996,126.9704828&query_place_id=ChIJ624QV2GifDURQ02O7lEcqys",
+            "url": "https://place.map.kakao.com/8350043",
+            "q": "롯데마트 서울역점"
+          },
+          {
+            "name": "乐天折扣店 首尔站店",
+            "meta": "10:30–21:00 · 步行10分钟",
+            "img": "img/near/lotte-outlets-seoul-station.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.554477399999996,126.97066720000001&query_place_id=ChIJXdp4Zd-IbzURHOcLVTAczg4",
+            "url": "https://place.map.kakao.com/18619498",
+            "q": "롯데아울렛 서울역점"
+          },
+          {
+            "name": "大创 首尔站店",
+            "meta": "10:00–22:00 · 步行10分钟",
+            "img": "img/near/daiso-seoul-station.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5542661,126.97194259999999&query_place_id=ChIJN78yRG-jfDURR1AgPnhIqqg",
+            "url": "https://place.map.kakao.com/695462373",
+            "q": "다이소 서울역점"
+          },
+          {
+            "name": "Olive Young 首尔站店",
+            "meta": "08:00–22:00 · 乐天玛特地下",
+            "img": "img/near/olive-young.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.554699299999996,126.9719973&query_place_id=ChIJVfuU0xyjfDURbjV-f1YofJY",
+            "url": "https://place.map.kakao.com/2009702384",
+            "q": "올리브영 서울역점"
+          },
+          {
+            "name": "明洞购物街",
+            "meta": "购物街 · 公交17分钟",
+            "img": "img/near/myeongdong-shopping-street.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5637699,126.9844765&query_place_id=ChIJXz2vx_GifDURImd3aTJZ1VA",
+            "url": "https://place.map.kakao.com/7876521",
+            "q": "명동거리"
+          },
+          {
+            "name": "Olive Young 明洞城",
+            "meta": "10:00–22:30 · 公交18分钟",
+            "img": "img/near/olive-young-myeongdong-town.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.563946,126.98516239999998&query_place_id=ChIJ9XDV4O-ifDURKjI94KEc1h4",
+            "url": "https://place.map.kakao.com/23445796",
+            "q": "올리브영 명동타운"
+          }
+        ]
+      },
+      {
+        "title": "眼镜店 · 药局",
+        "items": [
+          {
+            "name": "南大门眼镜街",
+            "meta": "眼镜·墨镜150余家 · 公交14分钟 · 当天取镜",
+            "img": "img/near/namdaemun-optical-center.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5593968,126.97616439999997&query_place_id=ChIJsYnpMPWifDURBWZwvdhupDA",
+            "url": "https://map.kakao.com/link/search/%EB%82%A8%EB%8C%80%EB%AC%B8%20%EC%95%88%EA%B2%BD%EC%83%81%EA%B0%80",
+            "q": "남대문 안경상가"
+          },
+          {
+            "name": "钟路5街药局街（保宁药局）",
+            "meta": "大型药局集中 · 公交24分钟 · 09:00–19:30",
+            "img": "img/near/boryeong-pharmacy.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5711418,127.0003641&query_place_id=ChIJ04LwIiGjfDUR9w7Ya1Tyz48",
+            "url": "https://place.map.kakao.com/11058267",
+            "q": "보령약국 종로5가"
+          },
+          {
+            "name": "温宥药局（钟路5街）",
+            "meta": "大型药局 · 公交24分钟 · 08:00–20:00",
+            "img": "img/near/onyu-pharmacy.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5711174,127.00049599999998&query_place_id=ChIJCyb2PCGjfDURggr8VaIxyrQ",
+            "url": "https://place.map.kakao.com/332392090",
+            "q": "온유약국 종로5가"
+          },
+          {
+            "name": "承贤药局",
+            "meta": "社区药局 · 步行5分钟 · 工作日白天",
+            "img": "",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5511753,126.9631103&query_place_id=ChIJyf6TTHCifDURAZud7e7aaY0",
+            "url": "https://place.map.kakao.com/10537749",
+            "q": "승현약국"
+          }
+        ]
+      },
+      {
+        "title": "美食 · 咖啡",
+        "items": [
+          {
+            "name": "全州食堂",
+            "meta": "韩餐 · 步行5分钟 · 10:30–20:00",
+            "img": "img/near/jeonju-sikdang.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5527863,126.9666099&query_place_id=ChIJI3Q-b2WifDUROTGW_txhkhQ",
+            "url": "https://place.map.kakao.com/1972101835",
+            "q": "전주식당"
+          },
+          {
+            "name": "首尔万里屋",
+            "meta": "韩餐 · 步行10分钟 · 周日休",
+            "img": "img/near/seoul-malliok.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5539536,126.96828590000001&query_place_id=ChIJsfc2rpyjfDURaVUfEdsQLS0",
+            "url": "https://place.map.kakao.com/2077531241",
+            "q": "서울 만리옥"
+          },
+          {
+            "name": "首尔路 PH",
+            "meta": "咖啡 · 步行12分钟",
+            "img": "img/near/ph.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5563212,126.96819939999999&query_place_id=ChIJZ4xX5KGjfDURyRkpA6tZxUA",
+            "url": "https://place.map.kakao.com/1109766017",
+            "q": "서울로 PH"
+          },
+          {
+            "name": "湖水家 元祖鸡肉串",
+            "meta": "炭烤鸡肉串老店 · 步行18分钟 · 周日休",
+            "img": "img/near/hosujip.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.559069199999996,126.968683&query_place_id=ChIJb1YLRmKifDURYxQVsds6r3I",
+            "url": "https://place.map.kakao.com/27276847",
+            "q": "호수집 원조닭꼬치"
+          },
+          {
+            "name": "柚子拉面 首尔站本店",
+            "meta": "拉面 · 步行13分钟 · 11:00–21:00",
+            "img": "img/near/yuzu-fine-ramen.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.556809799999996,126.96824690000001&query_place_id=ChIJXwWcmmOifDURiFLaPgCbx-k",
+            "url": "https://place.map.kakao.com/469577034",
+            "q": "유즈라멘 서울역본점"
+          },
+          {
+            "name": "南大门炖带鱼一条街",
+            "meta": "炖带鱼专门小巷 · 公交15分钟 · 10:00–22:00",
+            "img": "img/near/namdaemun-market-galchi-jorim-simmered-largehead-hairtail-alley.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.559761099999996,126.97698219999998&query_place_id=ChIJJ6GCH_WifDURZXyv9S6WgqE",
+            "url": "https://place.map.kakao.com/8234306",
+            "q": "남대문갈치조림골목"
+          },
+          {
+            "name": "明洞饺子",
+            "meta": "刀削面·饺子 · 公交15分钟 · 10:30–21:00",
+            "img": "img/near/myeongdong-kyoja.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5610151,126.9860829&query_place_id=ChIJW7FBDfCifDURHTpisLbVUH0",
+            "url": "https://place.map.kakao.com/1479300828",
+            "q": "명동교자"
+          }
+        ]
+      }
+    ],
+    "foot": "营业时间可能会变动。移动时间为地图估算值，点名称可在地图查看最新信息。"
+  },
+  "contact": {
+    "title": "联系 · 紧急电话",
+    "sub": "请用消息联系我们",
+    "body": "有问题或需要帮助时，请在预订平台的留言里告诉我们，我们看到后会尽快回复。",
+    "channels": [
+      {
+        "name": "爱彼迎 Airbnb",
+        "d": "消息 → 联系房东"
+      },
+      {
+        "name": "Booking.com",
+        "d": "预订详情 → 给房东发消息"
+      },
+      {
+        "name": "Trip.com",
+        "d": "预订详情 → 消息"
+      }
+    ],
+    "note": "我们不方便接听电话。留言后我们会按顺序回复。",
+    "emgTitle": "紧急情况",
+    "emg": [
+      {
+        "n": "119",
+        "d": "火灾 · 急救"
+      },
+      {
+        "n": "112",
+        "d": "警察"
+      },
+      {
+        "n": "1330",
+        "d": "旅游翻译咨询 · 24小时"
+      }
+    ],
+    "emgFoot": "如有生命危险，请先拨打119。"
+  },
+  "foot": {
+    "addr": "서울특별시 용산구 만리재로24가길 7, 2층 101호",
+    "license": "外国人旅游城市民宿业许可 第2025-000019号"
+  }
+}

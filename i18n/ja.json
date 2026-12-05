@@ -1,0 +1,963 @@
+{
+  "code": "ja",
+  "htmlLang": "ja",
+  "docTitle": "Nldam Stay · ゲストガイド",
+  "brand": {
+    "name": "Nldam Stay",
+    "en": "NLDAM STAY",
+    "tagline": "ソウル駅近く、静かな路地の家"
+  },
+  "nav": {
+    "home": "ホーム",
+    "way": "アクセス",
+    "guide": "使い方",
+    "trash": "ゴミ",
+    "checkout": "チェックアウト"
+  },
+  "ui": {
+    "back": "戻る",
+    "copy": "コピー",
+    "copied": "コピーしました",
+    "copyFail": "コピーできませんでした。長押しでコピーしてください。",
+    "close": "閉じる",
+    "zoom": "拡大する",
+    "map": "地図"
+  },
+  "home": {
+    "kicker": "SEOUL · YONGSAN",
+    "title": "Nldam Stay",
+    "sub": "ソウル駅から徒歩10分、静かな路地の2階の家",
+    "badge": "ゲストガイド",
+    "greeting": "Nldam Stay へようこそ 🌿",
+    "greetingSub": "どうぞごゆっくりお過ごしください。必要な情報をここにまとめました。",
+    "checkin": {
+      "label": "チェックイン",
+      "time": "15:00",
+      "note": "以降セルフチェックイン"
+    },
+    "checkout": {
+      "label": "チェックアウト",
+      "time": "11:00",
+      "note": "までにお出かけください"
+    },
+    "wifi": {
+      "title": "Wi-Fi",
+      "sub": "タップでコピー",
+      "id": "ネットワーク",
+      "pw": "パスワード"
+    },
+    "wayBanner": {
+      "title": "アクセス",
+      "sub": "ソウル駅15番出口から約600m"
+    },
+    "tiles": [
+      {
+        "icon": "🛏️",
+        "title": "お部屋",
+        "desc": "部屋 · 設備",
+        "route": "space"
+      },
+      {
+        "icon": "🔧",
+        "title": "使い方",
+        "desc": "館内のご案内",
+        "route": "guide"
+      },
+      {
+        "icon": "🛒",
+        "title": "周辺",
+        "desc": "観光 · ショッピング · メガネ/薬局",
+        "route": "near"
+      },
+      {
+        "icon": "♻️",
+        "title": "ゴミ",
+        "desc": "分別",
+        "route": "trash"
+      },
+      {
+        "icon": "✅",
+        "title": "チェックアウト",
+        "desc": "出る前の確認",
+        "route": "checkout"
+      },
+      {
+        "icon": "💬",
+        "title": "お問い合わせ",
+        "desc": "メッセージで連絡",
+        "route": "contact"
+      }
+    ]
+  },
+  "way": {
+    "title": "アクセス",
+    "sub": "ソウル駅15番出口から約600m、ゆるやかな上り坂",
+    "addrLabel": "住所",
+    "addrKo": "서울특별시 용산구 만리재로24가길 7, 2층 101호",
+    "addrEn": "Room 101 (2nd Floor), 7, Mallijae-ro 24ga-gil, Yongsan-gu, Seoul",
+    "pills": [
+      "2階",
+      "エレベーターなし",
+      "建物内駐車不可"
+    ],
+    "mapNaver": "Naverマップ",
+    "mapGoogle": "Googleマップ",
+    "mapKakao": "KakaoMap",
+    "googleWarn": {
+      "t": "Googleマップでは経路案内ができません",
+      "d": "韓国ではGoogleマップの徒歩・車のルート案内が利用できません。ピンの位置は正確ですので、道順はNaverマップかKakaoMapをご利用ください。"
+    },
+    "mapPhoto": {
+      "title": "徒歩ルートマップ",
+      "hint": "ソウル駅15番出口 → Nldam Stay",
+      "cap": "写真をタップすると拡大できます。写真が表示された地点で方向を確認してください。",
+      "zoom": "拡大する"
+    },
+    "video": {
+      "title": "徒歩の動画",
+      "hint": "ソウル駅15番出口から宿まで実際に歩いた動画です。",
+      "play": "動画を再生",
+      "external": "YouTubeで見る",
+      "note": "中国本土など一部の地域ではYouTubeが開けない場合があります。そのときは地図写真をご覧ください。"
+    },
+    "stepsTitle": "徒歩での道順",
+    "steps": [
+      {
+        "t": "ソウル駅15番出口",
+        "d": "15番出口を出て、大通りをマルリジェロ方面へ歩きます。"
+      },
+      {
+        "t": "マルリジェロ24ギル",
+        "d": "路地に入って奥まで進みます。地図写真の写真地点が、間違えやすい分かれ道です。"
+      },
+      {
+        "t": "7番の建物 2階 101号",
+        "d": "玄関の暗証番号 0055*（アスタリスクまで）を押して入ってください。"
+      }
+    ],
+    "taxi": {
+      "title": "タクシーでお越しの場合",
+      "body": "下の住所を運転手に見せるかコピーして伝えてください。Kakao T や Uber で呼べます。",
+      "addr": "서울 용산구 만리재로24가길 7",
+      "copy": "韓国語の住所をコピー"
+    },
+    "caution": {
+      "title": "荷物が多いときはタクシーが便利",
+      "body": "ゆるやかですが上り坂が続き、エレベーターのない2階です。荷物が多い方やお子さま連れの方は、ソウル駅からタクシーをご利用いただくと楽です。"
+    },
+    "parking": {
+      "title": "駐車",
+      "body": "建物内には駐車できません。徒歩1分の西界洞公共駐車場（ヒョチャンウォンロ104ガギル16）をご利用ください。",
+      "link": "駐車場の地図"
+    }
+  },
+  "space": {
+    "title": "お部屋",
+    "sub": "2ルーム · クイーンベッド3台 · バスルーム1 · 最大6名",
+    "lead": "あたたかな照明とウッド調でまとめた2階の住まいです。2つの寝室にクイーンベッドが3台あり、最大6名までお泊まりいただけます。",
+    "rooms": [
+      {
+        "icon": "🛏️",
+        "t": "寝室 1",
+        "d": "クイーンベッド2台"
+      },
+      {
+        "icon": "🛏️",
+        "t": "寝室 2",
+        "d": "クイーンベッド1台"
+      },
+      {
+        "icon": "🛁️",
+        "t": "バスルーム",
+        "d": "シャワー · シャンプー · ボディソープ"
+      },
+      {
+        "icon": "🍽️",
+        "t": "キッチン",
+        "d": "調理器具 · 食器"
+      },
+      {
+        "icon": "🧺",
+        "t": "ランドリー · ベランダ",
+        "d": "洗濯機 · 乾燥機"
+      },
+      {
+        "icon": "🌿",
+        "t": "ベランダ（テラス）",
+        "d": "ゴミ · 分別"
+      }
+    ],
+    "amenitiesTitle": "設備",
+    "amenities": [
+      "Wi-Fi",
+      "エアコン",
+      "床暖房",
+      "TV（配信）",
+      "洗濯機",
+      "乾燥機",
+      "基本の調理器具",
+      "ドライヤー",
+      "アイロン",
+      "掃除機",
+      "火災報知器",
+      "一酸化炭素警報器"
+    ],
+    "spacesTitle": "空間のご紹介",
+    "spacesSub": "写真をタップすると大きく表示されます",
+    "spaces": [
+      {
+        "key": "dining",
+        "icon": "🍽️",
+        "title": "ダイニング・リビング",
+        "photo": "img/space-dining.webp",
+        "body": "4人掛けのテーブルと収納のある空間です。キッチンとつながっていて、食事や会話にちょうどいい場所です。",
+        "chips": [
+          "4人掛けテーブル",
+          "キッチンとつながる"
+        ]
+      },
+      {
+        "key": "bed1",
+        "icon": "🛏️",
+        "title": "寝室 1",
+        "photo": "img/space-bed1.webp",
+        "body": "クイーンベッド2台とドレッサー、テレビのある寝室です。窓から光がよく入ります。",
+        "chips": [
+          "クイーンベッド2台",
+          "ドレッサー",
+          "テレビ"
+        ]
+      },
+      {
+        "key": "bed2",
+        "icon": "🛏️",
+        "title": "寝室 2",
+        "photo": "img/space-bed2.webp",
+        "body": "クイーンベッド1台の静かな寝室です。観葉植物と木製のナイトテーブルがあります。",
+        "chips": [
+          "クイーンベッド1台",
+          "観葉植物"
+        ]
+      },
+      {
+        "key": "kitchen",
+        "icon": "🍳",
+        "title": "キッチン",
+        "photo": "img/space-kitchen.webp",
+        "body": "IHコンロ、シンク、冷蔵庫、電子レンジを備えています。調理器具と食器もご用意しています。",
+        "chips": [
+          "IHコンロ",
+          "冷蔵庫",
+          "電子レンジ"
+        ]
+      },
+      {
+        "key": "bath",
+        "icon": "🛁",
+        "title": "浴室",
+        "photo": "img/space-bath.webp",
+        "body": "シャワー、洗面台、トイレのある浴室です。シャンプーとボディソープをご用意しています。",
+        "chips": [
+          "シャワー",
+          "洗面台",
+          "トイレ"
+        ]
+      },
+      {
+        "key": "laundry",
+        "icon": "🧺",
+        "title": "ランドリー",
+        "photo": "img/space-laundry.webp",
+        "body": "洗濯機と乾燥機が備え付けのランドリー空間で、ベランダ（テラス）にあります。ベランダのドアは、クイーンベッドが2台ある大きな寝室のベッド下側（足元側）の壁にあります。洗剤は1個だけお使いください。",
+        "chips": [
+          "洗濯機",
+          "乾燥機"
+        ]
+      }
+    ]
+  },
+  "guide": {
+    "title": "使い方",
+    "sub": "館内で必要なこと",
+    "door": {
+      "title": "玄関の暗証番号",
+      "code": "0055*",
+      "hint": "0055 を押したあと、必ずアスタリスク（*）を押してください。# ではありません。",
+      "foot": "ドアが開かないときは、* を押したかまずご確認ください。"
+    },
+    "wifi": {
+      "title": "Wi-Fi",
+      "sub": "タップでコピー",
+      "id": "ネットワーク",
+      "pw": "パスワード"
+    },
+    "items": [
+      {
+        "icon": "🍳",
+        "title": "キッチン",
+        "body": "調理器具と食器を用意しています。調理の際は必ず換気扇をつけてください。肉や魚など匂いの強い料理はできません。"
+      },
+      {
+        "icon": "📺",
+        "title": "TV",
+        "body": "TVは配信専用です（地上波は視聴できません）。Wi-Fiにつないで、ご自身のアカウントでログインしてお使いください。"
+      },
+      {
+        "icon": "🧴",
+        "title": "アメニティ",
+        "body": "シャンプー・ボディソープ・ドライヤー・アイロン・掃除機を用意しています。"
+      }
+    ],
+    "rulesTitle": "ご利用ルール",
+    "rules": [
+      {
+        "icon": "👟",
+        "text": "室内では靴を脱いでください。"
+      },
+      {
+        "icon": "🤫",
+        "text": "静かな路地で音が響きます。21時以降は静かにお願いします。"
+      },
+      {
+        "icon": "🚭",
+        "text": "室内とテラスは禁煙です。喫煙時は最大30万ウォンの過料が科される場合があります。"
+      },
+      {
+        "icon": "🚫",
+        "text": "ヘアカラー（毛染め）は絶対禁止です。（タオル・寝具・浴室の汚染時はクリーニング・交換費用を請求する場合があります。）"
+      },
+      {
+        "icon": "👥",
+        "text": "訪問者も宿泊人数に含まれます。訪問者がいる場合は事前にお知らせください。"
+      },
+      {
+        "icon": "📷",
+        "text": "玄関の内側に防犯カメラがあります。玄関ドアのみを撮影し（法令に基づく設置）、自動回転機能はありません。"
+      },
+      {
+        "icon": "🧹",
+        "text": "滞在中の清掃サービスはありません。"
+      },
+      {
+        "icon": "🛎",
+        "text": "紛失・破損があった場合は、まずホストにお知らせください。プラットフォームの規約に基づき補償を求める場合があります。"
+      }
+    ],
+    "appliances": {
+      "title": "家電の使い方",
+      "sub": "ドアロック・ボイラー・エアコン・洗濯機と乾燥機",
+      "hint": "カードをタップして開いてください",
+      "items": [
+        {
+          "key": "door",
+          "icon": "🔑",
+          "title": "ドアロック",
+          "model": "SYNC SR-DEN",
+          "tone": "plain",
+          "summary": "外は暗証番号、中はプッシュボタン",
+          "blocks": [
+            {
+              "type": "steps",
+              "title": "外から開けるとき",
+              "steps": [
+                {
+                  "t": "スライドカバーを上に上げる",
+                  "d": "キーパッドが出てきます。"
+                },
+                {
+                  "t": "暗証番号 0055* を押す",
+                  "d": "0055 のあとに必ずアスタリスク(*)を押してください。#ではありません。"
+                },
+                {
+                  "t": "カバーを戻す",
+                  "d": "ドアが開きます。"
+                }
+              ],
+              "photos": [
+                {
+                  "src": "img/doorlock-out-closed.webp",
+                  "cap": "ふだんの状態・赤いカバーが閉じています"
+                },
+                {
+                  "src": "img/doorlock-out-open.webp",
+                  "cap": "カバーを上に上げると青い数字ボタン"
+                }
+              ]
+            },
+            {
+              "type": "diagram",
+              "kind": "doorIn",
+              "title": "中から開けるとき",
+              "photo": "img/doorlock-in.webp",
+              "pushLabel": "Push",
+              "pushNote": "開/閉 ボタン",
+              "leverLabel": "レバー",
+              "leverBad": "絶対に回さないで！",
+              "caption": "内側の様子 — 中央の「開 / 閉」ボタン（Push）を手で押し、左のレバーは回さないでください。",
+              "steps": [
+                {
+                  "t": "「開/閉」ボタンを押す (Push)",
+                  "d": "手でしっかり押すとドアが開きます。"
+                },
+                {
+                  "t": "レバーは絶対に回さないでください！",
+                  "d": "力を入れて回すとロックが壊れます。"
+                }
+              ]
+            },
+            {
+              "type": "warn",
+              "icon": "🚫",
+              "t": "レバーを回すと故障します",
+              "d": "内側のドアロックはボタン式です。レバーを回すとロックが壊れてドアが開かなくなることがあります。開かないときはホストにメッセージをお送りください。"
+            }
+          ]
+        },
+        {
+          "key": "boiler",
+          "icon": "🔥",
+          "title": "ボイラー",
+          "model": "Rinnai WF-S200",
+          "tone": "warn",
+          "summary": "できれば触らないで · 温度だけ 1℃ずつ",
+          "blocks": [
+            {
+              "type": "warn",
+              "icon": "🔥",
+              "t": "できればボイラーは触らないでください",
+              "d": "寒い・暑いときは、まずホストにメッセージをお送りください。すぐに調整します。"
+            },
+            {
+              "type": "photo",
+              "src": "img/boiler-panel.webp",
+              "cap": "実際のリモコン（リンナイ WF-S200）— 左の + / − ボタンだけを使います"
+            },
+            {
+              "type": "note",
+              "icon": "👆",
+              "text": "写真で「No touch」と表示された右側・下のボタン（電源 · 外出 · 自動/省エネ · 予約）は押さないでください。温度は左の + / − ボタンで 1℃ずつ調整してください。"
+            },
+            {
+              "type": "diagram",
+              "kind": "boiler",
+              "title": "操作パネル",
+              "lcdLabel": "設定温度",
+              "tempNote": "暖房温度 · 1℃ずつ",
+              "noTouchLabel": "押さないで",
+              "buttons": [
+                "電源",
+                "外出",
+                "自動/節約",
+                "予約",
+                "給湯"
+              ],
+              "caption": "実際の操作パネルを元にした図です。"
+            },
+            {
+              "type": "steps",
+              "title": "どうしても自分で調整するとき",
+              "steps": [
+                {
+                  "t": "左側の暖房 + / − ボタンだけ",
+                  "d": "1℃ずつ上げ下げできます。この2つのボタンは押しても大丈夫です。"
+                },
+                {
+                  "t": "一度に大きく変えない",
+                  "d": "一度に大きく上げ下げすると故障の原因になります。"
+                }
+              ]
+            },
+            {
+              "type": "chips",
+              "title": "このボタンは絶対に押さないでください",
+              "items": [
+                "電源",
+                "外出",
+                "自動/節約",
+                "予約",
+                "給湯"
+              ],
+              "note": "ほかのボタンを押すと設定が変わり、暖房が止まることがあります。押してしまったらホストに知らせてください。"
+            }
+          ]
+        },
+        {
+          "key": "aircon",
+          "icon": "❄️",
+          "title": "エアコン",
+          "model": "リモコン",
+          "tone": "plain",
+          "summary": "リモコンで調整 · ナイトテーブルかドレッサーの引き出し",
+          "blocks": [
+            {
+              "type": "steps",
+              "title": "リモコンで調整します",
+              "steps": [
+                {
+                  "t": "リモコンの電源ボタンを押す",
+                  "d": "温度と風量をお好みに合わせてください。"
+                },
+                {
+                  "t": "窓を閉めて使う",
+                  "d": "窓やドアが開いていると冷房が効きません。チェックアウト時は消してください。"
+                }
+              ]
+            },
+            {
+              "type": "note",
+              "icon": "🔎",
+              "text": "リモコンが見当たらないときは、ナイトテーブルやドレッサーの引き出しを確認してください。"
+            },
+            {
+              "type": "note",
+              "icon": "💬",
+              "text": "それでも見つからないときは、ホストにメッセージをお送りください。"
+            }
+          ]
+        },
+        {
+          "key": "laundry",
+          "icon": "🧺",
+          "title": "洗濯機・乾燥機",
+          "model": "サムスンのドラム · 下が洗濯機／上が乾燥機",
+          "tone": "plain",
+          "summary": "ベランダのドアは大きな寝室のベッド下側 · 洗剤は1個",
+          "blocks": [
+            {
+              "type": "note",
+              "icon": "🚪",
+              "text": "洗濯機と乾燥機はベランダ（テラス）にあります。ベランダのドアは、クイーンベッドが2台ある大きな寝室のベッド下側（足元側）の壁にあります。ベッドの足元を通り過ぎるとドアが見えます。"
+            },
+            {
+              "type": "warn",
+              "icon": "🧼",
+              "t": "洗剤は1個だけ、必ずドラムの中へ",
+              "d": "備え付けの I&US オールインワン洗剤1個だけをドラムの中に入れてください。洗剤投入口には入れないでください。"
+            },
+            {
+              "type": "photo",
+              "src": "img/detergent-pod.webp",
+              "cap": "備え付けの洗剤 — I&US オールインワン洗剤"
+            },
+            {
+              "type": "steps",
+              "title": "洗濯機（下）",
+              "photo": "img/washer-panel.webp",
+              "cap": "洗濯機の操作パネル",
+              "steps": [
+                {
+                  "t": "電源",
+                  "d": "電源ボタンを押してつけてください。"
+                },
+                {
+                  "t": "ダイヤルを「標準洗濯(Standard)」に",
+                  "d": "ダイヤルを回して標準洗濯コースに合わせてください。"
+                },
+                {
+                  "t": "スタート",
+                  "d": "スタートボタンを押すと洗濯が始まります。"
+                }
+              ]
+            },
+            {
+              "type": "steps",
+              "title": "乾燥機（上）",
+              "photo": "img/dryer-panel.webp",
+              "cap": "乾燥機の操作パネル",
+              "steps": [
+                {
+                  "t": "洗濯が終わったら上へ移す",
+                  "d": "濡れた衣類を上の乾燥機に移してください。"
+                },
+                {
+                  "t": "電源",
+                  "d": "乾燥機の電源ボタンを押してください。"
+                },
+                {
+                  "t": "ダイヤルを「標準乾燥(Standard Dry)」に",
+                  "d": "ダイヤルを回して標準乾燥コースに合わせてください。"
+                },
+                {
+                  "t": "スタート",
+                  "d": "スタートボタンを押すと乾燥が始まります。"
+                }
+              ]
+            },
+            {
+              "type": "chips",
+              "title": "これらの洗濯物は洗わないでください",
+              "items": [
+                "靴",
+                "布団・毛布",
+                "ペット用品",
+                "水気がとても多い洗濯物"
+              ],
+              "note": "洗濯物はドラムの80%以下（4kg以下）にしてください。入れすぎると故障の原因になります。"
+            },
+            {
+              "type": "steps",
+              "title": "洗濯後・チェックアウト時",
+              "photo": "img/laundry-basket.webp",
+              "cap": "折りたたみランドリーバスケット (WASHDAY)",
+              "steps": [
+                {
+                  "t": "洗濯物をかごに入れる",
+                  "d": "乾燥が終わった衣類と使用済みのタオルをかごに入れてください。"
+                },
+                {
+                  "t": "ドアを開けて換気",
+                  "d": "使用後は洗濯機・乾燥機のドアを開けて換気してください。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "otherTitle": "そのほか",
+    "otherSub": "キッチン・テレビ・アメニティ"
+  },
+  "trash": {
+    "title": "ゴミ・分別収集",
+    "sub": "ベランダ（テラス）に袋と生ゴミ用の容器があります · ドアは大きな寝室のベッド下側",
+    "steps": [
+      {
+        "t": "分別する",
+        "d": "一般ゴミ・リサイクル・生ゴミをそれぞれ分けてください。"
+      },
+      {
+        "t": "袋がいっぱいになったら",
+        "d": "いっぱいになった袋は縛ってテラスに置いてください。"
+      },
+      {
+        "t": "生ゴミは",
+        "d": "水気を切って生ゴミ専用容器に入れてください。"
+      },
+      {
+        "t": "チェックアウト時も",
+        "d": "同じように整理してお出かけください。"
+      }
+    ],
+    "where": {
+      "title": "どこにありますか？",
+      "body": "ベランダ（テラス）に一般ゴミ袋・リサイクル袋・生ゴミ専用容器がすべてあります。ベランダのドアは、クイーンベッドが2台ある大きな寝室のベッド下側（足元側）の壁にあります。自由にお使いください。"
+    },
+    "tipTitle": "まちがいやすいもの",
+    "tips": [
+      "包装紙・ビニール・紙はリサイクル、食べ物が付いているものは一般ゴミです。",
+      "カップ麺の容器・つまようじ・割りばしは一般ゴミです。",
+      "ペットボトルは中身を空にしてつぶしてください。"
+    ],
+    "note": "分別が難しいときは、予約プラットフォームのメッセージでお知らせください。"
+  },
+  "checkout": {
+    "title": "チェックアウト",
+    "sub": "11:00までにお出かけください",
+    "time": "11:00",
+    "checklistTitle": "出る前の確認",
+    "checklist": [
+      {
+        "id": "trash",
+        "t": "ゴミを分別してベランダ（テラス）にまとめる"
+      },
+      {
+        "id": "ac",
+        "t": "エアコンの電源を切る"
+      },
+      {
+        "id": "boiler",
+        "t": "冬はボイラーを20℃にする"
+      },
+      {
+        "id": "window",
+        "t": "窓を閉める"
+      },
+      {
+        "id": "towel",
+        "t": "使用済みのタオルをランドリーのカゴに入れる"
+      },
+      {
+        "id": "lock",
+        "t": "電気を消して鍵をかける（* を確認）"
+      }
+    ],
+    "done": "すべて確認しました。ありがとうございました！",
+    "late": {
+      "title": "レイトチェックアウト",
+      "body": "必要な場合は予約プラットフォームのメッセージで事前にお知らせください。次のお客さまの予定により可否が変わります。"
+    },
+    "thanks": "ゆっくりお過ごしいただけたなら幸いです。またお会いしましょう 🌿"
+  },
+  "near": {
+    "title": "周辺案内",
+    "sub": "徒歩5分から一駅先まで",
+    "groups": [
+      {
+        "title": "コンビニ · スーパー",
+        "items": [
+          {
+            "name": "セブンイレブン 龍山西橋店",
+            "meta": "24時間 · 徒歩2分",
+            "img": "img/near/7-eleven.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.552203,126.9656934&query_place_id=ChIJUUzm9m-ifDURsAaHIMLX9nY",
+            "url": "https://place.map.kakao.com/13119598",
+            "q": "세븐일레븐 용산서계점"
+          },
+          {
+            "name": "GS25 龍山万里斎店",
+            "meta": "24時間 · 徒歩5分",
+            "img": "",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.551494,126.9626859&query_place_id=ChIJOfO1bmOjfDURPNoOi2Gwy3I",
+            "url": "https://place.map.kakao.com/1907622830",
+            "q": "GS25 용산만리재점"
+          },
+          {
+            "name": "GS The Fresh ソウル駅セントラルXi店",
+            "meta": "10:00–23:00 · 徒歩9分",
+            "img": "img/near/gs-the-fresh.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5541906,126.9653663&query_place_id=ChIJ5dsJCf2jfDURoMT7M8UR35w",
+            "url": "https://place.map.kakao.com/163685731",
+            "q": "GS더프레시 서울역센트럴자이점"
+          }
+        ]
+      },
+      {
+        "title": "観光 · 見どころ",
+        "items": [
+          {
+            "name": "ソウル路7017",
+            "meta": "高架の遊歩道 · 徒歩18分 · 24時間",
+            "img": "img/near/seoullo-7017.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.556713699999996,126.96957529999999&query_place_id=ChIJw8UIcGCifDURB0MtY-xAUqM",
+            "url": "https://place.map.kakao.com/27327842",
+            "q": "서울로7017"
+          },
+          {
+            "name": "南大門市場",
+            "meta": "市場 · バス13分 · 徒歩31分",
+            "img": "img/near/namdaemun-market.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.559277,126.9777029&query_place_id=ChIJfYjlFvWifDURYSDsoxYbN80",
+            "url": "https://place.map.kakao.com/7934963",
+            "q": "남대문시장"
+          },
+          {
+            "name": "崇礼門（南大門）",
+            "meta": "国宝 · バス14分 · 月曜休",
+            "img": "img/near/sungnyemun-gate-namdaemun.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.559984,126.97530710000001&query_place_id=ChIJowJoU8-jfDUR42Jhv2tmlL0",
+            "url": "https://place.map.kakao.com/7813430",
+            "q": "숭례문"
+          },
+          {
+            "name": "Nソウルタワー · 南山ケーブルカー",
+            "meta": "展望台 · ケーブルカー · バス25分",
+            "img": "img/near/n-seoul-tower.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5511694,126.98822659999999&query_place_id=ChIJqWqOqFeifDURpYJ5LnxX-Fw",
+            "url": "https://place.map.kakao.com/1629378951",
+            "q": "N서울타워"
+          },
+          {
+            "name": "景福宮",
+            "meta": "宮殿 · バス27分 · 火曜休",
+            "img": "img/near/gyeongbokgung-palace.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.579617,126.977041&query_place_id=ChIJod7tSseifDUR9hXHLFNGMIs",
+            "url": "https://place.map.kakao.com/18619553",
+            "q": "경복궁"
+          }
+        ]
+      },
+      {
+        "title": "ショッピング",
+        "items": [
+          {
+            "name": "ロッテマート ゼッタプレックス ソウル駅店",
+            "meta": "10:00–24:00 · 徒歩14分",
+            "img": "img/near/lotte-mart-zettaplex-seoul-station.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.555808999999996,126.9704828&query_place_id=ChIJ624QV2GifDURQ02O7lEcqys",
+            "url": "https://place.map.kakao.com/8350043",
+            "q": "롯데마트 서울역점"
+          },
+          {
+            "name": "ロッテアウトレット ソウル駅店",
+            "meta": "10:30–21:00 · 徒歩10分",
+            "img": "img/near/lotte-outlets-seoul-station.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.554477399999996,126.97066720000001&query_place_id=ChIJXdp4Zd-IbzURHOcLVTAczg4",
+            "url": "https://place.map.kakao.com/18619498",
+            "q": "롯데아울렛 서울역점"
+          },
+          {
+            "name": "ダイソー ソウル駅店",
+            "meta": "10:00–22:00 · 徒歩10分",
+            "img": "img/near/daiso-seoul-station.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5542661,126.97194259999999&query_place_id=ChIJN78yRG-jfDURR1AgPnhIqqg",
+            "url": "https://place.map.kakao.com/695462373",
+            "q": "다이소 서울역점"
+          },
+          {
+            "name": "オリーブヤング ソウル駅店",
+            "meta": "08:00–22:00 · ロッテマート地下",
+            "img": "img/near/olive-young.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.554699299999996,126.9719973&query_place_id=ChIJVfuU0xyjfDURbjV-f1YofJY",
+            "url": "https://place.map.kakao.com/2009702384",
+            "q": "올리브영 서울역점"
+          },
+          {
+            "name": "明洞ショッピング通り",
+            "meta": "ショッピング街 · バス17分",
+            "img": "img/near/myeongdong-shopping-street.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5637699,126.9844765&query_place_id=ChIJXz2vx_GifDURImd3aTJZ1VA",
+            "url": "https://place.map.kakao.com/7876521",
+            "q": "명동거리"
+          },
+          {
+            "name": "オリーブヤング 明洞タウン",
+            "meta": "10:00–22:30 · バス18分",
+            "img": "img/near/olive-young-myeongdong-town.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.563946,126.98516239999998&query_place_id=ChIJ9XDV4O-ifDURKjI94KEc1h4",
+            "url": "https://place.map.kakao.com/23445796",
+            "q": "올리브영 명동타운"
+          }
+        ]
+      },
+      {
+        "title": "メガネ · 薬局",
+        "items": [
+          {
+            "name": "南大門メガネ通り",
+            "meta": "メガネ·サングラス150店舗 · バス14分 · 当日仕上げ",
+            "img": "img/near/namdaemun-optical-center.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5593968,126.97616439999997&query_place_id=ChIJsYnpMPWifDURBWZwvdhupDA",
+            "url": "https://map.kakao.com/link/search/%EB%82%A8%EB%8C%80%EB%AC%B8%20%EC%95%88%EA%B2%BD%EC%83%81%EA%B0%80",
+            "q": "남대문 안경상가"
+          },
+          {
+            "name": "鐘路5街 薬局通り（ポリョン薬局）",
+            "meta": "大型薬局が並ぶ · バス24分 · 09:00–19:30",
+            "img": "img/near/boryeong-pharmacy.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5711418,127.0003641&query_place_id=ChIJ04LwIiGjfDUR9w7Ya1Tyz48",
+            "url": "https://place.map.kakao.com/11058267",
+            "q": "보령약국 종로5가"
+          },
+          {
+            "name": "オニュ薬局（鐘路5街）",
+            "meta": "大型薬局 · バス24分 · 08:00–20:00",
+            "img": "img/near/onyu-pharmacy.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5711174,127.00049599999998&query_place_id=ChIJCyb2PCGjfDURggr8VaIxyrQ",
+            "url": "https://place.map.kakao.com/332392090",
+            "q": "온유약국 종로5가"
+          },
+          {
+            "name": "スンヒョン薬局",
+            "meta": "町の薬局 · 徒歩5分 · 平日日中",
+            "img": "",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5511753,126.9631103&query_place_id=ChIJyf6TTHCifDURAZud7e7aaY0",
+            "url": "https://place.map.kakao.com/10537749",
+            "q": "승현약국"
+          }
+        ]
+      },
+      {
+        "title": "グルメ · カフェ",
+        "items": [
+          {
+            "name": "全州食堂",
+            "meta": "韓国料理 · 徒歩5分 · 10:30–20:00",
+            "img": "img/near/jeonju-sikdang.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5527863,126.9666099&query_place_id=ChIJI3Q-b2WifDUROTGW_txhkhQ",
+            "url": "https://place.map.kakao.com/1972101835",
+            "q": "전주식당"
+          },
+          {
+            "name": "ソウル万里屋",
+            "meta": "韓国料理 · 徒歩10分 · 日曜休",
+            "img": "img/near/seoul-malliok.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5539536,126.96828590000001&query_place_id=ChIJsfc2rpyjfDURaVUfEdsQLS0",
+            "url": "https://place.map.kakao.com/2077531241",
+            "q": "서울 만리옥"
+          },
+          {
+            "name": "ソウル路 PH",
+            "meta": "カフェ · 徒歩12分",
+            "img": "img/near/ph.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5563212,126.96819939999999&query_place_id=ChIJZ4xX5KGjfDURyRkpA6tZxUA",
+            "url": "https://place.map.kakao.com/1109766017",
+            "q": "서울로 PH"
+          },
+          {
+            "name": "ホスジプ（湖水家）",
+            "meta": "炭火焼き鶏串の老舗 · 徒歩18分 · 日曜休",
+            "img": "img/near/hosujip.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.559069199999996,126.968683&query_place_id=ChIJb1YLRmKifDURYxQVsds6r3I",
+            "url": "https://place.map.kakao.com/27276847",
+            "q": "호수집 원조닭꼬치"
+          },
+          {
+            "name": "ユズラーメン ソウル駅本店",
+            "meta": "ラーメン · 徒歩13分 · 11:00–21:00",
+            "img": "img/near/yuzu-fine-ramen.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.556809799999996,126.96824690000001&query_place_id=ChIJXwWcmmOifDURiFLaPgCbx-k",
+            "url": "https://place.map.kakao.com/469577034",
+            "q": "유즈라멘 서울역본점"
+          },
+          {
+            "name": "南大門 タチウオ煮込み横丁",
+            "meta": "タチウオの煮込み横丁 · バス15分 · 10:00–22:00",
+            "img": "img/near/namdaemun-market-galchi-jorim-simmered-largehead-hairtail-alley.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.559761099999996,126.97698219999998&query_place_id=ChIJJ6GCH_WifDURZXyv9S6WgqE",
+            "url": "https://place.map.kakao.com/8234306",
+            "q": "남대문갈치조림골목"
+          },
+          {
+            "name": "明洞餃子",
+            "meta": "カルグクス·餃子 · バス15分 · 10:30–21:00",
+            "img": "img/near/myeongdong-kyoja.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5610151,126.9860829&query_place_id=ChIJW7FBDfCifDURHTpisLbVUH0",
+            "url": "https://place.map.kakao.com/1479300828",
+            "q": "명동교자"
+          }
+        ]
+      }
+    ],
+    "foot": "営業時間は変わることがあります。移動時間は地図の目安です。名前をタップして地図で最新情報をご確認ください。"
+  },
+  "contact": {
+    "title": "お問い合わせ・緊急連絡",
+    "sub": "メッセージでご連絡ください",
+    "body": "ご不明な点やトラブルがあれば、ご予約のプラットフォームのメッセージにお書きください。確認でき次第お返事します。",
+    "channels": [
+      {
+        "name": "Airbnb",
+        "d": "メッセージ → ホストに送信"
+      },
+      {
+        "name": "Booking.com",
+        "d": "予約詳細 → ホストにメッセージ"
+      },
+      {
+        "name": "Trip.com",
+        "d": "予約詳細 → メッセージ"
+      }
+    ],
+    "note": "電話での対応は難しいです。メッセージをいただければ順番にお返事します。",
+    "emgTitle": "緊急時",
+    "emg": [
+      {
+        "n": "119",
+        "d": "火事 · 救急"
+      },
+      {
+        "n": "112",
+        "d": "警察"
+      },
+      {
+        "n": "1330",
+        "d": "観光通訳案内 · 24時間"
+      }
+    ],
+    "emgFoot": "命や安全に関わる場合は、まず119に電話してください。"
+  },
+  "foot": {
+    "addr": "서울특별시 용산구 만리재로24가길 7, 2층 101호",
+    "license": "外国人観光都市民宿業 許可 第2025-000019号"
+  }
+}
