@@ -458,13 +458,17 @@ main{padding:0 0 8px;outline:none}
   background:var(--surface-2);border:1px solid var(--line);border-radius:12px}
 .event-row .k{flex:0 0 auto;font-size:11px;font-weight:700;color:var(--muted);letter-spacing:.02em}
 .event-row .v{flex:1;min-width:0;font-size:13px;font-weight:700;color:var(--ink);overflow-wrap:anywhere}
-.event-row.tags .v{font-weight:600;font-size:12.5px;color:var(--green)}
+.event-tags{margin-top:9px;padding:9px 11px 10px;background:var(--surface-2);border:1px solid var(--line);border-radius:12px}
+.event-tags-top{display:flex;align-items:center;gap:8px}
+.event-tags-top .k{flex:1;font-size:11px;font-weight:700;color:var(--muted);letter-spacing:.02em}
+.event-taglist{display:flex;flex-wrap:wrap;gap:3px 7px;margin-top:4px;font-size:12.5px;font-weight:600;color:var(--green)}
+.event-taglist span{white-space:nowrap}
 .event-search{margin:5px 0 0 2px;font-size:11.5px;color:var(--muted)}
 .event-copy{flex:0 0 auto;font-size:11px;font-weight:700;color:var(--green);background:var(--green-soft);
   border:1px solid var(--green-line);border-radius:999px;padding:5px 9px;white-space:nowrap}
 .event-copy.done{background:var(--green);border-color:var(--green);color:#fff}
 .event-how{margin:12px 0 0;font-size:13px;line-height:1.55;color:var(--ink-2);white-space:pre-line}
-.event-ok{display:block;width:100%;margin-top:15px;padding:13px 10px;border-radius:14px;
+.event-ok{display:block;width:100%;margin-top:15px;padding:13px 10px;border-radius:14px;line-height:1.25;
   background:var(--green);color:#fff;font-size:14px;font-weight:800;letter-spacing:-.01em}
 .event-ok:active{background:var(--green-2)}
 @keyframes eventIn{from{opacity:0}to{opacity:1}}

@@ -555,8 +555,11 @@
       '<p class="event-lead">' + esc(e.lead) + '</p>' +
       '<div class="event-row"><span class="k">' + esc(e.stayLabel) + '</span><span class="v">' + esc(e.stay) + '</span></div>' +
       '<div class="event-search">' + esc(e.search) + '</div>' +
-      '<div class="event-row tags"><span class="k">' + esc(e.tagLabel) + '</span><span class="v">' + esc(e.tags) + '</span>' +
-        '<button class="event-copy" type="button" data-event="copy" data-copy="' + esc(e.tags) + '"><span>' + esc(e.copyTags) + '</span></button></div>' +
+      '<div class="event-tags">' +
+        '<div class="event-tags-top"><span class="k">' + esc(e.tagLabel) + '</span>' +
+          '<button class="event-copy" type="button" data-event="copy" data-copy="' + esc(e.tags) + '"><span>' + esc(e.copyTags) + '</span></button></div>' +
+        '<div class="event-taglist">' + e.tags.split(' ').map(function (tag) { return '<span>' + esc(tag) + '</span>'; }).join('') + '</div>' +
+      '</div>' +
       '<p class="event-how">' + esc(e.how) + '</p>' +
       '<button class="event-ok" type="button" data-event="dismiss">' + esc(e.close) + '</button>';
   }
