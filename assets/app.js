@@ -36,7 +36,6 @@
   var lightbox = document.getElementById('lightbox');
   var lbImg = document.getElementById('lbImg');
   var eventEl = document.getElementById('eventModal');
-  var EVENT_KEY = 'neuldam:event:oliveyoung';
 
   /* ---------------- helpers ---------------- */
   function esc(s) {
@@ -538,9 +537,6 @@
   }
 
   /* ---------------- event popup (Olive Young SNS review event) ---------------- */
-  function eventSeen() {
-    try { return localStorage.getItem(EVENT_KEY) === '1'; } catch (e) { return false; }
-  }
   function paintEvent() {
     if (!eventEl) return;
     var d = t();
@@ -564,12 +560,11 @@
       '<button class="event-ok" type="button" data-event="dismiss">' + esc(e.close) + '</button>';
   }
   function dismissEvent() {
-    try { localStorage.setItem(EVENT_KEY, '1'); } catch (e) {}
     if (eventEl) eventEl.hidden = true;
     document.body.style.overflow = '';
   }
   function maybeShowEvent() {
-    if (!eventEl || eventSeen()) return;
+    if (!eventEl) return;
     paintEvent();
     eventEl.hidden = false;
     document.body.style.overflow = 'hidden';
