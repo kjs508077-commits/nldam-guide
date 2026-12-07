@@ -956,6 +956,19 @@
     ],
     "emgFoot": "命や安全に関わる場合は、まず119に電話してください。"
   },
+  "event": {
+    "badge": "🎁 SNS投稿イベント",
+    "title": "Olive Young 1万ウォンクーポン",
+    "lead": "ご滞在中、Instagram・X（Twitter）・TikTokに\n宿泊写真を投稿してください。",
+    "stayLabel": "宿名",
+    "stay": "Nldam stay",
+    "search": "Trip.comで検索できます",
+    "tagLabel": "ハッシュタグ",
+    "tags": "#NldamStay #ソウル旅行 #ソウル駅宿",
+    "copyTags": "コピー",
+    "how": "チェックアウト前までにスクショをチャットで送っていただければ、\nOlive Young 1万ウォンクーポンをすぐにお送りします 💛",
+    "close": "閉じる・次回から表示しない"
+  },
   "foot": {
     "addr": "서울특별시 용산구 만리재로24가길 7, 2층 101호",
     "license": "外国人観光都市民宿業 許可 第2025-000019号"

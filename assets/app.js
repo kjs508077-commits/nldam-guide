@@ -35,6 +35,8 @@
   var toastEl = document.getElementById('toast');
   var lightbox = document.getElementById('lightbox');
   var lbImg = document.getElementById('lbImg');
+  var eventEl = document.getElementById('eventModal');
+  var EVENT_KEY = 'neuldam:event:oliveyoung';
 
   /* ---------------- helpers ---------------- */
   function esc(s) {
@@ -438,6 +440,9 @@
       b.classList.toggle('on', b.getAttribute('data-lang') === state.lang);
     });
 
+    // event popup follows the chosen language while it is open
+    if (eventEl && !eventEl.hidden) paintEvent();
+
     // checklist progress
     if (state.route === 'checkout') updateProgress();
   }
@@ -532,6 +537,43 @@
     document.body.style.overflow = '';
   }
 
+  /* ---------------- event popup (Olive Young SNS review event) ---------------- */
+  function eventSeen() {
+    try { return localStorage.getItem(EVENT_KEY) === '1'; } catch (e) { return false; }
+  }
+  function paintEvent() {
+    if (!eventEl) return;
+    var d = t();
+    if (!d || !d.event) return;
+    var e = d.event;
+    var card = eventEl.querySelector('.event-card');
+    if (!card) return;
+    card.innerHTML =
+      '<button class="event-x" type="button" data-event="dismiss" aria-label="' + esc(e.close) + '">×</button>' +
+      '<div class="event-badge">' + esc(e.badge) + '</div>' +
+      '<h2 class="event-title" id="eventTitle">' + esc(e.title) + '</h2>' +
+      '<p class="event-lead">' + esc(e.lead) + '</p>' +
+      '<div class="event-row"><span class="k">' + esc(e.stayLabel) + '</span><span class="v">' + esc(e.stay) + '</span></div>' +
+      '<div class="event-search">' + esc(e.search) + '</div>' +
+      '<div class="event-row tags"><span class="k">' + esc(e.tagLabel) + '</span><span class="v">' + esc(e.tags) + '</span>' +
+        '<button class="event-copy" type="button" data-event="copy" data-copy="' + esc(e.tags) + '"><span>' + esc(e.copyTags) + '</span></button></div>' +
+      '<p class="event-how">' + esc(e.how) + '</p>' +
+      '<button class="event-ok" type="button" data-event="dismiss">' + esc(e.close) + '</button>';
+  }
+  function dismissEvent() {
+    try { localStorage.setItem(EVENT_KEY, '1'); } catch (e) {}
+    if (eventEl) eventEl.hidden = true;
+    document.body.style.overflow = '';
+  }
+  function maybeShowEvent() {
+    if (!eventEl || eventSeen()) return;
+    paintEvent();
+    eventEl.hidden = false;
+    document.body.style.overflow = 'hidden';
+    var ok = eventEl.querySelector('.event-ok');
+    if (ok) { try { ok.focus({ preventScroll: true }); } catch (e) {} }
+  }
+
   function toggleAcc(key) {
     var on = !state.acc[key];
     state.acc[key] = on;
@@ -587,6 +629,18 @@
   document.getElementById('lbClose').addEventListener('click', closeLightbox);
   lightbox.addEventListener('click', function (e) { if (e.target === lightbox) closeLightbox(); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !lightbox.hidden) closeLightbox(); });
+  if (eventEl) {
+    eventEl.addEventListener('click', function (e) {
+      var el = e.target.closest('[data-event]');
+      if (!el) return;
+      var a = el.getAttribute('data-event');
+      if (a === 'dismiss') dismissEvent();
+      else if (a === 'copy') copyText(el.getAttribute('data-copy'), el);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && !eventEl.hidden) dismissEvent();
+    });
+  }
   window.addEventListener('scroll', function () {
     topbar.classList.toggle('scrolled', window.scrollY > 4);
   }, { passive: true });
@@ -638,7 +692,8 @@
     loadLang(saved).then(function () { labelTabs(); }).catch(function () {}).then(render)
       .then(function () {
         if (state.lang !== 'ko') return loadLang(state.lang).then(render);
-      });
+      })
+      .then(maybeShowEvent);
   }
 
   window.NldamGuide = { go: go, setLang: setLang, state: state };
