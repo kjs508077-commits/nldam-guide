@@ -1,0 +1,1005 @@
+{
+  "code": "ko",
+  "htmlLang": "ko",
+  "docTitle": "늘담스테이 · 게스트 가이드",
+  "brand": {
+    "name": "늘담스테이",
+    "en": "NLDAM STAY",
+    "tagline": "서울역 · 조용한 골목의 집"
+  },
+  "nav": {
+    "home": "홈",
+    "way": "오시는 길",
+    "guide": "사용법",
+    "trash": "쓰레기",
+    "checkout": "퇴실"
+  },
+  "ui": {
+    "back": "뒤로",
+    "copy": "복사",
+    "copied": "복사했어요",
+    "copyFail": "복사가 안 됐어요. 길게 눌러 복사해 주세요.",
+    "close": "닫기",
+    "zoom": "크게 보기",
+    "map": "지도"
+  },
+  "home": {
+    "kicker": "SEOUL · YONGSAN",
+    "title": "늘담스테이",
+    "sub": "서울역에서 걸어서 10분, 조용한 골목 2층의 집",
+    "badge": "게스트 가이드",
+    "greeting": "늘담스테이에 오신 것을 환영합니다 🌿",
+    "greetingSub": "편하게 머물다 가세요. 필요한 안내를 한곳에 모았습니다.",
+    "checkin": {
+      "label": "체크인",
+      "time": "15:00",
+      "note": "이후 셀프 체크인"
+    },
+    "checkout": {
+      "label": "체크아웃",
+      "time": "11:00",
+      "note": "이전까지 나가 주세요"
+    },
+    "wifi": {
+      "title": "와이파이",
+      "sub": "눌러서 복사하세요",
+      "id": "이름 (ID)",
+      "pw": "비밀번호"
+    },
+    "wayBanner": {
+      "title": "오시는 길",
+      "sub": "서울역 15번 출구에서 약 600m"
+    },
+    "tiles": [
+      {
+        "icon": "🛏️",
+        "title": "공간 소개",
+        "desc": "방 · 편의시설",
+        "route": "space"
+      },
+      {
+        "icon": "🔧",
+        "title": "사용법",
+        "desc": "집 안 안내",
+        "route": "guide"
+      },
+      {
+        "icon": "🛒",
+        "title": "주변 안내",
+        "desc": "관광 · 쇼핑 · 안경/약국",
+        "route": "near"
+      },
+      {
+        "icon": "♻️",
+        "title": "쓰레기",
+        "desc": "분리수거",
+        "route": "trash"
+      },
+      {
+        "icon": "✅",
+        "title": "퇴실",
+        "desc": "나가기 전 확인",
+        "route": "checkout"
+      },
+      {
+        "icon": "💬",
+        "title": "문의",
+        "desc": "메시지로 연락",
+        "route": "contact"
+      }
+    ]
+  },
+  "way": {
+    "title": "오시는 길",
+    "sub": "서울역 15번 출구에서 약 600m, 완만한 오르막",
+    "addrLabel": "주소",
+    "addrKo": "서울특별시 용산구 만리재로24가길 7, 2층 101호",
+    "addrEn": "Room 101 (2nd Floor), 7, Mallijae-ro 24ga-gil, Yongsan-gu, Seoul",
+    "pills": [
+      "2층",
+      "엘리베이터 없음",
+      "건물 내 주차 불가"
+    ],
+    "mapNaver": "네이버 지도",
+    "mapGoogle": "구글 지도",
+    "mapKakao": "카카오맵",
+    "googleWarn": {
+      "t": "구글 지도로는 길찾기가 안 돼요",
+      "d": "한국에서는 구글 지도의 도보·운전 길찾기가 지원되지 않습니다. 핀 위치는 정확하니, 길을 찾을 때는 네이버 지도나 카카오맵을 사용해 주세요."
+    },
+    "airport": {
+      "title": "공항에서 오시는 길",
+      "hint": "인천공항 · 김포공항에서 오는 방법",
+      "groups": [
+        {
+          "t": "인천공항에서 오실 때",
+          "items": [
+            {
+              "m": "공항철도(AREX)",
+              "d": "서울역 하차 (직통 43분 / 일반 약 60분) → 15번 출구로 나와 도보 약 10분 (짐이 많으면 택시 2분)"
+            },
+            {
+              "m": "공항버스 6001번",
+              "d": "'서울스퀘어(서울역)' 정류장 하차 (약 65분)"
+            }
+          ]
+        },
+        {
+          "t": "김포공항에서 오실 때",
+          "items": [
+            {
+              "m": "공항철도(AREX)",
+              "d": "서울역 하차 (약 22분) → 15번 출구 이용"
+            }
+          ]
+        }
+      ],
+      "note": "택시를 타고 오실 때는 아래 '택시로 오실 때'의 한글 주소를 기사님께 보여주세요."
+    },
+    "mapPhoto": {
+      "title": "걷는 길 지도",
+      "hint": "서울역 15번 출구에서 늘담스테이까지",
+      "cap": "사진을 누르면 크게 볼 수 있어요. 사진이 표시된 지점에서 방향을 확인하세요.",
+      "zoom": "크게 보기"
+    },
+    "video": {
+      "title": "걷는 길 영상",
+      "hint": "서울역 15번 출구에서 숙소까지 실제로 걸은 영상이에요.",
+      "play": "영상 재생",
+      "external": "YouTube에서 보기",
+      "note": "중국 본토 등 일부 지역에서는 YouTube가 열리지 않을 수 있습니다. 그때는 지도 사진을 참고해 주세요."
+    },
+    "stepsTitle": "걸어서 오시는 길",
+    "steps": [
+      {
+        "t": "서울역 15번 출구",
+        "d": "출구로 나와 큰길을 따라 만리재로 방향으로 걷습니다."
+      },
+      {
+        "t": "만리재로24가길",
+        "d": "골목으로 들어가 안쪽까지 옵니다. 지도 사진의 사진 지점이 헷갈리기 쉬운 갈림길이에요."
+      },
+      {
+        "t": "7번 건물 2층 101호",
+        "d": "현관 비밀번호 0055* (별표까지)를 누르고 들어오세요."
+      }
+    ],
+    "taxi": {
+      "title": "택시로 오실 때",
+      "body": "기사님께 아래 주소를 보여주거나 복사해 전해 주세요. 카카오T·우버로 부를 수 있습니다.",
+      "addr": "서울 용산구 만리재로24가길 7",
+      "copy": "한글 주소 복사"
+    },
+    "caution": {
+      "title": "짐이 많다면 택시를 권해요",
+      "body": "완만하지만 오르막길이 이어지고, 엘리베이터가 없는 2층입니다. 짐이 많거나 아이와 함께라면 서울역에서 택시를 타고 오시는 편이 편해요."
+    },
+    "parking": {
+      "title": "주차",
+      "body": "건물 안에는 주차할 수 없습니다. 도보 1분 거리의 서계동 공영주차장(효창원로104가길 16)을 이용해 주세요.",
+      "link": "주차장 지도"
+    }
+  },
+  "space": {
+    "title": "공간 소개",
+    "sub": "2룸 · 퀸 침대 3개 · 욕실 1개 · 최대 6인",
+    "lead": "포근한 조명과 우드 톤으로 꾸민 2층의 집입니다. 침실 두 개에 퀸 침대가 세 개 있어 최대 6명까지 머물 수 있습니다.",
+    "rooms": [
+      {
+        "icon": "🛏️",
+        "t": "침실 1",
+        "d": "퀸 침대 2개"
+      },
+      {
+        "icon": "🛏️",
+        "t": "침실 2",
+        "d": "퀸 침대 1개"
+      },
+      {
+        "icon": "🛁️",
+        "t": "욕실",
+        "d": "샤워 · 샴푸 · 바디워시"
+      },
+      {
+        "icon": "🍽️",
+        "t": "주방",
+        "d": "조리도구 · 식기"
+      },
+      {
+        "icon": "🧺",
+        "t": "세탁실 · 베란다",
+        "d": "세탁기 · 건조기"
+      },
+      {
+        "icon": "🌿",
+        "t": "베란다(테라스)",
+        "d": "쓰레기 · 분리수거"
+      }
+    ],
+    "amenitiesTitle": "편의시설",
+    "amenities": [
+      "와이파이",
+      "에어컨",
+      "바닥 난방",
+      "TV (OTT)",
+      "세탁기",
+      "건조기",
+      "기본 조리도구",
+      "헤어드라이어",
+      "다리미",
+      "청소기",
+      "화재 경보기",
+      "일산화탄소 경보기"
+    ],
+    "spacesTitle": "공간별 소개",
+    "spacesSub": "사진을 누르면 크게 볼 수 있어요",
+    "spaces": [
+      {
+        "key": "dining",
+        "icon": "🍽️",
+        "title": "다이닝 · 거실",
+        "photo": "img/space-dining.webp",
+        "body": "네 사람이 앉는 식탁과 수납장이 있는 공간입니다. 주방과 이어져 있어 식사하고 이야기 나누기 좋아요.",
+        "chips": [
+          "식탁 4인",
+          "주방과 연결"
+        ]
+      },
+      {
+        "key": "bed1",
+        "icon": "🛏️",
+        "title": "침실 1",
+        "photo": "img/space-bed1.webp",
+        "body": "퀸 침대 두 개와 화장대, TV가 있는 침실입니다. 창으로 빛이 잘 들어옵니다.",
+        "chips": [
+          "퀸 침대 2",
+          "화장대",
+          "TV"
+        ]
+      },
+      {
+        "key": "bed2",
+        "icon": "🛏️",
+        "title": "침실 2",
+        "photo": "img/space-bed2.webp",
+        "body": "퀸 침대 하나가 있는 조용한 침실입니다. 화분과 원목 협탁이 놓여 있어요.",
+        "chips": [
+          "퀸 침대 1",
+          "화분"
+        ]
+      },
+      {
+        "key": "kitchen",
+        "icon": "🍳",
+        "title": "주방",
+        "photo": "img/space-kitchen.webp",
+        "body": "인덕션과 싱크대, 냉장고, 전자레인지가 갖춰져 있습니다. 조리도구와 식기도 준비되어 있어요.",
+        "chips": [
+          "인덕션",
+          "냉장고",
+          "전자레인지"
+        ]
+      },
+      {
+        "key": "bath",
+        "icon": "🛁",
+        "title": "욕실",
+        "photo": "img/space-bath.webp",
+        "body": "샤워기와 세면대, 변기가 있는 욕실입니다. 샴푸와 바디워시가 준비되어 있어요.",
+        "chips": [
+          "샤워",
+          "세면대",
+          "변기"
+        ]
+      },
+      {
+        "key": "laundry",
+        "icon": "🧺",
+        "title": "세탁실",
+        "photo": "img/space-laundry.webp",
+        "body": "세탁기와 건조기가 붙박이로 들어간 세탁 공간으로, 베란다(테라스)에 있습니다. 베란다 문은 큰방(퀸 침대 두 개가 있는 침실) 침대 아래쪽 벽에 있어요. 세제는 캡슐 1개만 사용해 주세요.",
+        "chips": [
+          "세탁기",
+          "건조기"
+        ]
+      }
+    ]
+  },
+  "guide": {
+    "title": "사용법",
+    "sub": "집 안에서 필요한 것들",
+    "door": {
+      "title": "현관 비밀번호",
+      "code": "0055*",
+      "hint": "숫자 0055를 누른 뒤 별표(*)를 꼭 눌러 주세요. #이 아닙니다.",
+      "foot": "문이 안 열리면 *를 눌렀는지 먼저 확인해 주세요."
+    },
+    "wifi": {
+      "title": "와이파이",
+      "sub": "눌러서 복사하세요",
+      "id": "이름 (ID)",
+      "pw": "비밀번호"
+    },
+    "items": [
+      {
+        "icon": "🍳",
+        "title": "주방",
+        "body": "조리도구와 식기가 준비되어 있습니다. 요리할 때는 반드시 후드를 켜 주세요. 고기·생선처럼 냄새가 강한 요리는 조리할 수 없습니다."
+      },
+      {
+        "icon": "📺",
+        "title": "TV",
+        "body": "OTT 전용 TV입니다(지상파 시청 불가). 와이파이에 연결해 개인 계정으로 로그인해 사용하세요."
+      },
+      {
+        "icon": "🧴",
+        "title": "생활용품",
+        "body": "샴푸·바디워시·헤어드라이어·다리미·청소기가 준비되어 있습니다."
+      }
+    ],
+    "rulesTitle": "이용 규칙",
+    "rules": [
+      {
+        "icon": "👟",
+        "text": "실내에서는 신발을 벗어 주세요."
+      },
+      {
+        "icon": "🤫",
+        "text": "조용한 골목이라 소리가 잘 들립니다. 밤 9시 이후에는 조용히 해 주세요."
+      },
+      {
+        "icon": "🚭",
+        "text": "실내와 테라스는 금연입니다. 흡연 시 최대 30만 원의 과태료가 부과될 수 있습니다."
+      },
+      {
+        "icon": "🚫",
+        "text": "염색 절대 금지 (수건·침구·욕실 오염 시 세탁/교체 비용이 청구될 수 있습니다.)"
+      },
+      {
+        "icon": "👥",
+        "text": "방문객도 투숙 인원에 포함됩니다. 방문객이 있으면 미리 알려 주세요."
+      },
+      {
+        "icon": "📷",
+        "text": "현관 안쪽에 CCTV가 있습니다. 출입문만 촬영하며(법적 설치), 자동 회전 기능은 없습니다."
+      },
+      {
+        "icon": "🧹",
+        "text": "숙박 중 청소 서비스는 제공되지 않습니다."
+      },
+      {
+        "icon": "🛎",
+        "text": "분실·파손이 있으면 호스트에게 먼저 알려 주세요. 플랫폼 약관에 따라 보상이 청구될 수 있습니다."
+      }
+    ],
+    "appliances": {
+      "title": "가전제품 사용법",
+      "sub": "도어락 · 보일러 · 에어컨 · 세탁기와 건조기",
+      "hint": "카드를 눌러 펼쳐 보세요",
+      "items": [
+        {
+          "key": "door",
+          "icon": "🔑",
+          "title": "도어락",
+          "model": "SYNC SR-DEN",
+          "tone": "plain",
+          "summary": "밖은 비밀번호, 안은 Push 버튼",
+          "blocks": [
+            {
+              "type": "steps",
+              "title": "밖에서 열 때",
+              "steps": [
+                {
+                  "t": "슬라이드 커버를 위로 올리기",
+                  "d": "비밀번호 키패드가 나옵니다."
+                },
+                {
+                  "t": "비밀번호 0055* 누르기",
+                  "d": "숫자 0055 뒤에 별표(*)까지 꼭 눌러 주세요. #이 아닙니다."
+                },
+                {
+                  "t": "커버를 다시 내리기",
+                  "d": "문이 열립니다."
+                }
+              ],
+              "photos": [
+                {
+                  "src": "img/doorlock-out-closed.webp",
+                  "cap": "평소 모습 · 빨간 커버가 닫혀 있어요"
+                },
+                {
+                  "src": "img/doorlock-out-open.webp",
+                  "cap": "커버를 위로 올리면 파란 숫자 버튼"
+                }
+              ]
+            },
+            {
+              "type": "diagram",
+              "kind": "doorIn",
+              "title": "안에서 열 때",
+              "photo": "img/doorlock-in.webp",
+              "pushLabel": "Push",
+              "pushNote": "열림 / 잠금 버튼",
+              "leverLabel": "레버",
+              "leverBad": "절대 돌리지 마세요!",
+              "caption": "안쪽 모습 — 가운데 ‘열림 / 잠금’ 버튼(Push)을 손으로 누르고, 왼쪽 레버는 돌리지 마세요.",
+              "steps": [
+                {
+                  "t": "‘열림 / 잠금’ 버튼을 눌러요 (Push)",
+                  "d": "손으로 꾹 누르면 문이 열립니다."
+                },
+                {
+                  "t": "레버는 절대 돌리지 마세요!",
+                  "d": "레버를 힘으로 돌리면 잠금장치가 망가집니다."
+                }
+              ]
+            },
+            {
+              "type": "warn",
+              "icon": "🚫",
+              "t": "레버를 돌리면 고장 납니다",
+              "d": "안쪽 도어락은 버튼을 누르는 방식입니다. 레버를 돌리면 잠금장치가 망가지고 문이 잠길 수 있어요. 문이 안 열리면 호스트에게 메시지로 알려 주세요."
+            }
+          ]
+        },
+        {
+          "key": "boiler",
+          "icon": "🔥",
+          "title": "보일러",
+          "model": "Rinnai WF-S200",
+          "tone": "warn",
+          "summary": "되도록 건드리지 마세요 · 온도만 1℃씩",
+          "blocks": [
+            {
+              "type": "warn",
+              "icon": "🔥",
+              "t": "될 수 있으면 보일러는 건드리지 말아 주세요",
+              "d": "춥거나 더우시면 호스트에게 먼저 메시지를 보내 주세요. 호스트가 바로 맞춰 드립니다."
+            },
+            {
+              "type": "photo",
+              "src": "img/boiler-panel.webp",
+              "cap": "실제 조절기 (린나이 WF-S200) — 왼쪽 + / − 버튼만 사용"
+            },
+            {
+              "type": "note",
+              "icon": "👆",
+              "text": "사진에서 ‘No touch’로 표시된 오른쪽·아래 버튼(전원 · 외출 · 자동/절약 · 예약)은 누르지 마세요. 온도는 왼쪽 + / − 버튼으로만 1℃씩 조절하시면 됩니다."
+            },
+            {
+              "type": "diagram",
+              "kind": "boiler",
+              "title": "조작부 모양",
+              "lcdLabel": "설정 온도",
+              "tempNote": "난방 온도 · 1℃씩",
+              "noTouchLabel": "누르지 마세요",
+              "buttons": [
+                "전원",
+                "외출",
+                "자동·절약",
+                "예약",
+                "온수"
+              ],
+              "caption": "실제 기기 조작부를 옮겨 그린 그림입니다."
+            },
+            {
+              "type": "steps",
+              "title": "온도만 바꾸고 싶을 때",
+              "steps": [
+                {
+                  "t": "왼쪽 난방 + / − 버튼만 누르기",
+                  "d": "한 번에 1℃씩 올리거나 내릴 수 있어요. 이 두 버튼은 눌러도 괜찮습니다."
+                },
+                {
+                  "t": "한 번에 많이 바꾸지 않기",
+                  "d": "온도를 갑자기 크게 올리거나 내리면 고장의 원인이 될 수 있어요."
+                }
+              ]
+            },
+            {
+              "type": "chips",
+              "title": "이 버튼은 절대 누르지 마세요",
+              "items": [
+                "전원",
+                "외출",
+                "자동·절약",
+                "예약",
+                "온수"
+              ],
+              "note": "다른 버튼을 누르면 설정이 바뀌어 난방이 멈출 수 있어요. 실수로 눌렀다면 호스트에게 알려 주세요."
+            }
+          ]
+        },
+        {
+          "key": "aircon",
+          "icon": "❄️",
+          "title": "에어컨",
+          "model": "리모컨",
+          "tone": "plain",
+          "summary": "리모컨으로 조절 · 리모컨은 협탁이나 화장대 서랍",
+          "blocks": [
+            {
+              "type": "steps",
+              "title": "리모컨으로 조절해요",
+              "steps": [
+                {
+                  "t": "리모컨 전원 버튼 누르기",
+                  "d": "온도와 바람 세기를 원하는 대로 맞춰 주세요."
+                },
+                {
+                  "t": "창문을 닫고 사용하기",
+                  "d": "문이나 창문이 열려 있으면 냉방이 잘 되지 않아요. 퇴실할 때는 꺼 주세요."
+                }
+              ]
+            },
+            {
+              "type": "note",
+              "icon": "🔎",
+              "text": "리모컨이 보이지 않으면 협탁이나 화장대 서랍 안을 확인해 주세요."
+            },
+            {
+              "type": "note",
+              "icon": "💬",
+              "text": "그래도 찾지 못하면 호스트에게 메시지로 알려 주세요."
+            }
+          ]
+        },
+        {
+          "key": "laundry",
+          "icon": "🧺",
+          "title": "세탁기 · 건조기",
+          "model": "삼성 드럼 · 아래 세탁기 / 위 건조기",
+          "tone": "plain",
+          "summary": "큰방 침대 아래쪽 베란다 문 · 세제 캡슐 1개",
+          "blocks": [
+            {
+              "type": "note",
+              "icon": "🚪",
+              "text": "세탁기와 건조기는 베란다(테라스)에 있어요. 베란다 문은 큰방(퀸 침대 두 개가 있는 침실) 침대 아래쪽 벽, 침대 발치 쪽에 있습니다. 침대를 지나 벽을 보시면 문이 보여요."
+            },
+            {
+              "type": "warn",
+              "icon": "🧼",
+              "t": "세제는 캡슐 1개만, 세탁조(드럼) 안에",
+              "d": "제공된 I&US 올인원 캡슐세제 1개만 드럼 안에 넣어 주세요. 세제통(서랍)에 넣으면 거품이 넘칠 수 있어요."
+            },
+            {
+              "type": "photo",
+              "src": "img/detergent-pod.webp",
+              "cap": "제공된 세제 — I&US 올인원 캡슐세제"
+            },
+            {
+              "type": "steps",
+              "title": "세탁기 (아래)",
+              "photo": "img/washer-panel.webp",
+              "cap": "세탁기 조작부",
+              "steps": [
+                {
+                  "t": "전원",
+                  "d": "전원 버튼을 눌러 켜 주세요."
+                },
+                {
+                  "t": "다이얼을 ‘표준세탁(Standard)’에",
+                  "d": "다이얼을 돌려 표준세탁 코스에 맞춰 주세요."
+                },
+                {
+                  "t": "시작",
+                  "d": "시작 버튼을 누르면 세탁이 시작됩니다."
+                }
+              ]
+            },
+            {
+              "type": "steps",
+              "title": "건조기 (위)",
+              "photo": "img/dryer-panel.webp",
+              "cap": "건조기 조작부",
+              "steps": [
+                {
+                  "t": "세탁이 끝나면 위로 옮기기",
+                  "d": "젖은 빨래를 위 건조기로 옮겨 주세요."
+                },
+                {
+                  "t": "전원",
+                  "d": "건조기 전원 버튼을 눌러 주세요."
+                },
+                {
+                  "t": "다이얼을 ‘표준건조(Standard Dry)’에",
+                  "d": "다이얼을 돌려 표준건조 코스에 맞춰 주세요."
+                },
+                {
+                  "t": "동작 / 시작",
+                  "d": "동작 버튼을 누르면 건조가 시작됩니다."
+                }
+              ]
+            },
+            {
+              "type": "chips",
+              "title": "이런 빨래는 하지 마세요",
+              "items": [
+                "신발",
+                "이불 · 담요",
+                "애완동물 용품",
+                "물기가 아주 많은 빨래"
+              ],
+              "note": "빨래는 통의 80% 이하(4kg 이하)까지만 넣어 주세요. 너무 많이 넣으면 고장의 원인이 됩니다."
+            },
+            {
+              "type": "steps",
+              "title": "세탁 후 · 체크아웃",
+              "photo": "img/laundry-basket.webp",
+              "cap": "접이식 빨래 바구니 (WASHDAY)",
+              "steps": [
+                {
+                  "t": "빨래 담기",
+                  "d": "건조가 끝난 빨래와 사용한 수건은 바구니에 담아 주세요."
+                },
+                {
+                  "t": "문 열어 두기",
+                  "d": "사용 후에는 세탁기·건조기 문을 열어 환기해 주세요."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "otherTitle": "그 밖의 안내",
+    "otherSub": "주방 · TV · 생활용품"
+  },
+  "trash": {
+    "title": "쓰레기 · 분리수거",
+    "sub": "베란다(테라스)에 봉투와 음식물통이 있어요 · 큰방 침대 아래쪽 문",
+    "steps": [
+      {
+        "t": "나눠 담기",
+        "d": "일반 쓰레기, 재활용, 음식물 쓰레기를 각각 나눠 담아 주세요."
+      },
+      {
+        "t": "봉투가 차면",
+        "d": "가득 찬 봉투는 묶어서 테라스에 두세요."
+      },
+      {
+        "t": "음식물은",
+        "d": "물기를 빼고 음식물 전용 통에 담아 주세요."
+      },
+      {
+        "t": "퇴실할 때도",
+        "d": "같은 방식으로 정리해 주시면 됩니다."
+      }
+    ],
+    "where": {
+      "title": "어디에 있나요?",
+      "body": "베란다(테라스)에 일반 쓰레기 봉투, 재활용 봉투, 음식물 전용 통이 모두 있습니다. 베란다 문은 큰방(퀸 침대 두 개가 있는 침실) 침대 아래쪽 벽, 침대 발치 쪽에 있어요. 봉투는 자유롭게 사용하세요."
+    },
+    "tipTitle": "헷갈리기 쉬운 것들",
+    "tips": [
+      "포장지·비닐·종이는 재활용, 음식물이 묻었으면 일반 쓰레기입니다.",
+      "컵라면 용기·이쑤시개·나무젓가락은 일반 쓰레기입니다.",
+      "페트병은 내용물을 비우고 찌그러뜨려 주세요."
+    ],
+    "note": "분리수거가 어려우면 예약 플랫폼 메시지로 알려 주세요."
+  },
+  "checkout": {
+    "title": "퇴실",
+    "sub": "11:00까지 나가 주세요",
+    "time": "11:00",
+    "checklistTitle": "나가기 전에 확인해 주세요",
+    "checklist": [
+      {
+        "id": "trash",
+        "t": "쓰레기를 분리해 베란다(테라스)에 모아 두기"
+      },
+      {
+        "id": "ac",
+        "t": "에어컨 끄기"
+      },
+      {
+        "id": "boiler",
+        "t": "겨울에는 보일러를 20℃로 두기"
+      },
+      {
+        "id": "window",
+        "t": "창문 닫기"
+      },
+      {
+        "id": "towel",
+        "t": "사용한 수건은 세탁실 바구니에 넣기"
+      },
+      {
+        "id": "lock",
+        "t": "불 끄고 문 잠그기 (* 확인)"
+      }
+    ],
+    "done": "모두 확인했어요. 감사합니다!",
+    "late": {
+      "title": "레이트 체크아웃",
+      "body": "필요하면 예약 플랫폼 메시지로 미리 알려 주세요. 다음 게스트 일정에 따라 가능 여부가 달라집니다."
+    },
+    "thanks": "편안히 머무셨길 바랍니다. 다음에 또 뵙겠습니다 🌿"
+  },
+  "near": {
+    "title": "주변 안내",
+    "sub": "걸어서 5분부터 한 정거장 거리까지",
+    "groups": [
+      {
+        "title": "편의점 · 마트",
+        "items": [
+          {
+            "name": "세븐일레븐 용산서계점",
+            "meta": "24시간 · 도보 2분",
+            "img": "img/near/7-eleven.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.552203,126.9656934&query_place_id=ChIJUUzm9m-ifDURsAaHIMLX9nY",
+            "url": "https://place.map.kakao.com/13119598",
+            "q": "세븐일레븐 용산서계점"
+          },
+          {
+            "name": "GS25 용산만리재점",
+            "meta": "24시간 · 도보 5분",
+            "img": "",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.551494,126.9626859&query_place_id=ChIJOfO1bmOjfDURPNoOi2Gwy3I",
+            "url": "https://place.map.kakao.com/1907622830",
+            "q": "GS25 용산만리재점"
+          },
+          {
+            "name": "GS더프레시 서울역센트럴자이점",
+            "meta": "10:00–23:00 · 도보 9분",
+            "img": "img/near/gs-the-fresh.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5541906,126.9653663&query_place_id=ChIJ5dsJCf2jfDURoMT7M8UR35w",
+            "url": "https://place.map.kakao.com/163685731",
+            "q": "GS더프레시 서울역센트럴자이점"
+          }
+        ]
+      },
+      {
+        "title": "볼거리 · 관광",
+        "items": [
+          {
+            "name": "서울로7017",
+            "meta": "고가 산책로 · 도보 18분 · 24시간",
+            "img": "img/near/seoullo-7017.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.556713699999996,126.96957529999999&query_place_id=ChIJw8UIcGCifDURB0MtY-xAUqM",
+            "url": "https://place.map.kakao.com/27327842",
+            "q": "서울로7017"
+          },
+          {
+            "name": "남대문시장",
+            "meta": "시장 · 버스 13분 · 도보 31분",
+            "img": "img/near/namdaemun-market.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.559277,126.9777029&query_place_id=ChIJfYjlFvWifDURYSDsoxYbN80",
+            "url": "https://place.map.kakao.com/7934963",
+            "q": "남대문시장"
+          },
+          {
+            "name": "숭례문",
+            "meta": "국보 · 버스 14분 · 월요일 휴무",
+            "img": "img/near/sungnyemun-gate-namdaemun.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.559984,126.97530710000001&query_place_id=ChIJowJoU8-jfDUR42Jhv2tmlL0",
+            "url": "https://place.map.kakao.com/7813430",
+            "q": "숭례문"
+          },
+          {
+            "name": "N서울타워 · 남산케이블카",
+            "meta": "전망대 · 케이블카 · 버스 25분",
+            "img": "img/near/n-seoul-tower.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5511694,126.98822659999999&query_place_id=ChIJqWqOqFeifDURpYJ5LnxX-Fw",
+            "url": "https://place.map.kakao.com/1629378951",
+            "q": "N서울타워"
+          },
+          {
+            "name": "경복궁",
+            "meta": "궁궐 · 버스 27분 · 화요일 휴무",
+            "img": "img/near/gyeongbokgung-palace.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.579617,126.977041&query_place_id=ChIJod7tSseifDUR9hXHLFNGMIs",
+            "url": "https://place.map.kakao.com/18619553",
+            "q": "경복궁"
+          }
+        ]
+      },
+      {
+        "title": "쇼핑",
+        "items": [
+          {
+            "name": "롯데마트 제타플렉스 서울역점",
+            "meta": "10:00–24:00 · 도보 14분",
+            "img": "img/near/lotte-mart-zettaplex-seoul-station.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.555808999999996,126.9704828&query_place_id=ChIJ624QV2GifDURQ02O7lEcqys",
+            "url": "https://place.map.kakao.com/8350043",
+            "q": "롯데마트 서울역점"
+          },
+          {
+            "name": "롯데아울렛 서울역점",
+            "meta": "10:30–21:00 · 도보 10분",
+            "img": "img/near/lotte-outlets-seoul-station.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.554477399999996,126.97066720000001&query_place_id=ChIJXdp4Zd-IbzURHOcLVTAczg4",
+            "url": "https://place.map.kakao.com/18619498",
+            "q": "롯데아울렛 서울역점"
+          },
+          {
+            "name": "다이소 서울역점",
+            "meta": "10:00–22:00 · 도보 10분",
+            "img": "img/near/daiso-seoul-station.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5542661,126.97194259999999&query_place_id=ChIJN78yRG-jfDURR1AgPnhIqqg",
+            "url": "https://place.map.kakao.com/695462373",
+            "q": "다이소 서울역점"
+          },
+          {
+            "name": "올리브영 서울역점",
+            "meta": "08:00–22:00 · 롯데마트 지하",
+            "img": "img/near/olive-young.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.554699299999996,126.9719973&query_place_id=ChIJVfuU0xyjfDURbjV-f1YofJY",
+            "url": "https://place.map.kakao.com/2009702384",
+            "q": "올리브영 서울역점"
+          },
+          {
+            "name": "명동 쇼핑거리",
+            "meta": "쇼핑 거리 · 버스 17분",
+            "img": "img/near/myeongdong-shopping-street.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5637699,126.9844765&query_place_id=ChIJXz2vx_GifDURImd3aTJZ1VA",
+            "url": "https://place.map.kakao.com/7876521",
+            "q": "명동거리"
+          },
+          {
+            "name": "올리브영 명동타운",
+            "meta": "10:00–22:30 · 버스 18분",
+            "img": "img/near/olive-young-myeongdong-town.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.563946,126.98516239999998&query_place_id=ChIJ9XDV4O-ifDURKjI94KEc1h4",
+            "url": "https://place.map.kakao.com/23445796",
+            "q": "올리브영 명동타운"
+          }
+        ]
+      },
+      {
+        "title": "안경 · 약국",
+        "items": [
+          {
+            "name": "남대문 안경거리",
+            "meta": "안경·선글라스 150여 곳 · 버스 14분 · 당일 제작",
+            "img": "img/near/namdaemun-optical-center.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5593968,126.97616439999997&query_place_id=ChIJsYnpMPWifDURBWZwvdhupDA",
+            "url": "https://map.kakao.com/link/search/%EB%82%A8%EB%8C%80%EB%AC%B8%20%EC%95%88%EA%B2%BD%EC%83%81%EA%B0%80",
+            "q": "남대문 안경상가"
+          },
+          {
+            "name": "종로5가 약국거리 (보령약국)",
+            "meta": "대형 약국 밀집 · 버스 24분 · 09:00–19:30",
+            "img": "img/near/boryeong-pharmacy.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5711418,127.0003641&query_place_id=ChIJ04LwIiGjfDUR9w7Ya1Tyz48",
+            "url": "https://place.map.kakao.com/11058267",
+            "q": "보령약국 종로5가"
+          },
+          {
+            "name": "온유약국 (종로5가)",
+            "meta": "대형 약국 · 버스 24분 · 08:00–20:00",
+            "img": "img/near/onyu-pharmacy.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5711174,127.00049599999998&query_place_id=ChIJCyb2PCGjfDURggr8VaIxyrQ",
+            "url": "https://place.map.kakao.com/332392090",
+            "q": "온유약국 종로5가"
+          },
+          {
+            "name": "승현약국",
+            "meta": "동네 약국 · 도보 5분 · 평일 낮",
+            "img": "",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5511753,126.9631103&query_place_id=ChIJyf6TTHCifDURAZud7e7aaY0",
+            "url": "https://place.map.kakao.com/10537749",
+            "q": "승현약국"
+          }
+        ]
+      },
+      {
+        "title": "맛집 · 카페",
+        "items": [
+          {
+            "name": "전주식당",
+            "meta": "한식 · 도보 5분 · 10:30–20:00",
+            "img": "img/near/jeonju-sikdang.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5527863,126.9666099&query_place_id=ChIJI3Q-b2WifDUROTGW_txhkhQ",
+            "url": "https://place.map.kakao.com/1972101835",
+            "q": "전주식당"
+          },
+          {
+            "name": "서울 만리옥",
+            "meta": "한식 · 도보 10분 · 일요일 휴무",
+            "img": "img/near/seoul-malliok.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5539536,126.96828590000001&query_place_id=ChIJsfc2rpyjfDURaVUfEdsQLS0",
+            "url": "https://place.map.kakao.com/2077531241",
+            "q": "서울 만리옥"
+          },
+          {
+            "name": "서울로 PH",
+            "meta": "카페 · 도보 12분",
+            "img": "img/near/ph.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5563212,126.96819939999999&query_place_id=ChIJZ4xX5KGjfDURyRkpA6tZxUA",
+            "url": "https://place.map.kakao.com/1109766017",
+            "q": "서울로 PH"
+          },
+          {
+            "name": "호수집",
+            "meta": "숯불 닭꼬치 노포 · 도보 18분 · 일요일 휴무",
+            "img": "img/near/hosujip.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.559069199999996,126.968683&query_place_id=ChIJb1YLRmKifDURYxQVsds6r3I",
+            "url": "https://place.map.kakao.com/27276847",
+            "q": "호수집 원조닭꼬치"
+          },
+          {
+            "name": "유즈라멘 서울역본점",
+            "meta": "라멘 · 도보 13분 · 11:00–21:00",
+            "img": "img/near/yuzu-fine-ramen.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.556809799999996,126.96824690000001&query_place_id=ChIJXwWcmmOifDURiFLaPgCbx-k",
+            "url": "https://place.map.kakao.com/469577034",
+            "q": "유즈라멘 서울역본점"
+          },
+          {
+            "name": "남대문 갈치조림 골목",
+            "meta": "갈치조림 골목 · 버스 15분 · 10:00–22:00",
+            "img": "img/near/namdaemun-market-galchi-jorim-simmered-largehead-hairtail-alley.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.559761099999996,126.97698219999998&query_place_id=ChIJJ6GCH_WifDURZXyv9S6WgqE",
+            "url": "https://place.map.kakao.com/8234306",
+            "q": "남대문갈치조림골목"
+          },
+          {
+            "name": "명동교자",
+            "meta": "칼국수·만두 · 버스 15분 · 10:30–21:00",
+            "img": "img/near/myeongdong-kyoja.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5610151,126.9860829&query_place_id=ChIJW7FBDfCifDURHTpisLbVUH0",
+            "url": "https://place.map.kakao.com/1479300828",
+            "q": "명동교자"
+          }
+        ]
+      }
+    ],
+    "foot": "영업시간은 바뀔 수 있어요. 이동 시간은 지도 기준 대략값이니 이름을 눌러 지도에서 최신 정보를 확인하세요."
+  },
+  "contact": {
+    "title": "문의 · 긴급 연락",
+    "sub": "메시지로 연락 주세요",
+    "body": "궁금한 점이나 문제가 생기면 예약하신 플랫폼의 메시지로 남겨 주세요. 확인하는 대로 답변드립니다.",
+    "channels": [
+      {
+        "name": "에어비앤비",
+        "d": "메시지 → 호스트에게 보내기"
+      },
+      {
+        "name": "부킹닷컴",
+        "d": "예약 상세 → 호스트에게 메시지"
+      },
+      {
+        "name": "트립닷컴",
+        "d": "예약 상세 → 메시지"
+      }
+    ],
+    "note": "전화 통화는 어렵습니다. 메시지를 남겨 주시면 순서대로 답변드려요.",
+    "emgTitle": "긴급 상황",
+    "emg": [
+      {
+        "n": "119",
+        "d": "화재 · 구급"
+      },
+      {
+        "n": "112",
+        "d": "경찰"
+      },
+      {
+        "n": "1330",
+        "d": "관광 통역 안내 · 24시간"
+      }
+    ],
+    "emgFoot": "생명이나 안전이 걸린 상황이면 먼저 119에 전화해 주세요."
+  },
+  "event": {
+    "badge": "🎁 SNS 후기 이벤트",
+    "title": "올리브영 1만원 쿠폰",
+    "lead": "머무시는 동안 인스타그램 · 스레드 · 네이버 블로그에\n숙소 사진을 올려 주세요.",
+    "stayLabel": "숙소명",
+    "stay": "Nldam stay (늘담스테이)",
+    "search": "에어비앤비 · 부킹닷컴 · 트립닷컴에서 검색할 수 있어요",
+    "tagLabel": "해시태그",
+    "tags": "#NldamStay #늘담스테이 #서울역숙소",
+    "copyTags": "복사",
+    "how": "체크아웃 전까지 채팅으로 캡처를 보내주시면\n올리브영 1만원 모바일 쿠폰을 바로 보내드려요 💛",
+    "close": "닫기"
+  },
+  "foot": {
+    "addr": "서울특별시 용산구 만리재로24가길 7, 2층 101호",
+    "license": "외국인관광도시민박업 허가 제2025-000019호"
+  }
+}
