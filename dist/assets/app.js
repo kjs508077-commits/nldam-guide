@@ -107,6 +107,26 @@
       '</div>';
   }
 
+  /* from-the-airport directions (way.airport) */
+  function airportBlock(w) {
+    var a = w.airport;
+    if (!a) { return ''; }
+    return '<div class="block">' +
+      '<div class="sec-head"><span class="emoji">✈️</span><div><h2>' + esc(a.title) + '</h2><p>' + esc(a.hint) + '</p></div></div>' +
+      '<div class="card air">' +
+        a.groups.map(function (g) {
+          return '<div class="ap-g">' +
+            '<div class="ap-h">' + esc(g.t) + '</div>' +
+            '<ul class="ap-list">' + g.items.map(function (it) {
+              return '<li><b class="ap-m">' + esc(it.m) + '</b><span class="ap-d">' + esc(it.d) + '</span></li>';
+            }).join('') + '</ul>' +
+          '</div>';
+        }).join('') +
+        '<div class="ap-note">🚕 ' + esc(a.note) + '</div>' +
+      '</div>' +
+    '</div>';
+  }
+
   function viewWay(d) {
     var w = d.way;
     return '<div class="pad">' +
@@ -128,6 +148,8 @@
       '</div>' +
 
       '<div class="warn"><span class="ico">⚠️</span><div><b>' + esc(w.googleWarn.t) + '</b>' + esc(w.googleWarn.d) + '</div></div>' +
+
+      airportBlock(w) +
 
       '<div class="block">' +
         '<div class="sec-head"><span class="emoji">🗺️</span><div><h2>' + esc(w.mapPhoto.title) + '</h2><p>' + esc(w.mapPhoto.hint) + '</p></div></div>' +

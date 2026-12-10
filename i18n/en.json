@@ -107,6 +107,35 @@
       "t": "Google Maps can't give directions here",
       "d": "In Korea, Google Maps does not provide walking or driving directions. The pin is accurate, but please use Naver Map or KakaoMap to find your way."
     },
+    "airport": {
+      "title": "Getting here from the airport",
+      "hint": "From Incheon and Gimpo airports",
+      "groups": [
+        {
+          "t": "From Incheon Airport (ICN)",
+          "items": [
+            {
+              "m": "Airport Railroad (AREX)",
+              "d": "Get off at Seoul Station (43 min express / about 60 min all-stop) → Exit 15, then about a 10-minute walk (2 min by taxi with heavy luggage)"
+            },
+            {
+              "m": "Airport bus 6001",
+              "d": "Get off at the “Seoul Square (Seoul Station)” stop (about 65 min)"
+            }
+          ]
+        },
+        {
+          "t": "From Gimpo Airport (GMP)",
+          "items": [
+            {
+              "m": "Airport Railroad (AREX)",
+              "d": "Get off at Seoul Station (about 22 min) → use Exit 15"
+            }
+          ]
+        }
+      ],
+      "note": "If you take a taxi, please show the driver the Korean address in “Taking a taxi” below."
+    },
     "mapPhoto": {
       "title": "Walking map",
       "hint": "Seoul Station Exit 15 → Nldam Stay",
