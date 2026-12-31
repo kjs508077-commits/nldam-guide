@@ -35,7 +35,7 @@
   var toastEl = document.getElementById('toast');
   var lightbox = document.getElementById('lightbox');
   var lbImg = document.getElementById('lbImg');
-  var eventEl = document.getElementById('eventModal');
+  var popupEl = document.getElementById('popupModal');
 
   /* ---------------- helpers ---------------- */
   function esc(s) {
@@ -461,8 +461,8 @@
       b.classList.toggle('on', b.getAttribute('data-lang') === state.lang);
     });
 
-    // event popup follows the chosen language while it is open
-    if (eventEl && !eventEl.hidden) paintEvent();
+    // directions popup follows the chosen language while it is open
+    if (popupEl && !popupEl.hidden) paintPopup();
 
     // checklist progress
     if (state.route === 'checkout') updateProgress();
@@ -558,40 +558,57 @@
     document.body.style.overflow = '';
   }
 
-  /* ---------------- event popup (Olive Young SNS review event) ---------------- */
-  function paintEvent() {
-    if (!eventEl) return;
+  /* ---------------- directions popup (shown on every visit, no localStorage) ---------------- */
+  function paintPopup() {
+    if (!popupEl) return;
     var d = t();
-    if (!d || !d.event) return;
-    var e = d.event;
-    var card = eventEl.querySelector('.event-card');
+    if (!d || !d.popup) return;
+    var p = d.popup;
+    var card = popupEl.querySelector('.popup-card');
     if (!card) return;
     card.innerHTML =
-      '<button class="event-x" type="button" data-event="dismiss" aria-label="' + esc(e.close) + '">×</button>' +
-      '<div class="event-badge">' + esc(e.badge) + '</div>' +
-      '<h2 class="event-title" id="eventTitle">' + esc(e.title) + '</h2>' +
-      '<p class="event-lead">' + esc(e.lead) + '</p>' +
-      '<div class="event-row"><span class="k">' + esc(e.stayLabel) + '</span><span class="v">' + esc(e.stay) + '</span></div>' +
-      '<div class="event-search">' + esc(e.search) + '</div>' +
-      '<div class="event-tags">' +
-        '<div class="event-tags-top"><span class="k">' + esc(e.tagLabel) + '</span>' +
-          '<button class="event-copy" type="button" data-event="copy" data-copy="' + esc(e.tags) + '"><span>' + esc(e.copyTags) + '</span></button></div>' +
-        '<div class="event-taglist">' + e.tags.split(' ').map(function (tag) { return '<span>' + esc(tag) + '</span>'; }).join('') + '</div>' +
-      '</div>' +
-      '<p class="event-how">' + esc(e.how) + '</p>' +
-      '<button class="event-ok" type="button" data-event="dismiss">' + esc(e.close) + '</button>';
+      '<button class="popup-x" type="button" data-popup="dismiss" aria-label="' + esc(p.close) + '">×</button>' +
+      '<div class="popup-badge">' + esc(p.badge) + '</div>' +
+      '<h2 class="popup-title" id="popupTitle">' + esc(p.title) + '</h2>' +
+      '<p class="popup-lead">' + esc(p.lead) + '</p>' +
+      '<ul class="popup-tips">' + p.tips.map(function (it) {
+        return '<li><span class="ico" aria-hidden="true">' + it.icon + '</span><span class="tx">' + esc(it.text) + '</span></li>';
+      }).join('') + '</ul>' +
+      '<div class="popup-addr"><span class="k">' + esc(p.addrLabel) + '</span><span class="v">' + esc(p.addr) + '</span></div>' +
+      '<div class="popup-btns">' +
+        '<button class="popup-primary" type="button" data-popup="way">' + esc(p.btnWay) + '</button>' +
+        '<div class="popup-row">' +
+          '<button class="popup-ghost" type="button" data-popup="video"><span>▶ ' + esc(p.btnVideo) + '</span></button>' +
+          '<button class="popup-ghost" type="button" data-popup="copy" data-copy="' + esc(p.addr) + '"><span>⧉ ' + esc(p.btnCopy) + '</span></button>' +
+        '</div>' +
+        '<button class="popup-close" type="button" data-popup="dismiss">' + esc(p.close) + '</button>' +
+      '</div>';
   }
-  function dismissEvent() {
-    if (eventEl) eventEl.hidden = true;
+  function dismissPopup() {
+    if (popupEl) popupEl.hidden = true;
     document.body.style.overflow = '';
   }
-  function maybeShowEvent() {
-    if (!eventEl) return;
-    paintEvent();
-    eventEl.hidden = false;
+  function maybeShowPopup() {
+    if (!popupEl) return;
+    paintPopup();
+    popupEl.hidden = false;
     document.body.style.overflow = 'hidden';
-    var ok = eventEl.querySelector('.event-ok');
-    if (ok) { try { ok.focus({ preventScroll: true }); } catch (e) {} }
+    var card = popupEl.querySelector('.popup-card');
+    if (card) { try { card.focus({ preventScroll: true }); } catch (e) {} }
+  }
+  function gotoWayVideo() {
+    dismissPopup();
+    go('way');
+    setTimeout(function () {
+      var vb = document.getElementById('videobox');
+      if (!vb) return;
+      try { vb.scrollIntoView({ behavior: 'smooth', block: 'center' }); } catch (e) { vb.scrollIntoView(); }
+      var blk = vb.parentNode;
+      if (blk && blk.classList) {
+        blk.classList.add('flash');
+        setTimeout(function () { blk.classList.remove('flash'); }, 2400);
+      }
+    }, 60);
   }
 
   function toggleAcc(key) {
@@ -649,16 +666,18 @@
   document.getElementById('lbClose').addEventListener('click', closeLightbox);
   lightbox.addEventListener('click', function (e) { if (e.target === lightbox) closeLightbox(); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !lightbox.hidden) closeLightbox(); });
-  if (eventEl) {
-    eventEl.addEventListener('click', function (e) {
-      var el = e.target.closest('[data-event]');
+  if (popupEl) {
+    popupEl.addEventListener('click', function (e) {
+      var el = e.target.closest('[data-popup]');
       if (!el) return;
-      var a = el.getAttribute('data-event');
-      if (a === 'dismiss') dismissEvent();
+      var a = el.getAttribute('data-popup');
+      if (a === 'dismiss') dismissPopup();
       else if (a === 'copy') copyText(el.getAttribute('data-copy'), el);
+      else if (a === 'way') { dismissPopup(); go('way'); }
+      else if (a === 'video') gotoWayVideo();
     });
     document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && !eventEl.hidden) dismissEvent();
+      if (e.key === 'Escape' && !popupEl.hidden) dismissPopup();
     });
   }
   window.addEventListener('scroll', function () {
@@ -713,7 +732,7 @@
       .then(function () {
         if (state.lang !== 'ko') return loadLang(state.lang).then(render);
       })
-      .then(maybeShowEvent);
+      .then(maybeShowPopup);
   }
 
   window.NldamGuide = { go: go, setLang: setLang, state: state };

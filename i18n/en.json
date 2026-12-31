@@ -985,17 +985,29 @@
     ],
     "emgFoot": "If life or safety is at risk, call 119 first."
   },
-  "event": {
-    "badge": "🎁 SNS Photo Event",
-    "title": "₩10,000 Olive Young Coupon",
-    "lead": "Share photos of your stay on Instagram, Threads,\nor TikTok while you're here.",
-    "stayLabel": "Stay name",
-    "stay": "Nldam stay",
-    "search": "Searchable on Airbnb, Booking.com & Trip.com",
-    "tagLabel": "Hashtags",
-    "tags": "#NldamStay #SeoulStationStay #SeoulStay",
-    "copyTags": "Copy",
-    "how": "Send us a screenshot in chat before check-out and we'll\nsend you a ₩10,000 Olive Young mobile coupon right away 💛",
+  "popup": {
+    "badge": "🧭 Directions",
+    "title": "Please make sure to watch the walking video to find the way!",
+    "lead": "Map apps may send you the long way or through stairs.\nPlease watch the video of the real walk from Seoul Station Exit 15 to the house first.",
+    "tips": [
+      {
+        "icon": "🚶",
+        "text": "About 10 minutes on foot from Seoul Station Exit 15 (a gentle uphill)"
+      },
+      {
+        "icon": "⚠️",
+        "text": "Google Maps can't give walking directions in Korea, and Naver or KakaoMap may also route you the long way or through stairs."
+      },
+      {
+        "icon": "🚕",
+        "text": "With heavy luggage or a group, take a taxi from the taxi stand in front of Exit 15 — about 5 minutes (basic fare around 4,800–5,000 KRW)."
+      }
+    ],
+    "addrLabel": "Address",
+    "addr": "서울특별시 용산구 만리재로24가길 7, 2층 101호",
+    "btnWay": "Go to directions",
+    "btnVideo": "Watch the walking video",
+    "btnCopy": "Copy address",
     "close": "Close"
   },
   "foot": {

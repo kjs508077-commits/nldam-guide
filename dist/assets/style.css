@@ -437,40 +437,43 @@ main{padding:0 0 8px;outline:none}
 .near-links .go.kakao{background:#FEE500;border-color:#FEE500;color:#3A1D1D}
 .near-links .go.gmap{background:#fff;border-color:var(--green-line);color:var(--green)}
 
-/* event popup (Olive Young SNS review event) */
-.event{position:fixed;inset:0;z-index:110;display:flex;align-items:flex-end;justify-content:center;
+/* directions popup (opens on every visit) */
+.popup{position:fixed;inset:0;z-index:110;display:flex;align-items:flex-end;justify-content:center;
   padding:16px 16px calc(16px + env(safe-area-inset-bottom));
   background:rgba(24,30,26,.44);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
   animation:eventIn .2s ease}
-@media (min-height:640px){.event{align-items:center}}
-.event-card{position:relative;width:100%;max-width:420px;max-height:calc(100vh - 32px);overflow-y:auto;
+@media (min-height:640px){.popup{align-items:center}}
+.popup-card{position:relative;width:100%;max-width:420px;max-height:calc(100vh - 32px);overflow-y:auto;
   background:var(--surface);border:1px solid var(--line);border-radius:22px;
   box-shadow:0 24px 60px rgba(40,30,18,.26);padding:20px 18px 16px;
   animation:eventCard .24s cubic-bezier(.2,.8,.3,1)}
-.event-x{position:absolute;top:8px;right:8px;width:34px;height:34px;border-radius:50%;
+.popup-card:focus{outline:none}
+.popup-x{position:absolute;top:8px;right:8px;width:34px;height:34px;border-radius:50%;
   display:grid;place-items:center;font-size:21px;line-height:1;color:var(--muted)}
-.event-badge{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.02em;
-  color:var(--amber-ink);background:var(--amber);border-radius:999px;padding:5px 11px}
-.event-title{margin:9px 0 0;font-family:var(--serif);font-size:23px;font-weight:800;
-  line-height:1.25;letter-spacing:-.01em;color:var(--ink);padding-right:26px}
-.event-lead{margin:8px 0 0;font-size:13.5px;color:var(--ink-2);line-height:1.55;white-space:pre-line}
-.event-row{display:flex;align-items:center;gap:8px;margin-top:9px;padding:9px 11px;
-  background:var(--surface-2);border:1px solid var(--line);border-radius:12px}
-.event-row .k{flex:0 0 auto;font-size:11px;font-weight:700;color:var(--muted);letter-spacing:.02em}
-.event-row .v{flex:1;min-width:0;font-size:13px;font-weight:700;color:var(--ink);overflow-wrap:anywhere}
-.event-tags{margin-top:9px;padding:9px 11px 10px;background:var(--surface-2);border:1px solid var(--line);border-radius:12px}
-.event-tags-top{display:flex;align-items:center;gap:8px}
-.event-tags-top .k{flex:1;font-size:11px;font-weight:700;color:var(--muted);letter-spacing:.02em}
-.event-taglist{display:flex;flex-wrap:wrap;gap:3px 7px;margin-top:4px;font-size:12.5px;font-weight:600;color:var(--green)}
-.event-taglist span{white-space:nowrap}
-.event-search{margin:5px 0 0 2px;font-size:11.5px;color:var(--muted)}
-.event-copy{flex:0 0 auto;font-size:11px;font-weight:700;color:var(--green);background:var(--green-soft);
-  border:1px solid var(--green-line);border-radius:999px;padding:5px 9px;white-space:nowrap}
-.event-copy.done{background:var(--green);border-color:var(--green);color:#fff}
-.event-how{margin:12px 0 0;font-size:13px;line-height:1.55;color:var(--ink-2);white-space:pre-line}
-.event-ok{display:block;width:100%;margin-top:15px;padding:13px 10px;border-radius:14px;line-height:1.25;
-  background:var(--green);color:#fff;font-size:14px;font-weight:800;letter-spacing:-.01em}
-.event-ok:active{background:var(--green-2)}
+.popup-badge{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.02em;
+  color:var(--green);background:var(--green-soft);border:1px solid var(--green-line);border-radius:999px;padding:4px 11px}
+.popup-title{margin:9px 0 0;font-family:var(--serif);font-size:23px;font-weight:800;
+  line-height:1.3;letter-spacing:-.01em;color:var(--green);padding-right:26px}
+.popup-lead{margin:8px 0 0;font-size:13px;color:var(--ink-2);line-height:1.55;white-space:pre-line}
+.popup-tips{list-style:none;margin:11px 0 0;padding:0;display:flex;flex-direction:column;gap:7px}
+.popup-tips li{display:flex;gap:8px;align-items:flex-start;padding:9px 11px;background:var(--surface-2);
+  border:1px solid var(--line);border-radius:12px;font-size:12.5px;line-height:1.5;color:var(--ink-2)}
+.popup-tips .ico{flex:0 0 auto;font-size:15px;line-height:1.35}
+.popup-tips .tx{flex:1;min-width:0;font-weight:600}
+.popup-addr{margin-top:9px;padding:9px 11px;background:var(--green-soft);border:1px solid var(--green-line);border-radius:12px}
+.popup-addr .k{display:block;font-size:11px;font-weight:700;color:var(--muted);letter-spacing:.02em}
+.popup-addr .v{display:block;margin-top:1px;font-size:13.5px;font-weight:800;color:var(--ink);overflow-wrap:anywhere}
+.popup-btns{margin-top:14px;display:flex;flex-direction:column;gap:8px}
+.popup-primary{display:block;width:100%;padding:13px 10px;border-radius:14px;line-height:1.25;
+  background:var(--green);color:#fff;font-size:14.5px;font-weight:800;letter-spacing:-.01em}
+.popup-primary:active{background:var(--green-2)}
+.popup-row{display:flex;gap:8px}
+.popup-ghost{flex:1;min-width:0;padding:11px 8px;border-radius:13px;line-height:1.3;
+  background:var(--surface-2);border:1px solid var(--green-line);color:var(--green);font-size:12.5px;font-weight:800}
+.popup-ghost:active{background:var(--green-soft)}
+.popup-ghost.done{background:var(--green);border-color:var(--green);color:#fff}
+.popup-close{display:block;width:100%;padding:8px 10px;border-radius:12px;line-height:1.25;
+  color:var(--muted);font-size:13px;font-weight:700}
 @keyframes eventIn{from{opacity:0}to{opacity:1}}
 @keyframes eventCard{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 
